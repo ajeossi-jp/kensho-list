@@ -1,25 +1,9 @@
 {
  "schema": 1,
- "generated": "2026-12-10T11:38:31+09:00",
- "digest": "766743e2a5df09ed3b29c258c493efb4f3b3fb41b25e8cb0b87c4bbe7fd89637",
- "count": 102,
+ "generated": "2026-12-10T12:04:20+09:00",
+ "digest": "f14a5a1057e6ab36d24c55377e50937027abbbc801c662f56f1971a84a963434",
+ "count": 101,
  "items": [
-  {
-   "title": "冬のプレゼントキャンペーン #LoveHorseProject",
-   "prize": "BAKUNE MAKURA",
-   "closes": "2026-12-10T12:00:00+09:00",
-   "winners": 6,
-   "purchase": "free",
-   "conditions": [
-    "existing_member"
-   ],
-   "labels": [
-    "既存会員限定"
-   ],
-   "source": "JRA",
-   "link": "https://www.jra.go.jp/news/202611/112602.html",
-   "link_kind": "listing"
-  },
   {
    "title": "『モンスターストライク ルシファーさんの堕落ごはん』コミックス第1巻が重版決定！ サイン本プレゼントキャンペーンも開催！",
    "prize": "",
