@@ -20,9 +20,10 @@
     gtag('consent', 'update', { analytics_storage: 'granted' });
     gtag('js', new Date());
     // 広告・Google シグナルは無効。URL は検索文字列やハッシュを除いた形だけを送る。
-    gtag('config', ID, { send_page_view: false, allow_google_signals: false, allow_ad_personalization_signals: false,
-      cookie_expires: 15552000, cookie_flags: 'SameSite=Lax;Secure' });
-    gtag('event', 'page_view', { page_location: location.origin + location.pathname, page_title: clip(document.title), page_referrer: referrerOrigin() });
+    // page_view は config が1回だけ送る。送る URL は検索文字列・ハッシュを除き、参照元はドメインだけにする。
+    gtag('config', ID, { allow_google_signals: false, allow_ad_personalization_signals: false,
+      cookie_expires: 15552000, cookie_flags: 'SameSite=Lax;Secure',
+      page_location: location.origin + location.pathname, page_title: clip(document.title), page_referrer: referrerOrigin() });
     if (!added) {
       added = true;
       var s = document.createElement('script');
