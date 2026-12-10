@@ -1,45 +1,9 @@
 {
  "schema": 1,
- "generated": "2026-12-10T12:04:20+09:00",
- "digest": "f14a5a1057e6ab36d24c55377e50937027abbbc801c662f56f1971a84a963434",
- "count": 101,
+ "generated": "2026-12-11T00:04:08+09:00",
+ "digest": "4dc5ed00d6422f61d7df77859ad1840e8aa9df1a09dddb529b72a7608751f02c",
+ "count": 99,
  "items": [
-  {
-   "title": "『モンスターストライク ルシファーさんの堕落ごはん』コミックス第1巻が重版決定！ サイン本プレゼントキャンペーンも開催！",
-   "prize": "",
-   "closes": "2026-12-10T23:59:00+09:00",
-   "winners": null,
-   "purchase": "free",
-   "conditions": [
-    "sns_follow",
-    "sns_post"
-   ],
-   "labels": [
-    "SNSフォロー必須",
-    "SNSリポスト・投稿・いいね必須"
-   ],
-   "source": "とれまがニュース プレゼント・キャンペーンRSS",
-   "link": "https://x.com/ms_darakugohan",
-   "link_kind": "entry"
-  },
-  {
-   "title": "アメリカNo.1*スウィートロール『KING'S HAWAIIAN』が日本上陸後、初のクリスマスプレゼントキャンペーンを開催！",
-   "prize": "",
-   "closes": "2026-12-10T23:59:59+09:00",
-   "winners": null,
-   "purchase": "unknown",
-   "conditions": [
-    "sns_follow",
-    "sns_post"
-   ],
-   "labels": [
-    "SNSフォロー必須",
-    "SNSリポスト・投稿・いいね必須"
-   ],
-   "source": "とれまがニュース プレゼント・キャンペーンRSS",
-   "link": "https://www.instagram.com/kingshawaiianjp/",
-   "link_kind": "entry"
-  },
   {
    "title": "【Xプレゼントキャンペーン】トップコスプレイヤー・えなこがコスプレをやめていた2年間を初めて明かすフォトエッセイ『復讐を着る』12/4（金）発売。抽選で5名様にえなこ氏直筆のサイ…",
    "prize": "えなこ直筆サイン色紙",
