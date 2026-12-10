@@ -1,0 +1,1764 @@
+{
+ "schema": 1,
+ "generated": "2026-12-10T10:33:52+09:00",
+ "digest": "fba4eb099379c16132ff419c7eb9ea797be83a8daba2d10b2c19bbfa3a25acd4",
+ "count": 102,
+ "items": [
+  {
+   "title": "冬のプレゼントキャンペーン #LoveHorseProject",
+   "prize": "BAKUNE MAKURA",
+   "closes": "2026-12-10T12:00:00+09:00",
+   "winners": 6,
+   "purchase": "free",
+   "conditions": [
+    "existing_member"
+   ],
+   "labels": [
+    "既存会員限定"
+   ],
+   "source": "JRA",
+   "link": "https://www.jra.go.jp/news/202611/112602.html",
+   "link_kind": "listing"
+  },
+  {
+   "title": "『モンスターストライク ルシファーさんの堕落ごはん』コミックス第1巻が重版決定！ サイン本プレゼントキャンペーンも開催！",
+   "prize": "",
+   "closes": "2026-12-10T23:59:00+09:00",
+   "winners": null,
+   "purchase": "free",
+   "conditions": [
+    "sns_follow",
+    "sns_post"
+   ],
+   "labels": [
+    "SNSフォロー必須",
+    "SNSリポスト・投稿・いいね必須"
+   ],
+   "source": "とれまがニュース プレゼント・キャンペーンRSS",
+   "link": "https://x.com/ms_darakugohan",
+   "link_kind": "entry"
+  },
+  {
+   "title": "アメリカNo.1*スウィートロール『KING'S HAWAIIAN』が日本上陸後、初のクリスマスプレゼントキャンペーンを開催！",
+   "prize": "",
+   "closes": "2026-12-10T23:59:59+09:00",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "sns_follow",
+    "sns_post"
+   ],
+   "labels": [
+    "SNSフォロー必須",
+    "SNSリポスト・投稿・いいね必須"
+   ],
+   "source": "とれまがニュース プレゼント・キャンペーンRSS",
+   "link": "https://www.instagram.com/kingshawaiianjp/",
+   "link_kind": "entry"
+  },
+  {
+   "title": "【Xプレゼントキャンペーン】トップコスプレイヤー・えなこがコスプレをやめていた2年間を初めて明かすフォトエッセイ『復讐を着る』12/4（金）発売。抽選で5名様にえなこ氏直筆のサイ…",
+   "prize": "えなこ直筆サイン色紙",
+   "closes": "2026-12-11T23:59:59+09:00",
+   "winners": 5,
+   "purchase": "free",
+   "conditions": [
+    "sns_follow",
+    "sns_post"
+   ],
+   "labels": [
+    "SNSフォロー必須",
+    "SNSリポスト・投稿・いいね必須"
+   ],
+   "source": "とれまがニュース プレゼント・キャンペーンRSS",
+   "link": "https://x.com/kadokawa_nf",
+   "link_kind": "entry"
+  },
+  {
+   "title": "キュレル「無敵の冬、はじめる。」キャンペーン",
+   "prize": "キュレルのサンプルセット",
+   "closes": "2026-12-11T23:59:59+09:00",
+   "winners": 20000,
+   "purchase": "free",
+   "conditions": [
+    "survey",
+    "other"
+   ],
+   "labels": [
+    "アンケート必須",
+    "その他の応募条件あり"
+   ],
+   "source": "花王",
+   "link": "https://www.kao-kirei.com/ja/official/curel/special/26wintercp/terms/",
+   "link_kind": "official"
+  },
+  {
+   "title": "ダンディーQUOカードプレゼントキャンペーン",
+   "prize": "オリジナルQUOカード 1,000円分",
+   "closes": "2026-12-13T23:59:00+09:00",
+   "winners": 500,
+   "purchase": "free",
+   "conditions": [
+    "other"
+   ],
+   "labels": [
+    "その他の応募条件あり"
+   ],
+   "source": "フタバ食品公式",
+   "link": "https://cxhub.jp/r/futaba2026/",
+   "link_kind": "entry"
+  },
+  {
+   "title": "50名抽選で50名様にプレゼントオリジナルカレンダー締切12/13(日)まで応募その他主催：ダイナコムウェア株式会社",
+   "prize": "",
+   "closes": "2026-12-13T23:59:59+09:00",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "sns_follow",
+    "survey"
+   ],
+   "labels": [
+    "SNSフォロー必須",
+    "アンケート必須"
+   ],
+   "source": "ジッソク 懸賞一覧・SNS",
+   "link": "https://www.atpress.ne.jp/news/652705",
+   "link_kind": "official"
+  },
+  {
+   "title": "抽選でプレゼントヒートループ®ハイパー アニバーサリーカラー“Ever Calm” 掛け+敷きセット（シングルサイズ）締切12/13(日)まで応募Webフォーム条件購入不要主催：…",
+   "prize": "",
+   "closes": "2026-12-13T23:59:59+09:00",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "existing_member"
+   ],
+   "labels": [
+    "既存会員限定"
+   ],
+   "source": "ジッソク 懸賞一覧・SNS",
+   "link": "https://www.dinos.co.jp/season_s/55th/55campaign/",
+   "link_kind": "official"
+  },
+  {
+   "title": "特選街web・辻利の抹茶ミルク2種",
+   "prize": "",
+   "closes": "2026-12-14T12:59:00+09:00",
+   "winners": null,
+   "purchase": "free",
+   "conditions": [
+    "quiz",
+    "sns_follow",
+    "sns_post",
+    "other"
+   ],
+   "labels": [
+    "クイズ必須",
+    "SNSフォロー必須",
+    "SNSリポスト・投稿・いいね必須",
+    "その他の応募条件あり"
+   ],
+   "source": "AI調査",
+   "link": "https://tokusengai.com/contact/present",
+   "link_kind": "listing"
+  },
+  {
+   "title": "よつ葉でミルクリスマスキャンペーン",
+   "prize": "よつ葉の乳製品セットまたは限定グッズ",
+   "closes": "2026-12-14T23:59:59+09:00",
+   "winners": 140,
+   "purchase": "free",
+   "conditions": [
+    "sns_follow",
+    "survey"
+   ],
+   "labels": [
+    "SNSフォロー必須",
+    "アンケート必須"
+   ],
+   "source": "よつ葉乳業",
+   "link": "https://www.yotsuba.co.jp/yotsubamilkchristmas2026/",
+   "link_kind": "listing"
+  },
+  {
+   "title": "特選街web・パナソニックのセラミックファンヒーター",
+   "prize": "",
+   "closes": "2026-12-15T12:59:00+09:00",
+   "winners": null,
+   "purchase": "free",
+   "conditions": [
+    "quiz",
+    "sns_follow",
+    "sns_post",
+    "other"
+   ],
+   "labels": [
+    "クイズ必須",
+    "SNSフォロー必須",
+    "SNSリポスト・投稿・いいね必須",
+    "その他の応募条件あり"
+   ],
+   "source": "AI調査",
+   "link": "https://tokusengai.com/contact/present",
+   "link_kind": "listing"
+  },
+  {
+   "title": "石屋製菓・寝る白い恋人",
+   "prize": "",
+   "closes": "2026-12-15T23:59:00+09:00",
+   "winners": null,
+   "purchase": "free",
+   "conditions": [
+    "sns_follow"
+   ],
+   "labels": [
+    "SNSフォロー必須"
+   ],
+   "source": "AI調査",
+   "link": "https://x.com/ISHIYA_official",
+   "link_kind": "entry"
+  },
+  {
+   "title": "【敏感肌の方】ユースキン シソラ トライアルセット(合計3000名)",
+   "prize": "",
+   "closes": "2026-12-15T23:59:59+09:00",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "Lucky Dip! オープン懸賞",
+   "link": "https://binkanhada.yuskin.co.jp/",
+   "link_kind": "official"
+  },
+  {
+   "title": "ノースヒルズ 2027年オリジナルカレンダープレゼント",
+   "prize": "2027年オリジナルカレンダー",
+   "closes": "2026-12-15T23:59:59+09:00",
+   "winners": 10,
+   "purchase": "free",
+   "conditions": [
+    "simple"
+   ],
+   "labels": [
+    "単純応募"
+   ],
+   "source": "ノースヒルズ公式",
+   "link": "https://www.northhills.co.jp/calendarpresent/",
+   "link_kind": "listing"
+  },
+  {
+   "title": "2名抽選で2名様にプレゼント日本↔南アフリカ 往復エコノミークラス航空券締切12/16(水)まで応募Webフォーム条件購入不要主催：VELTRA（ベルトラ）株式会社",
+   "prize": "",
+   "closes": "2026-12-16T23:59:59+09:00",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "quiz",
+    "free_member",
+    "survey"
+   ],
+   "labels": [
+    "クイズ必須",
+    "無料会員登録必須",
+    "アンケート必須"
+   ],
+   "source": "ジッソク 懸賞一覧・SNS",
+   "link": "https://www.veltra.com/jp/special/africa/south-africa/come-find-your-joy/",
+   "link_kind": "official"
+  },
+  {
+   "title": "『ねこねこ三国志』テレビアニメ化記念 書店フェア＆SNSプレゼントキャンペーンを実施～購入者特典として「トレカ風キラキラカード」プレゼント～",
+   "prize": "図書カードNEXT（SNS応募分）",
+   "closes": "2026-12-17T23:59:59+09:00",
+   "winners": 5,
+   "purchase": "free",
+   "conditions": [
+    "sns_follow",
+    "sns_post",
+    "purchase"
+   ],
+   "labels": [
+    "SNSフォロー必須",
+    "SNSリポスト・投稿・いいね必須",
+    "商品購入必須"
+   ],
+   "source": "とれまがニュース プレゼント・キャンペーンRSS",
+   "link": "https://x.com/tohan365",
+   "link_kind": "entry"
+  },
+  {
+   "title": "板チョコアイスオリジナル 大西流星QUOカードが当たる！",
+   "prize": "",
+   "closes": "2026-12-18T23:59:00+09:00",
+   "winners": null,
+   "purchase": "required",
+   "conditions": [
+    "existing_member",
+    "purchase",
+    "other"
+   ],
+   "labels": [
+    "既存会員限定",
+    "商品購入必須",
+    "その他の応募条件あり"
+   ],
+   "source": "懸賞リサーチ",
+   "link": "https://www.morinaga.co.jp/itachoco/cm/",
+   "link_kind": "official"
+  },
+  {
+   "title": "食べ物・飲み物50名抽選で50名様にプレゼント福島県大玉村のあだたらの恵5kg締切12/19(土)まで応募Webフォーム条件購入不要主催：株式会社宮城読売IS福島支社",
+   "prize": "",
+   "closes": "2026-12-19T23:59:59+09:00",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "quiz",
+    "survey"
+   ],
+   "labels": [
+    "クイズ必須",
+    "アンケート必須"
+   ],
+   "source": "ジッソク 懸賞一覧・SNS",
+   "link": "https://otamalife-fukushima.jp/campaign/2026/",
+   "link_kind": "official"
+  },
+  {
+   "title": "プリちぃ★ビーンズ コレクション（5種類セット）(100名様)",
+   "prize": "",
+   "closes": "2026-12-20T23:59:00+09:00",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "Lucky Dip! オープン懸賞",
+   "link": "https://www.anpanman.jp/jr-shikoku/",
+   "link_kind": "official"
+  },
+  {
+   "title": "日本チェーンストア協会・お買い物川柳と抽選賞",
+   "prize": "",
+   "closes": "2026-12-20T23:59:00+09:00",
+   "winners": null,
+   "purchase": "free",
+   "conditions": [
+    "other"
+   ],
+   "labels": [
+    "その他の応募条件あり"
+   ],
+   "source": "AI調査",
+   "link": "https://senryu.jcsa.gr.jp/",
+   "link_kind": "listing"
+  },
+  {
+   "title": "200名抽選で200名様にプレゼントコープ商品詰合せ締切12/20(日)まで応募Webフォーム条件購入不要主催：日本生活協同組合連合会",
+   "prize": "",
+   "closes": "2026-12-20T23:59:59+09:00",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "ジッソク 懸賞一覧・SNS",
+   "link": "https://goods.jccu.coop/cp/hccp2026/",
+   "link_kind": "official"
+  },
+  {
+   "title": "ABLENET「Xクリスマスプレゼントキャンペーン」を開催中｜抽選で30名様にAmazonギフトカード3,000円分をプレゼント",
+   "prize": "Amazonギフトカード",
+   "closes": "2026-12-20T23:59:59+09:00",
+   "winners": 30,
+   "purchase": "free",
+   "conditions": [
+    "sns_follow",
+    "sns_post"
+   ],
+   "labels": [
+    "SNSフォロー必須",
+    "SNSリポスト・投稿・いいね必須"
+   ],
+   "source": "とれまがニュース プレゼント・キャンペーンRSS",
+   "link": "https://www.ablenet.jp/news/",
+   "link_kind": "official"
+  },
+  {
+   "title": "【富士観光開発公式マスコット】ふじっピオリジナル卓上カレンダープレゼントキャンペーンをX(旧Twitter)&Instagramで2026年12月7日（月）～12月20日（日）に…",
+   "prize": "ふじっピ オリジナル卓上カレンダー",
+   "closes": "2026-12-20T23:59:59+09:00",
+   "winners": 70,
+   "purchase": "free",
+   "conditions": [
+    "sns_follow",
+    "sns_post"
+   ],
+   "labels": [
+    "SNSフォロー必須",
+    "SNSリポスト・投稿・いいね必須"
+   ],
+   "source": "とれまがニュース プレゼント・キャンペーンRSS",
+   "link": "https://news.toremaga.com/nation/area/4394498.html",
+   "link_kind": "listing"
+  },
+  {
+   "title": "グランドプリンスホテル広島 宿泊券プレゼント",
+   "prize": "グランドプリンスホテル広島のペア宿泊券",
+   "closes": "2026-12-20T23:59:59+09:00",
+   "winners": 2,
+   "purchase": "free",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "西武・プリンスホテルズワールドワイド",
+   "link": "https://www.princehotels.co.jp/hiroshima/informations/2026_snscampaign/",
+   "link_kind": "listing"
+  },
+  {
+   "title": "特選街web・リベルタの風呂釜洗浄剤",
+   "prize": "",
+   "closes": "2026-12-21T12:59:00+09:00",
+   "winners": null,
+   "purchase": "free",
+   "conditions": [
+    "quiz",
+    "sns_follow",
+    "sns_post",
+    "other"
+   ],
+   "labels": [
+    "クイズ必須",
+    "SNSフォロー必須",
+    "SNSリポスト・投稿・いいね必須",
+    "その他の応募条件あり"
+   ],
+   "source": "AI調査",
+   "link": "https://tokusengai.com/contact/present",
+   "link_kind": "listing"
+  },
+  {
+   "title": "おしえて！キユーピー クイズキャンペーン",
+   "prize": "",
+   "closes": "2026-12-21T15:00:00+09:00",
+   "winners": null,
+   "purchase": "free",
+   "conditions": [
+    "quiz",
+    "survey"
+   ],
+   "labels": [
+    "クイズ必須",
+    "アンケート必須"
+   ],
+   "source": "懸賞リサーチ",
+   "link": "https://www.kewpie.co.jp/cp/202611-quiz/",
+   "link_kind": "official"
+  },
+  {
+   "title": "松尾太陽、柏木悠の直筆サイン入りソックスが当たる！ファミマTV「ファミBASKET」プレゼントキャンペーンが12月8日（火）よりスタート！",
+   "prize": "松尾太陽または柏木悠の直筆サイン入りラインソックス",
+   "closes": "2026-12-21T23:59:00+09:00",
+   "winners": 2,
+   "purchase": "free",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "とれまがニュース プレゼント・キャンペーンRSS",
+   "link": "https://famimatv.gate-one.co.jp/apply/",
+   "link_kind": "entry"
+  },
+  {
+   "title": "その他抽選でプレゼント島根県産原木乾椎茸こうこ260g締切12/23(水)まで応募Webフォーム条件購入不要主催：JAしまね",
+   "prize": "",
+   "closes": "2026-12-23T23:59:59+09:00",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "simple"
+   ],
+   "labels": [
+    "単純応募"
+   ],
+   "source": "ジッソク 懸賞一覧・SNS",
+   "link": "https://ja-shimane.jp/archives/6924/",
+   "link_kind": "official"
+  },
+  {
+   "title": "島根県産原木乾椎茸こうこ260g(5名様)",
+   "prize": "",
+   "closes": "2026-12-23T23:59:59+09:00",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "simple"
+   ],
+   "labels": [
+    "単純応募"
+   ],
+   "source": "Lucky Dip! オープン懸賞",
+   "link": "https://ja-shimane.jp/archives/6924/",
+   "link_kind": "official"
+  },
+  {
+   "title": "サニパック クリスマスキャンペーン",
+   "prize": "限定デザインのカレンダーまたはクリアファイル",
+   "closes": "2026-12-24T11:59:59+09:00",
+   "winners": 400,
+   "purchase": "free",
+   "conditions": [
+    "sns_follow",
+    "sns_post"
+   ],
+   "labels": [
+    "SNSフォロー必須",
+    "SNSリポスト・投稿・いいね必須"
+   ],
+   "source": "日本サニパック",
+   "link": "https://www.sanipak.jp/media/campaign/a443",
+   "link_kind": "listing"
+  },
+  {
+   "title": "SAPPORO 乾杯をもっとおいしく",
+   "prize": "",
+   "closes": "2026-12-24T16:00:00+09:00",
+   "winners": null,
+   "purchase": "required",
+   "conditions": [
+    "purchase"
+   ],
+   "labels": [
+    "商品購入必須"
+   ],
+   "source": "懸賞リサーチ",
+   "link": "https://www.sapporobeer.jp/campaign/kanto/20261119-line/",
+   "link_kind": "official"
+  },
+  {
+   "title": "抽選でプレゼント直筆サイン入り色紙締切記載なし応募Webフォーム主催：株式会社レンサ(大串ノリコの占い)",
+   "prize": "",
+   "closes": "2026-12-24T17:00:00+09:00",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "existing_member"
+   ],
+   "labels": [
+    "既存会員限定"
+   ],
+   "source": "ジッソク 懸賞一覧・SNS",
+   "link": "https://jissoku.com/kensho/p/52170929cd19.html",
+   "link_kind": "listing"
+  },
+  {
+   "title": "まみれ続けて6周年！感謝まみれキャンペーン",
+   "prize": "",
+   "closes": "2026-12-24T23:59:00+09:00",
+   "winners": null,
+   "purchase": "required",
+   "conditions": [
+    "purchase"
+   ],
+   "labels": [
+    "商品購入必須"
+   ],
+   "source": "懸賞リサーチ",
+   "link": "https://www.fujiya-peko.co.jp/ma-mi-re/6th_cp/",
+   "link_kind": "official"
+  },
+  {
+   "title": "マリンフード 今月のプレゼント 2026年12月",
+   "prize": "北海道 The プレミアムケーキ（フロマージュブリュレ）1箱",
+   "closes": "2026-12-24T23:59:59+09:00",
+   "winners": 300,
+   "purchase": "free",
+   "conditions": [
+    "survey"
+   ],
+   "labels": [
+    "アンケート必須"
+   ],
+   "source": "マリンフード公式",
+   "link": "https://www.marinfood.co.jp/present_m/",
+   "link_kind": "listing"
+  },
+  {
+   "title": "抽選でオーストラリア旅行が当たる！「コアラに会える🐨コアラマットレスでぐっすりキャンペーン」が12月3日にスタート",
+   "prize": "",
+   "closes": "2026-12-24T23:59:59+09:00",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "newsletter"
+   ],
+   "labels": [
+    "メルマガ登録必須"
+   ],
+   "source": "とれまがニュース プレゼント・キャンペーンRSS",
+   "link": "https://news.toremaga.com/life/home/4391721.html",
+   "link_kind": "listing"
+  },
+  {
+   "title": "【応募受付中】投稿者全員に限定バッジプレゼント！#やっぱり濃いシチュー 投稿キャンペーン",
+   "prize": "",
+   "closes": "2026-12-25T23:59:00+09:00",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "quiz",
+    "survey"
+   ],
+   "labels": [
+    "クイズ必須",
+    "アンケート必須"
+   ],
+   "source": "懸賞リサーチ",
+   "link": "https://www.community.sbfoods.co.jp/announcements/lpwja8c1bnzyaqyl",
+   "link_kind": "official"
+  },
+  {
+   "title": "公式Instagramでクリスマスプレゼントキャンペーン開催！特定保健用食品「ナップル(R)ドリンク」を20名様にプレゼント",
+   "prize": "",
+   "closes": "2026-12-25T23:59:00+09:00",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "sns_follow",
+    "sns_post"
+   ],
+   "labels": [
+    "SNSフォロー必須",
+    "SNSリポスト・投稿・いいね必須"
+   ],
+   "source": "とれまがニュース プレゼント・キャンペーンRSS",
+   "link": "https://news.toremaga.com/life/health/4394063.html",
+   "link_kind": "listing"
+  },
+  {
+   "title": "冬のチーズカレンダーでご紹介 チーズ2種プレゼントキャンペーン！｜プレゼント・キャンペーン一覧｜学ぶ・体験｜雪印メグミルク株式会社",
+   "prize": "",
+   "closes": "2026-12-25T23:59:00+09:00",
+   "winners": null,
+   "purchase": "free",
+   "conditions": [
+    "sns_follow"
+   ],
+   "labels": [
+    "SNSフォロー必須"
+   ],
+   "source": "懸賞リサーチ",
+   "link": "https://www.meg-snow.com/fun/campaign/21957/",
+   "link_kind": "official"
+  },
+  {
+   "title": "JTB公式X じぇいとんのクリスマスプレゼントキャンペーン",
+   "prize": "",
+   "closes": "2026-12-25T23:59:59+09:00",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "quiz",
+    "existing_member",
+    "sns_follow"
+   ],
+   "labels": [
+    "クイズ必須",
+    "既存会員限定",
+    "SNSフォロー必須"
+   ],
+   "source": "懸賞リサーチ",
+   "link": "https://www.jtb.co.jp/myjtb/campaign/x_2026christmas/",
+   "link_kind": "official"
+  },
+  {
+   "title": "【猫を飼育されている方】ラタンのゆったりキャットベッド＋猫用ドライフード(2名様)",
+   "prize": "",
+   "closes": "2026-12-25T23:59:59+09:00",
+   "winners": null,
+   "purchase": "free",
+   "conditions": [
+    "quiz",
+    "survey"
+   ],
+   "labels": [
+    "クイズ必須",
+    "アンケート必須"
+   ],
+   "source": "Lucky Dip! オープン懸賞",
+   "link": "https://www.smack.co.jp/campaign/20261201_campaign.html",
+   "link_kind": "official"
+  },
+  {
+   "title": "その他2名抽選で2名様にプレゼント「ラタンのゆったりキャットベッド」と愛猫用フード「Quoli グレインフリー 成猫用まぐろ 540g」締切12/25(金)まで応募Webフォーム…",
+   "prize": "",
+   "closes": "2026-12-25T23:59:59+09:00",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "quiz",
+    "survey"
+   ],
+   "labels": [
+    "クイズ必須",
+    "アンケート必須"
+   ],
+   "source": "ジッソク 懸賞一覧・SNS",
+   "link": "https://www.smack.co.jp/campaign/20261201_campaign.html",
+   "link_kind": "official"
+  },
+  {
+   "title": "ユンケルオリジナルデザイン QUOカード500円 (3名様)",
+   "prize": "",
+   "closes": "2026-12-28T17:00:00+09:00",
+   "winners": null,
+   "purchase": "free",
+   "conditions": [
+    "quiz"
+   ],
+   "labels": [
+    "クイズ必須"
+   ],
+   "source": "Lucky Dip! オープン懸賞",
+   "link": "https://www.yunker.jp/quiz_cp/",
+   "link_kind": "official"
+  },
+  {
+   "title": "200名抽選で200名様にプレゼントバンドルカード残高1万円分締切記載なし応募レシート・購入条件購入が必要主催：株式会社カンム(バンドルカード)",
+   "prize": "",
+   "closes": "2026-12-28T18:59:00+09:00",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "ジッソク 懸賞一覧・SNS",
+   "link": "https://jissoku.com/kensho/p/dce96661da9a.html",
+   "link_kind": "listing"
+  },
+  {
+   "title": "冬のしあわせ贈りものキャンペーン",
+   "prize": "",
+   "closes": "2026-12-28T23:59:00+09:00",
+   "winners": null,
+   "purchase": "required",
+   "conditions": [
+    "purchase",
+    "other"
+   ],
+   "labels": [
+    "商品購入必須",
+    "その他の応募条件あり"
+   ],
+   "source": "懸賞リサーチ",
+   "link": "https://www.morinaga.co.jp/fuyunoshiawasemulticampaign26/",
+   "link_kind": "official"
+  },
+  {
+   "title": "5名抽選で5名様にプレゼントチーズハンバーグ デミグラスソース 20個入（95g×20個 計1.9kg）締切12/28(月)まで応募Webフォーム条件購入不要主催：日本ハム株式会社",
+   "prize": "",
+   "closes": "2026-12-28T23:59:59+09:00",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "ジッソク 懸賞一覧・SNS",
+   "link": "https://www.nipponham-furusato.jp/cp/202612_001",
+   "link_kind": "official"
+  },
+  {
+   "title": "まいにち成長するきみをパウっと応援キャンペーン第二弾｜幼児のみもの",
+   "prize": "",
+   "closes": "2026-12-28T23:59:59+09:00",
+   "winners": null,
+   "purchase": "required",
+   "conditions": [
+    "purchase",
+    "other"
+   ],
+   "labels": [
+    "商品購入必須",
+    "その他の応募条件あり"
+   ],
+   "source": "懸賞リサーチ",
+   "link": "https://cp.glico.com/kidsdrink-2026aw/",
+   "link_kind": "official"
+  },
+  {
+   "title": "アサヒグループ食品 年末どっち派バトルキャンペーン",
+   "prize": "アサヒグループ食品の商品詰め合わせ",
+   "closes": "2026-12-28T23:59:59+09:00",
+   "winners": 100,
+   "purchase": "free",
+   "conditions": [
+    "sns_post"
+   ],
+   "labels": [
+    "SNSリポスト・投稿・いいね必須"
+   ],
+   "source": "アサヒグループ食品",
+   "link": "https://cms.echoes.plus/contents/IKRfSQKCqADssMG1",
+   "link_kind": "listing"
+  },
+  {
+   "title": "JA共済 おいしく食べて、農業応援！食の実りプレゼントキャンペーン",
+   "prize": "",
+   "closes": "2026-12-31T17:00:00+09:00",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "AI調査",
+   "link": "https://social.ja-kyosai.or.jp/qa-cp/",
+   "link_kind": "listing"
+  },
+  {
+   "title": "抽選でプレゼント静岡県産マスクメロン「クラウンメロン」 2玉化粧箱入 ほか締切12/31(木)まで応募Webフォーム条件購入不要主催：JA共済",
+   "prize": "",
+   "closes": "2026-12-31T17:00:00+09:00",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "ジッソク 懸賞一覧・SNS",
+   "link": "https://social.ja-kyosai.or.jp/qa-cp/",
+   "link_kind": "official"
+  },
+  {
+   "title": "12名抽選で12名様にプレゼントコーヒー粉2種セット締切12/31(木)まで応募Webフォーム条件購入不要主催：UCC上島珈琲株式会社",
+   "prize": "",
+   "closes": "2026-12-31T23:59:00+09:00",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "existing_member"
+   ],
+   "labels": [
+    "既存会員限定"
+   ],
+   "source": "ジッソク 懸賞一覧・SNS",
+   "link": "https://store.ucc.co.jp/present_detail.html?present_id=2184",
+   "link_kind": "official"
+  },
+  {
+   "title": "2名抽選で2名様にプレゼント五氣里（千葉県いすみ市） 宿泊券 1泊2日 朝食・夕食付 ほか締切12/15(火)まで応募Webフォーム条件購入不要主催：フォルクスワーゲングループジ…",
+   "prize": "",
+   "closes": "2026-12-31T23:59:00+09:00",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "ジッソク 懸賞一覧・SNS",
+   "link": "https://www.volkswagen.co.jp/ja/magazine/tiguan_lead_cp_sep2026.html",
+   "link_kind": "official"
+  },
+  {
+   "title": "2名抽選で2名様にプレゼント白井屋ホテル（SHIROIYA HOTEL)（群馬県前橋市） 宿泊券1泊2日2食付 ほか締切12/15(火)まで応募Webフォーム条件購入不要主催：V…",
+   "prize": "",
+   "closes": "2026-12-31T23:59:00+09:00",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "ジッソク 懸賞一覧・SNS",
+   "link": "https://www.volkswagen.co.jp/ja/magazine/t-cross_lead_cp_oct2026.html",
+   "link_kind": "official"
+  },
+  {
+   "title": "JAふじ伊豆 つながるチャイムチャレンジ プレゼント",
+   "prize": "イチゴ1ケース",
+   "closes": "2026-12-31T23:59:00+09:00",
+   "winners": 20,
+   "purchase": "free",
+   "conditions": [
+    "survey",
+    "other"
+   ],
+   "labels": [
+    "アンケート必須",
+    "その他の応募条件あり"
+   ],
+   "source": "JAふじ伊豆公式",
+   "link": "https://form.qubo.jp/lxy52dtlo837",
+   "link_kind": "entry"
+  },
+  {
+   "title": "Sansan ＫＢＣオーガスタゴルフトーナメント２０２６ 12月クイズキャンペーン",
+   "prize": "",
+   "closes": "2026-12-31T23:59:59+09:00",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "quiz",
+    "survey"
+   ],
+   "labels": [
+    "クイズ必須",
+    "アンケート必須"
+   ],
+   "source": "AI調査",
+   "link": "https://www.golfdigest.co.jp/special/discover/sansan/2026/quiz/12/",
+   "link_kind": "listing"
+  },
+  {
+   "title": "Webマガジン小樽通 12月読者プレゼント 小樽芸術村 ステンドグラス美術館満喫セット",
+   "prize": "",
+   "closes": "2026-12-31T23:59:59+09:00",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "quiz",
+    "survey"
+   ],
+   "labels": [
+    "クイズ必須",
+    "アンケート必須"
+   ],
+   "source": "AI調査",
+   "link": "https://otaru.gr.jp/project/reader-giveaway",
+   "link_kind": "listing"
+  },
+  {
+   "title": "まろやかココア 190g缶 1ケース(10名様)",
+   "prize": "",
+   "closes": "2026-12-31T23:59:59+09:00",
+   "winners": null,
+   "purchase": "free",
+   "conditions": [
+    "survey",
+    "other"
+   ],
+   "labels": [
+    "アンケート必須",
+    "その他の応募条件あり"
+   ],
+   "source": "Lucky Dip! オープン懸賞",
+   "link": "https://sangaria.co.jp/campaign-top/present/",
+   "link_kind": "official"
+  },
+  {
+   "title": "ギフト券・ポイント5名抽選で5名様にプレゼントJCBギフトカード 5万円分×5名様締切12/31(木)まで応募Webフォーム条件購入不要主催：一般社団法人電池工業会",
+   "prize": "",
+   "closes": "2026-12-31T23:59:59+09:00",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "ジッソク 懸賞一覧・SNS",
+   "link": "https://baj.or.jp/public_relations/battery-quiz/index.html",
+   "link_kind": "official"
+  },
+  {
+   "title": "サンガリア 12月のプレゼント（2026年）",
+   "prize": "まろやかココア 190g缶 1ケース",
+   "closes": "2026-12-31T23:59:59+09:00",
+   "winners": 10,
+   "purchase": "free",
+   "conditions": [
+    "other"
+   ],
+   "labels": [
+    "その他の応募条件あり"
+   ],
+   "source": "日本サンガリア",
+   "link": "https://sangaria.co.jp/campaign-top/present/",
+   "link_kind": "listing"
+  },
+  {
+   "title": "タイムインターメディア 2026年12月 超絶難問ナンプレクイズ",
+   "prize": "",
+   "closes": "2026-12-31T23:59:59+09:00",
+   "winners": null,
+   "purchase": "free",
+   "conditions": [
+    "quiz",
+    "sns_follow",
+    "sns_post",
+    "other"
+   ],
+   "labels": [
+    "クイズ必須",
+    "SNSフォロー必須",
+    "SNSリポスト・投稿・いいね必須",
+    "その他の応募条件あり"
+   ],
+   "source": "AI調査",
+   "link": "https://www.timedia.co.jp/puzzle-campaign-terms/",
+   "link_kind": "listing"
+  },
+  {
+   "title": "ラ・フランス（3kg）(8名様)",
+   "prize": "",
+   "closes": "2026-12-31T23:59:59+09:00",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "simple"
+   ],
+   "labels": [
+    "単純応募"
+   ],
+   "source": "Lucky Dip! オープン懸賞",
+   "link": "https://www.yamagata.nmai.org/present.html",
+   "link_kind": "official"
+  },
+  {
+   "title": "伯方塩業 12月クイズdeプレゼントキャンペーン",
+   "prize": "",
+   "closes": "2026-12-31T23:59:59+09:00",
+   "winners": null,
+   "purchase": "free",
+   "conditions": [
+    "quiz"
+   ],
+   "labels": [
+    "クイズ必須"
+   ],
+   "source": "AI調査",
+   "link": "https://www.hakatanoshio.co.jp/topics/12%E6%9C%88%E3%82%AF%E3%82%A4%E3%82%BAde%E3%83%97%E3%83%AC%E3%82%BC%E3%83%B3%E3%83%88%E3%82%AD%E3%83%A3%E3%83%B3%E3%83%9A%E3%83%BC%E3%83%B3-2/",
+   "link_kind": "listing"
+  },
+  {
+   "title": "月刊スターキャット・年末特大プレゼント",
+   "prize": "",
+   "closes": "2026-12-31T23:59:59+09:00",
+   "winners": null,
+   "purchase": "free",
+   "conditions": [
+    "newsletter"
+   ],
+   "labels": [
+    "メルマガ登録必須"
+   ],
+   "source": "AI調査",
+   "link": "https://www.starcat.co.jp/campaign/present/guide/2026/",
+   "link_kind": "listing"
+  },
+  {
+   "title": "選ぼう！３Ｒキャンペーン2026",
+   "prize": "",
+   "closes": "2026-12-31T23:59:59+09:00",
+   "winners": null,
+   "purchase": "required",
+   "conditions": [
+    "sns_follow",
+    "other"
+   ],
+   "labels": [
+    "SNSフォロー必須",
+    "その他の応募条件あり"
+   ],
+   "source": "環境省",
+   "link": "https://www.re-style.env.go.jp/3r-campaign/2026/",
+   "link_kind": "official"
+  },
+  {
+   "title": "1名抽選で1名様にプレゼント東京（成田）↔カルガリーの往復エコノミークラス航空券（ウエストジェット・直行便）締切1/4(月)まで応募Webフォーム条件購入不要主催：VELTRA",
+   "prize": "",
+   "closes": "2027-01-04T23:59:59+09:00",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "free_member"
+   ],
+   "labels": [
+    "無料会員登録必須"
+   ],
+   "source": "ジッソク 懸賞一覧・SNS",
+   "link": "https://www.veltra.com/jp/special/north-america/canada/alberta-winter/",
+   "link_kind": "official"
+  },
+  {
+   "title": "今月のプレゼント｜キャンペーン情報｜アサヒグループ食品",
+   "prize": "",
+   "closes": "2027-01-05T10:00:00+09:00",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "アサヒグループ食品 今月のプレゼント公式ページ",
+   "link": "https://www.asahi-gf.co.jp/campaign/present/",
+   "link_kind": "listing"
+  },
+  {
+   "title": "モランボンのすき焼のたれ、スープでしゃぶしゃぶとつけだれのセット（計4商品）(100名様)",
+   "prize": "すき焼のたれ・スープでしゃぶしゃぶ・しゃぶしゃぶのつけだれ2種",
+   "closes": "2027-01-05T23:59:59+09:00",
+   "winners": 100,
+   "purchase": "free",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "Lucky Dip! オープン懸賞",
+   "link": "https://www.moranbong.co.jp/knowenjoy/detail/12083.html",
+   "link_kind": "official"
+  },
+  {
+   "title": "SAPPORO 乾杯をもっとおいしく",
+   "prize": "",
+   "closes": "2027-01-06T16:00:00+09:00",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "purchase",
+    "other"
+   ],
+   "labels": [
+    "商品購入必須",
+    "その他の応募条件あり"
+   ],
+   "source": "懸賞リサーチ",
+   "link": "https://www.sapporobeer.jp/campaign/kanto/20261030-line/",
+   "link_kind": "official"
+  },
+  {
+   "title": "SAPPORO 乾杯をもっとおいしく",
+   "prize": "",
+   "closes": "2027-01-06T17:00:00+09:00",
+   "winners": null,
+   "purchase": "required",
+   "conditions": [
+    "purchase",
+    "other"
+   ],
+   "labels": [
+    "商品購入必須",
+    "その他の応募条件あり"
+   ],
+   "source": "懸賞リサーチ",
+   "link": "https://www.sapporobeer.jp/campaign/kouiki/20260915-line/",
+   "link_kind": "official"
+  },
+  {
+   "title": "SAPPORO 乾杯をもっとおいしく",
+   "prize": "",
+   "closes": "2027-01-07T16:00:00+09:00",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "purchase"
+   ],
+   "labels": [
+    "商品購入必須"
+   ],
+   "source": "懸賞リサーチ",
+   "link": "https://www.sapporobeer.jp/campaign/hokkaido/20261110/",
+   "link_kind": "official"
+  },
+  {
+   "title": "5名抽選で5名様にプレゼント『花と野菜のプレミアムブレンド 培養土』締切1/10(日)まで応募Webフォーム条件購入不要主催：株式会社サカタのタネ",
+   "prize": "",
+   "closes": "2027-01-10T23:59:59+09:00",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "ジッソク 懸賞一覧・SNS",
+   "link": "https://sakata-tsushin.com/present/detail_11/",
+   "link_kind": "official"
+  },
+  {
+   "title": "1,000名抽選で1,000名様にプレゼントプレミアム Aコース締切1/11(月)まで応募Webフォーム条件購入不要主催：久光製薬",
+   "prize": "",
+   "closes": "2027-01-11T23:59:00+09:00",
+   "winners": null,
+   "purchase": "free",
+   "conditions": [
+    "quiz",
+    "sns_follow"
+   ],
+   "labels": [
+    "クイズ必須",
+    "SNSフォロー必須"
+   ],
+   "source": "ジッソク 懸賞一覧・SNS",
+   "link": "https://www.hisamitsu.info/feitas/campaign/",
+   "link_kind": "official"
+  },
+  {
+   "title": "まねきねこ・旅くじ",
+   "prize": "",
+   "closes": "2027-01-11T23:59:00+09:00",
+   "winners": null,
+   "purchase": "free",
+   "conditions": [
+    "free_member",
+    "app_install"
+   ],
+   "labels": [
+    "無料会員登録必須",
+    "アプリのインストール必須"
+   ],
+   "source": "AI調査",
+   "link": "https://www.karaokemanekineko.jp/service/47-thank-you/tabikuji/",
+   "link_kind": "listing"
+  },
+  {
+   "title": "フェイタス Zプレミアム 効きめで選ぶ キャンペーン",
+   "prize": "カタログギフト・デジタルギフト",
+   "closes": "2027-01-11T23:59:00+09:00",
+   "winners": 1000,
+   "purchase": "free",
+   "conditions": [
+    "quiz"
+   ],
+   "labels": [
+    "クイズ必須"
+   ],
+   "source": "URL登録",
+   "link": "https://www.hisamitsu.info/feitas/campaign/",
+   "link_kind": "listing"
+  },
+  {
+   "title": "10名抽選で10名様にプレゼント神戸牛 ステーキ用 肩ロース肉430g(計2枚)締切1/11(月)まで応募Webフォーム条件購入不要主催：一般社団法人日本電機工業会",
+   "prize": "神戸牛 ステーキ用 肩ロース肉430g(2枚)（10名） ／ ののじキャベツピーラー スーパーライト(グリーン/イエロー)（100名）",
+   "closes": "2027-01-12T00:00:00+09:00",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "quiz",
+    "sns_follow",
+    "sns_post"
+   ],
+   "labels": [
+    "クイズ必須",
+    "SNSフォロー必須",
+    "SNSリポスト・投稿・いいね必須"
+   ],
+   "source": "ジッソク 懸賞一覧・SNS",
+   "link": "https://www.kanki-day.jp/campaign2026/",
+   "link_kind": "official"
+  },
+  {
+   "title": "日本電機工業会・換気の日クイズ",
+   "prize": "神戸牛 ステーキ用 肩ロース肉430g(2枚)（10名） ／ ののじキャベツピーラー スーパーライト(グリーン/イエロー)（100名）",
+   "closes": "2027-01-12T00:00:00+09:00",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "quiz",
+    "sns_follow",
+    "sns_post"
+   ],
+   "labels": [
+    "クイズ必須",
+    "SNSフォロー必須",
+    "SNSリポスト・投稿・いいね必須"
+   ],
+   "source": "AI調査",
+   "link": "https://www.kanki-day.jp/campaign2026/",
+   "link_kind": "listing"
+  },
+  {
+   "title": "SAPPORO 乾杯をもっとおいしく",
+   "prize": "",
+   "closes": "2027-01-12T12:00:00+09:00",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "purchase",
+    "other"
+   ],
+   "labels": [
+    "商品購入必須",
+    "その他の応募条件あり"
+   ],
+   "source": "懸賞リサーチ",
+   "link": "https://www.sapporobeer.jp/campaign/kyushu/20261012-line/",
+   "link_kind": "official"
+  },
+  {
+   "title": "SAPPORO 乾杯をもっとおいしく",
+   "prize": "",
+   "closes": "2027-01-13T16:00:00+09:00",
+   "winners": null,
+   "purchase": "required",
+   "conditions": [
+    "purchase",
+    "other"
+   ],
+   "labels": [
+    "商品購入必須",
+    "その他の応募条件あり"
+   ],
+   "source": "懸賞リサーチ",
+   "link": "https://www.sapporobeer.jp/campaign/kanto/20261202-line/",
+   "link_kind": "official"
+  },
+  {
+   "title": "SAPPORO 乾杯をもっとおいしく",
+   "prize": "",
+   "closes": "2027-01-14T16:00:00+09:00",
+   "winners": null,
+   "purchase": "required",
+   "conditions": [
+    "purchase"
+   ],
+   "labels": [
+    "商品購入必須"
+   ],
+   "source": "懸賞リサーチ",
+   "link": "https://www.sapporobeer.jp/campaign/kouiki/20261112-line/",
+   "link_kind": "official"
+  },
+  {
+   "title": "10名抽選で10名様にプレゼントスタジオアリス撮影無料券締切1/15(金)まで応募Webフォーム条件購入不要主催：スタジオアリス",
+   "prize": "",
+   "closes": "2027-01-15T23:59:59+09:00",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "ジッソク 懸賞一覧・SNS",
+   "link": "https://www.studio-alice.co.jp/info/present/detail.php?id=12",
+   "link_kind": "official"
+  },
+  {
+   "title": "【SNSプレゼントキャンペーン】『セブン』4K版 日本公開30周年記念、12月4日（金）より全国リバイバル上映！限定オリジナルTシャツが当たる！",
+   "prize": "『セブン』4K版 オリジナルTシャツ（SNS応募分）",
+   "closes": "2027-01-15T23:59:59+09:00",
+   "winners": 7,
+   "purchase": "free",
+   "conditions": [
+    "sns_follow",
+    "sns_post",
+    "purchase"
+   ],
+   "labels": [
+    "SNSフォロー必須",
+    "SNSリポスト・投稿・いいね必須",
+    "商品購入必須"
+   ],
+   "source": "とれまがニュース プレゼント・キャンペーンRSS",
+   "link": "https://news.toremaga.com/entertainment/movie/4390424.html",
+   "link_kind": "listing"
+  },
+  {
+   "title": "セメダインC 米寿記念キャンペーン",
+   "prize": "米寿記念セット、純金キャップ付きセメダインC",
+   "closes": "2027-01-18T23:59:00+09:00",
+   "winners": 501,
+   "purchase": "free",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "セメダイン公式",
+   "link": "https://form.run/@cemedine-QPg5oslboL0gKRLyKtLY",
+   "link_kind": "entry"
+  },
+  {
+   "title": "森永甘酒 わたしをいたわる甘酒時間プレゼントキャンペーン",
+   "prize": "",
+   "closes": "2027-01-29T23:59:00+09:00",
+   "winners": null,
+   "purchase": "required",
+   "conditions": [
+    "free_member",
+    "purchase",
+    "other"
+   ],
+   "labels": [
+    "無料会員登録必須",
+    "商品購入必須",
+    "その他の応募条件あり"
+   ],
+   "source": "懸賞リサーチ",
+   "link": "https://www.morinaga.co.jp/amazake/present-2026winter/",
+   "link_kind": "official"
+  },
+  {
+   "title": "北海道と全国をくらべてみた!牛乳白書キャンペーン 第1弾",
+   "prize": "ハーゲンダッツ ギフト券、北海道産品のギフト",
+   "closes": "2027-01-31T23:59:00+09:00",
+   "winners": 408,
+   "purchase": "free",
+   "conditions": [
+    "sns_post",
+    "purchase",
+    "survey"
+   ],
+   "labels": [
+    "SNSリポスト・投稿・いいね必須",
+    "商品購入必須",
+    "アンケート必須"
+   ],
+   "source": "URL登録",
+   "link": "https://x.com/milklandhokkaid",
+   "link_kind": "entry"
+  },
+  {
+   "title": "豪華賞品が当たる★「いっしょにあそぼ」シリーズ400万部突破記念キャンペーン 2027/1/31〆",
+   "prize": "",
+   "closes": "2027-01-31T23:59:00+09:00",
+   "winners": null,
+   "purchase": "required",
+   "conditions": [
+    "purchase"
+   ],
+   "labels": [
+    "商品購入必須"
+   ],
+   "source": "懸賞リサーチ",
+   "link": "https://gkp-koushiki.gakken.jp/2026/11/02/102319/",
+   "link_kind": "official"
+  },
+  {
+   "title": "100名抽選で100名様にプレゼントおもちゃ締切1/31(日)まで応募Webフォーム条件購入不要主催：株式会社 トイカード",
+   "prize": "",
+   "closes": "2027-01-31T23:59:59+09:00",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "quiz",
+    "survey"
+   ],
+   "labels": [
+    "クイズ必須",
+    "アンケート必須"
+   ],
+   "source": "ジッソク 懸賞一覧・SNS",
+   "link": "https://toycard.co.jp/news/2026/1201_171.html",
+   "link_kind": "official"
+  },
+  {
+   "title": "その他10名抽選で10名様にプレゼント東京産イチゴ締切1/31(日)まで応募Webフォーム条件購入不要主催：JA東京アグリパーク",
+   "prize": "",
+   "closes": "2027-01-31T23:59:59+09:00",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "ジッソク 懸賞一覧・SNS",
+   "link": "https://mailmagazine.agripark.tokyo/present/2026/028/",
+   "link_kind": "official"
+  },
+  {
+   "title": "SAPPORO 乾杯をもっとおいしく",
+   "prize": "",
+   "closes": "2027-02-15T12:00:00+09:00",
+   "winners": null,
+   "purchase": "free",
+   "conditions": [
+    "purchase"
+   ],
+   "labels": [
+    "商品購入必須"
+   ],
+   "source": "懸賞リサーチ",
+   "link": "https://www.sapporobeer.jp/campaign/kanto/20261207-line/",
+   "link_kind": "official"
+  },
+  {
+   "title": "SAPPORO 乾杯をもっとおいしく",
+   "prize": "",
+   "closes": "2027-02-15T16:00:00+09:00",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "purchase"
+   ],
+   "labels": [
+    "商品購入必須"
+   ],
+   "source": "懸賞リサーチ",
+   "link": "https://www.sapporobeer.jp/campaign/kinki/20261127/",
+   "link_kind": "official"
+  },
+  {
+   "title": "グリコ くらし応援キャンペーン",
+   "prize": "",
+   "closes": "2027-02-15T23:59:00+09:00",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "purchase",
+    "other"
+   ],
+   "labels": [
+    "商品購入必須",
+    "その他の応募条件あり"
+   ],
+   "source": "懸賞リサーチ",
+   "link": "https://cp.glico.com/foods-2026aw/",
+   "link_kind": "official"
+  },
+  {
+   "title": "SAPPORO 乾杯をもっとおいしく",
+   "prize": "",
+   "closes": "2027-02-26T23:00:00+09:00",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "懸賞リサーチ",
+   "link": "https://www.sapporobeer.jp/campaign/kouiki/20261117/",
+   "link_kind": "official"
+  },
+  {
+   "title": "100名抽選で100名様にプレゼントロカボナッツ10周年限定賞品など締切2/28(日)まで応募Webフォーム条件購入不要主催：株式会社デルタインターナショナル",
+   "prize": "",
+   "closes": "2027-02-28T23:59:00+09:00",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "ジッソク 懸賞一覧・SNS",
+   "link": "https://www.delta-i.co.jp/special-locabo/",
+   "link_kind": "official"
+  },
+  {
+   "title": "10月～2月出発で最大15,000ポイント！旅するたびにポイントアップキャンペーン",
+   "prize": "",
+   "closes": "2027-02-28T23:59:59+09:00",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "懸賞リサーチ",
+   "link": "https://www.jtb.co.jp/myjtb/campaign/tabitabi/",
+   "link_kind": "official"
+  },
+  {
+   "title": "SAPPORO 乾杯をもっとおいしく",
+   "prize": "",
+   "closes": "2027-02-28T23:59:59+09:00",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "other"
+   ],
+   "labels": [
+    "その他の応募条件あり"
+   ],
+   "source": "懸賞リサーチ",
+   "link": "https://www.sapporobeer.jp/campaign/beer/20261201/",
+   "link_kind": "official"
+  },
+  {
+   "title": "大島椿・創業100周年エピソード募集",
+   "prize": "",
+   "closes": "2027-02-28T23:59:59+09:00",
+   "winners": null,
+   "purchase": "free",
+   "conditions": [
+    "survey"
+   ],
+   "labels": [
+    "アンケート必須"
+   ],
+   "source": "AI調査",
+   "link": "https://forms.gle/mdrKY1Md4ny3DQWJ8",
+   "link_kind": "entry"
+  },
+  {
+   "title": "抽選でプレゼントPayPayポイント10万円相当締切2/28(日)まで応募Webフォーム条件購入不要主催：SoftBank",
+   "prize": "",
+   "closes": "2027-02-28T23:59:59+09:00",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "quiz",
+    "survey"
+   ],
+   "labels": [
+    "クイズ必須",
+    "アンケート必須"
+   ],
+   "source": "ジッソク 懸賞一覧・SNS",
+   "link": "https://www.softbank.jp/mobile/campaigns/list/oiwai-super-chusen/",
+   "link_kind": "official"
+  },
+  {
+   "title": "SAPPORO 乾杯をもっとおいしく",
+   "prize": "",
+   "closes": "2027-03-01T16:00:00+09:00",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "purchase"
+   ],
+   "labels": [
+    "商品購入必須"
+   ],
+   "source": "懸賞リサーチ",
+   "link": "https://www.sapporobeer.jp/campaign/chugoku/20261124-line/",
+   "link_kind": "official"
+  },
+  {
+   "title": "SAPPORO 乾杯をもっとおいしく",
+   "prize": "",
+   "closes": "2027-03-31T16:00:00+09:00",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "purchase"
+   ],
+   "labels": [
+    "商品購入必須"
+   ],
+   "source": "懸賞リサーチ",
+   "link": "https://www.sapporobeer.jp/campaign/chubu/20261201/",
+   "link_kind": "official"
+  },
+  {
+   "title": "1名抽選で1名様にプレゼントヒルトン·オナーズ100万ポイント締切3/31(水)まで応募Webフォーム条件購入不要主催：Hilton Grand Vacations Japan …",
+   "prize": "",
+   "closes": "2027-03-31T23:59:59+09:00",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "ジッソク 懸賞一覧・SNS",
+   "link": "https://www.hgvc.co.jp/2026sdv/91373",
+   "link_kind": "official"
+  },
+  {
+   "title": "PERONI 香りの新体験セットキャンペーン",
+   "prize": "",
+   "closes": "2027-03-31T23:59:59+09:00",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "purchase"
+   ],
+   "labels": [
+    "商品購入必須"
+   ],
+   "source": "懸賞リサーチ",
+   "link": "https://peroni-wintercp-2026.com/",
+   "link_kind": "official"
+  },
+  {
+   "title": "お子様連れファミタビ応援！3,000ポイントキャンペーン",
+   "prize": "",
+   "closes": "2027-03-31T23:59:59+09:00",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "懸賞リサーチ",
+   "link": "https://www.jtb.co.jp/myjtb/campaign/family/family26-01/",
+   "link_kind": "official"
+  },
+  {
+   "title": "旅カード情報メルマガ新規受信登録で1,000ポイント還元！キャンペーン",
+   "prize": "",
+   "closes": "2027-03-31T23:59:59+09:00",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "existing_member"
+   ],
+   "labels": [
+    "既存会員限定"
+   ],
+   "source": "懸賞リサーチ",
+   "link": "https://www.jtb.co.jp/myjtb/card/campaign/2600602/index.asp",
+   "link_kind": "official"
+  },
+  {
+   "title": "『ヤンカレ～やんちゃな彼氏と未来のお嫁さん～』購入者100名にミニ冊子をプレゼント！【2026/11/25(水)～2027/5/31(月)】",
+   "prize": "",
+   "closes": "2027-05-31T23:59:00+09:00",
+   "winners": null,
+   "purchase": "required",
+   "conditions": [
+    "purchase",
+    "other"
+   ],
+   "labels": [
+    "商品購入必須",
+    "その他の応募条件あり"
+   ],
+   "source": "懸賞リサーチ",
+   "link": "https://gkp-koushiki.gakken.jp/2026/11/24/103042/",
+   "link_kind": "official"
+  }
+ ]
+}
