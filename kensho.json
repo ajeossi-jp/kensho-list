@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "generated": "2026-12-11T10:28:46+09:00",
- "digest": "dfa63735a0bf8df317a5dedef3677d2c9de62fa78023110b1e84a743c4284bf3",
- "count": 99,
+ "generated": "2026-12-11T10:34:49+09:00",
+ "digest": "2fd427e90bdacd049ef5563b58f1b090f9a650532edc04a3d10365042b577535",
+ "count": 101,
  "items": [
   {
    "title": "【Xプレゼントキャンペーン】トップコスプレイヤー・えなこがコスプレをやめていた2年間を初めて明かすフォトエッセイ『復讐を着る』12/4（金）発売。抽選で5名様にえなこ氏直筆のサイ…",
@@ -530,6 +530,22 @@
    ],
    "source": "懸賞リサーチ",
    "link": "https://www.fujiya-peko.co.jp/ma-mi-re/6th_cp/",
+   "link_kind": "official"
+  },
+  {
+   "title": "その他2名抽選で2名様にプレゼント細工「祝亀」または「祝酉」締切12/24(木)まで応募Webフォーム条件購入不要主催：チルチンびと広場",
+   "prize": "",
+   "closes": "2026-12-24T23:59:59+09:00",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "ジッソク SNS不要・Web応募",
+   "link": "https://www.chilchinbito-hiroba.jp/present/",
    "link_kind": "official"
   },
   {
@@ -1558,6 +1574,22 @@
    ],
    "source": "懸賞リサーチ",
    "link": "https://www.sapporobeer.jp/campaign/beer/20261201/",
+   "link_kind": "official"
+  },
+  {
+   "title": "ギフト券・ポイント50名抽選で50名様にプレゼントJCB商品券 1万円分締切2/28(日)まで応募Webフォーム条件購入不要主催：一般社団法人ＪＢＲＣ",
+   "prize": "",
+   "closes": "2027-02-28T23:59:59+09:00",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "other"
+   ],
+   "labels": [
+    "その他の応募条件あり"
+   ],
+   "source": "ジッソク SNS不要・Web応募",
+   "link": "https://www.jbrc-mob.com/campaign/agreement.php",
    "link_kind": "official"
   },
   {
