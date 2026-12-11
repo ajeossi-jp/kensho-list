@@ -1,45 +1,9 @@
 {
  "schema": 1,
- "generated": "2026-12-11T10:39:49+09:00",
- "digest": "cee7cd7befcb9ce6ab4133725acc9edb9ab94c738be0d43ec369ba4634598ca1",
- "count": 101,
+ "generated": "2026-12-12T06:40:51+09:00",
+ "digest": "59dcc6c87cd93c364abf29e181d5b1f62665f200b6919aaa8970652c63d938de",
+ "count": 99,
  "items": [
-  {
-   "title": "【Xプレゼントキャンペーン】トップコスプレイヤー・えなこがコスプレをやめていた2年間を初めて明かすフォトエッセイ『復讐を着る』12/4（金）発売。抽選で5名様にえなこ氏直筆のサイ…",
-   "prize": "えなこ直筆サイン色紙",
-   "closes": "2026-12-11T23:59:59+09:00",
-   "winners": 5,
-   "purchase": "free",
-   "conditions": [
-    "sns_follow",
-    "sns_post"
-   ],
-   "labels": [
-    "SNSフォロー必須",
-    "SNSリポスト・投稿・いいね必須"
-   ],
-   "source": "とれまがニュース プレゼント・キャンペーンRSS",
-   "link": "https://x.com/kadokawa_nf",
-   "link_kind": "entry"
-  },
-  {
-   "title": "キュレル「無敵の冬、はじめる。」キャンペーン",
-   "prize": "キュレルのサンプルセット",
-   "closes": "2026-12-11T23:59:59+09:00",
-   "winners": 20000,
-   "purchase": "free",
-   "conditions": [
-    "survey",
-    "other"
-   ],
-   "labels": [
-    "アンケート必須",
-    "その他の応募条件あり"
-   ],
-   "source": "花王",
-   "link": "https://www.kao-kirei.com/ja/official/curel/special/26wintercp/terms/",
-   "link_kind": "official"
-  },
   {
    "title": "ダンディーQUOカードプレゼントキャンペーン",
    "prize": "オリジナルQUOカード 1,000円分",
@@ -247,12 +211,12 @@
    "winners": null,
    "purchase": "required",
    "conditions": [
-    "existing_member",
+    "free_member",
     "purchase",
     "other"
    ],
    "labels": [
-    "既存会員限定",
+    "無料会員登録必須",
     "商品購入必須",
     "その他の応募条件あり"
    ],
