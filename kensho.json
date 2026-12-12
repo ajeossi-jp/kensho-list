@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "generated": "2026-12-12T11:26:09+09:00",
- "digest": "57ee965bcc7a7673616ace2d6b1a12b9ebc035ba48873fef55d57a4e34cf16c6",
- "count": 169,
+ "generated": "2026-12-12T11:32:28+09:00",
+ "digest": "d39d5cd9eb406181055dfd3c88d5664df2b777b83cf90305b41af3e0e25aa0be",
+ "count": 170,
  "items": [
   {
    "title": "ギフト券・ポイント12/12(土)締切1名抽選で1名様にプレゼント500ポイント締切12/12(土)まで主催：dショッピング @lecter_HL",
@@ -1498,6 +1498,23 @@
     "応募条件不明"
    ],
    "source": "ジッソク 懸賞一覧・SNS",
+   "link": "https://www.nipponham-furusato.jp/cp/202612_001",
+   "link_kind": "official"
+  },
+  {
+   "title": "三重県木曽岬町“チーズハンバーグデミグラスソース”",
+   "prize": "",
+   "closes": "2026-12-28T23:59:59+09:00",
+   "unconfirmed": "",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "懸賞ニュース",
    "link": "https://www.nipponham-furusato.jp/cp/202612_001",
    "link_kind": "official"
   },
