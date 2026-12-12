@@ -1,9 +1,26 @@
 {
  "schema": 1,
- "generated": "2026-12-12T10:43:06+09:00",
- "digest": "d5a7fe1a22f18e440eed9f13829bc835beb13a5591bb2fa00af4faf3734f9bed",
- "count": 152,
+ "generated": "2026-12-12T10:43:57+09:00",
+ "digest": "e93084b169d4640603a78ae1982e55991768f04237d83a0941f2e1a8a7573fbd",
+ "count": 158,
  "items": [
+  {
+   "title": "ギフト券・ポイント12/12(土)締切1名抽選で1名様にプレゼント500ポイント締切12/12(土)まで主催：dショッピング @lecter_HL",
+   "prize": "",
+   "closes": "2026-12-12T23:59:59+09:00",
+   "unconfirmed": "estimated",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "ジッソク 懸賞一覧・SNS",
+   "link": "https://jissoku.com/kensho/p/a23214535bcb.html",
+   "link_kind": "listing"
+  },
   {
    "title": "ダンディーQUOカードプレゼントキャンペーン",
    "prize": "オリジナルQUOカード 1,000円分",
@@ -22,7 +39,7 @@
    "link_kind": "entry"
   },
   {
-   "title": "10名抽選で10名様にプレゼントおそうじグッズ締切12/13(日)まで応募その他主催：カジタク @kajitaku_jp",
+   "title": "12/13(日)締切10名抽選で10名様にプレゼントおそうじグッズ締切12/13(日)まで応募その他主催：カジタク @kajitaku_jp",
    "prize": "",
    "closes": "2026-12-13T23:59:59+09:00",
    "unconfirmed": "estimated",
@@ -39,7 +56,7 @@
    "link_kind": "listing"
   },
   {
-   "title": "10名抽選で10名様にプレゼント大掃除に役立つアイテム締切12/13(日)まで応募その他条件購入不要主催：カジタク @kajitaku_jp",
+   "title": "12/13(日)締切10名抽選で10名様にプレゼント大掃除に役立つアイテム締切12/13(日)まで応募その他条件購入不要主催：カジタク @kajitaku_jp",
    "prize": "",
    "closes": "2026-12-13T23:59:59+09:00",
    "unconfirmed": "estimated",
@@ -68,7 +85,7 @@
    "labels": [
     "応募条件不明"
    ],
-   "source": "ジッソク SNS不要・Web応募",
+   "source": "ジッソク 懸賞一覧・SNS",
    "link": "https://www.biteki.com/3081527/",
    "link_kind": "official"
   },
@@ -85,12 +102,12 @@
    "labels": [
     "応募条件不明"
    ],
-   "source": "ジッソク SNS不要・Web応募",
+   "source": "ジッソク 懸賞一覧・SNS",
    "link": "https://jissoku.com/kensho/p/e22ed7a4a3b5.html",
    "link_kind": "listing"
   },
   {
-   "title": "ギフト券・ポイント1,022名抽選で1,022名様にプレゼントデジタルギフト2,000円分締切12/13(日)まで主催：セカンドストリート @ju3_da",
+   "title": "ギフト券・ポイント12/13(日)締切1,022名抽選で1,022名様にプレゼントデジタルギフト2,000円分締切12/13(日)まで主催：セカンドストリート @ju3_da",
    "prize": "",
    "closes": "2026-12-13T23:59:59+09:00",
    "unconfirmed": "estimated",
@@ -107,7 +124,7 @@
    "link_kind": "listing"
   },
   {
-   "title": "ギフト券・ポイント50名その場で当たりが分かる（50名）QUOカードPay1,000円分締切12/13(日)まで条件購入不要主催：東急ふるさとパレット @ju3_da",
+   "title": "ギフト券・ポイント12/13(日)締切50名その場で当たりが分かる（50名）QUOカードPay1,000円分締切12/13(日)まで条件購入不要主催：東急ふるさとパレット @ju…",
    "prize": "",
    "closes": "2026-12-13T23:59:59+09:00",
    "unconfirmed": "estimated",
@@ -136,12 +153,12 @@
    "labels": [
     "応募条件不明"
    ],
-   "source": "ジッソク SNS不要・Web応募",
+   "source": "ジッソク 懸賞一覧・SNS",
    "link": "https://jissoku.com/kensho/p/2e4f19b95bf6.html",
    "link_kind": "listing"
   },
   {
-   "title": "日用品・雑貨10名抽選で10名様にプレゼント大掃除に役立つおそうじグッズ締切12/13(日)まで応募その他条件購入不要主催：カジタク @kajitaku_jp",
+   "title": "日用品・雑貨12/13(日)締切10名抽選で10名様にプレゼント大掃除に役立つおそうじグッズ締切12/13(日)まで応募その他条件購入不要主催：カジタク @kajitaku_jp",
    "prize": "",
    "closes": "2026-12-13T23:59:59+09:00",
    "unconfirmed": "estimated",
@@ -212,7 +229,7 @@
    "labels": [
     "商品購入必須"
    ],
-   "source": "ジッソク SNS不要・Web応募",
+   "source": "ジッソク 懸賞一覧・SNS",
    "link": "https://www.byd.com/jp/event-campaign/racco-kyushu2026",
    "link_kind": "official"
   },
@@ -229,7 +246,7 @@
    "labels": [
     "単純応募"
    ],
-   "source": "ジッソク SNS不要・Web応募",
+   "source": "ジッソク 懸賞一覧・SNS",
    "link": "https://heat-hayabusa.com/2026/12/01/present-campaign-50/",
    "link_kind": "official"
   },
@@ -246,7 +263,7 @@
    "labels": [
     "単純応募"
    ],
-   "source": "ジッソク SNS不要・Web応募",
+   "source": "ジッソク 懸賞一覧・SNS",
    "link": "https://www.cityline.co.jp/archives/9987",
    "link_kind": "official"
   },
@@ -263,7 +280,7 @@
    "labels": [
     "その他の応募条件あり"
    ],
-   "source": "ジッソク SNS不要・Web応募",
+   "source": "ジッソク 懸賞一覧・SNS",
    "link": "https://www.seisankanri.net/",
    "link_kind": "official"
   },
@@ -280,7 +297,7 @@
    "labels": [
     "応募条件不明"
    ],
-   "source": "ジッソク SNS不要・Web応募",
+   "source": "ジッソク 懸賞一覧・SNS",
    "link": "https://www.tbs.co.jp/kanran/check/26_68th_recordaward.html",
    "link_kind": "official"
   },
@@ -371,7 +388,7 @@
    "labels": [
     "その他の応募条件あり"
    ],
-   "source": "ジッソク SNS不要・Web応募",
+   "source": "ジッソク 懸賞一覧・SNS",
    "link": "https://tokusengai.com/_ct/17716705",
    "link_kind": "official"
   },
@@ -388,7 +405,7 @@
    "labels": [
     "応募条件不明"
    ],
-   "source": "ジッソク SNS不要・Web応募",
+   "source": "ジッソク 懸賞一覧・SNS",
    "link": "https://www.zennoh.or.jp/am/present/",
    "link_kind": "official"
   },
@@ -405,7 +422,7 @@
    "labels": [
     "応募条件不明"
    ],
-   "source": "ジッソク SNS不要・Web応募",
+   "source": "ジッソク 懸賞一覧・SNS",
    "link": "https://www.fancl.co.jp/service/favorite/index.html",
    "link_kind": "official"
   },
@@ -422,7 +439,7 @@
    "labels": [
     "応募条件不明"
    ],
-   "source": "ジッソク SNS不要・Web応募",
+   "source": "ジッソク 懸賞一覧・SNS",
    "link": "https://jissoku.com/kensho/p/2c463614f43f.html",
    "link_kind": "listing"
   },
@@ -473,7 +490,7 @@
    "labels": [
     "商品購入必須"
    ],
-   "source": "ジッソク SNS不要・Web応募",
+   "source": "ジッソク 懸賞一覧・SNS",
    "link": "https://and.kagome.co.jp/article/blog/message/139696/",
    "link_kind": "official"
   },
@@ -490,7 +507,7 @@
    "labels": [
     "その他の応募条件あり"
    ],
-   "source": "ジッソク SNS不要・Web応募",
+   "source": "ジッソク 懸賞一覧・SNS",
    "link": "https://jissoku.com/kensho/p/8908fca9a4c0.html",
    "link_kind": "listing"
   },
@@ -512,6 +529,23 @@
    "link_kind": "listing"
   },
   {
+   "title": "本・マンガ・映画抽選でプレゼントサンリオ子供向け書籍締切12/15(火)まで応募その他条件購入不要主催：辰巳出版 @tatsumi_life_",
+   "prize": "",
+   "closes": "2026-12-15T23:59:59+09:00",
+   "unconfirmed": "estimated",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "ジッソク 懸賞一覧・SNS",
+   "link": "https://jissoku.com/kensho/p/ed48ed3da1c1.html",
+   "link_kind": "listing"
+  },
+  {
    "title": "18名抽選で18名様にプレゼント【MTG シックスパッド】 ボディフィット3締切12/16(水)まで応募Webフォーム条件購入不要主催：株式会社光文社",
    "prize": "",
    "closes": "2026-12-16T23:59:59+09:00",
@@ -524,7 +558,7 @@
    "labels": [
     "応募条件不明"
    ],
-   "source": "ジッソク SNS不要・Web応募",
+   "source": "ジッソク 懸賞一覧・SNS",
    "link": "https://jissoku.com/kensho/p/9aa07aee572c.html",
    "link_kind": "listing"
   },
@@ -543,7 +577,7 @@
     "無料会員登録必須",
     "アンケート必須"
    ],
-   "source": "ジッソク SNS不要・Web応募",
+   "source": "ジッソク 懸賞一覧・SNS",
    "link": "https://www.veltra.com/jp/special/africa/south-africa/come-find-your-joy/",
    "link_kind": "official"
   },
@@ -560,7 +594,7 @@
    "labels": [
     "応募条件不明"
    ],
-   "source": "ジッソク SNS不要・Web応募",
+   "source": "ジッソク 懸賞一覧・SNS",
    "link": "https://be-story.jp/present/298300/",
    "link_kind": "official"
   },
@@ -611,7 +645,7 @@
    "labels": [
     "応募条件不明"
    ],
-   "source": "ジッソク SNS不要・Web応募",
+   "source": "ジッソク 懸賞一覧・SNS",
    "link": "https://www.oita-press.co.jp/1010000000/2026/12/03/JDC2026120200859",
    "link_kind": "official"
   },
@@ -628,7 +662,7 @@
    "labels": [
     "応募条件不明"
    ],
-   "source": "ジッソク SNS不要・Web応募",
+   "source": "ジッソク 懸賞一覧・SNS",
    "link": "https://genki-mama.com/articles/1Cx84",
    "link_kind": "official"
   },
@@ -647,6 +681,23 @@
    ],
    "source": "ジッソク 懸賞一覧・SNS",
    "link": "https://jissoku.com/kensho/p/d0b6c8a6a78d.html",
+   "link_kind": "listing"
+  },
+  {
+   "title": "本・マンガ・映画抽選でプレゼント新刊書籍締切12/18(金)まで応募その他条件購入不要主催：辰巳出版 @natsukashi_jp",
+   "prize": "",
+   "closes": "2026-12-18T23:59:59+09:00",
+   "unconfirmed": "estimated",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "ジッソク 懸賞一覧・SNS",
+   "link": "https://jissoku.com/kensho/p/48bddae58b59.html",
    "link_kind": "listing"
   },
   {
@@ -679,7 +730,7 @@
    "labels": [
     "応募条件不明"
    ],
-   "source": "ジッソク SNS不要・Web応募",
+   "source": "ジッソク 懸賞一覧・SNS",
    "link": "https://www.web.tokyochuo.net/blank-10",
    "link_kind": "official"
   },
@@ -696,7 +747,7 @@
    "labels": [
     "アンケート必須"
    ],
-   "source": "ジッソク SNS不要・Web応募",
+   "source": "ジッソク 懸賞一覧・SNS",
    "link": "https://otamalife-fukushima.jp/campaign/2026/",
    "link_kind": "official"
   },
@@ -800,7 +851,7 @@
    "labels": [
     "アンケート必須"
    ],
-   "source": "ジッソク SNS不要・Web応募",
+   "source": "ジッソク 懸賞一覧・SNS",
    "link": "https://www.kankou-shimane.com/shimaneengi2026/campaign.html",
    "link_kind": "official"
   },
@@ -817,7 +868,7 @@
    "labels": [
     "応募条件不明"
    ],
-   "source": "ジッソク SNS不要・Web応募",
+   "source": "ジッソク 懸賞一覧・SNS",
    "link": "https://goods.jccu.coop/cp/hccp2026/",
    "link_kind": "official"
   },
@@ -851,7 +902,7 @@
    "labels": [
     "アンケート必須"
    ],
-   "source": "ジッソク SNS不要・Web応募",
+   "source": "ジッソク 懸賞一覧・SNS",
    "link": "https://hugkum.sho.jp/817982",
    "link_kind": "official"
   },
@@ -919,7 +970,7 @@
    "labels": [
     "応募条件不明"
    ],
-   "source": "ジッソク SNS不要・Web応募",
+   "source": "ジッソク 懸賞一覧・SNS",
    "link": "https://jissoku.com/kensho/p/5e55e9da459b.html",
    "link_kind": "listing"
   },
@@ -936,7 +987,7 @@
    "labels": [
     "応募条件不明"
    ],
-   "source": "ジッソク SNS不要・Web応募",
+   "source": "ジッソク 懸賞一覧・SNS",
    "link": "https://jissoku.com/kensho/p/a4302b957bc0.html",
    "link_kind": "listing"
   },
@@ -953,7 +1004,7 @@
    "labels": [
     "応募条件不明"
    ],
-   "source": "ジッソク SNS不要・Web応募",
+   "source": "ジッソク 懸賞一覧・SNS",
    "link": "https://www.daiichisankyo-hc.co.jp/site_lulu/lulu-a/75th/",
    "link_kind": "official"
   },
@@ -970,7 +1021,7 @@
    "labels": [
     "単純応募"
    ],
-   "source": "ジッソク SNS不要・Web応募",
+   "source": "ジッソク 懸賞一覧・SNS",
    "link": "https://ja-shimane.jp/archives/6924/",
    "link_kind": "official"
   },
@@ -1055,7 +1106,7 @@
    "labels": [
     "応募条件不明"
    ],
-   "source": "ジッソク SNS不要・Web応募",
+   "source": "ジッソク 懸賞一覧・SNS",
    "link": "https://jissoku.com/kensho/p/76041e4bbb69.html",
    "link_kind": "listing"
   },
@@ -1072,7 +1123,7 @@
    "labels": [
     "単純応募"
    ],
-   "source": "ジッソク SNS不要・Web応募",
+   "source": "ジッソク 懸賞一覧・SNS",
    "link": "https://www.chilchinbito-hiroba.jp/present/",
    "link_kind": "official"
   },
@@ -1106,7 +1157,7 @@
    "labels": [
     "応募条件不明"
    ],
-   "source": "ジッソク SNS不要・Web応募",
+   "source": "ジッソク 懸賞一覧・SNS",
    "link": "https://www.daiichisankyo-hc.co.jp/kenko-bijuku/present/",
    "link_kind": "official"
   },
@@ -1174,7 +1225,7 @@
    "labels": [
     "アンケート必須"
    ],
-   "source": "ジッソク SNS不要・Web応募",
+   "source": "ジッソク 懸賞一覧・SNS",
    "link": "https://www.smack.co.jp/campaign/20261201_campaign.html",
    "link_kind": "official"
   },
@@ -1196,6 +1247,23 @@
    "link_kind": "official"
   },
   {
+   "title": "抽選でプレゼントタイムズプレイスで使える商品券など締切12/25(金)まで応募店頭主催：近鉄リテーリング(Time's Place西大寺)",
+   "prize": "",
+   "closes": "2026-12-25T23:59:59+09:00",
+   "unconfirmed": "estimated",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "other"
+   ],
+   "labels": [
+    "その他の応募条件あり"
+   ],
+   "source": "ジッソク 懸賞一覧・SNS",
+   "link": "https://jissoku.com/kensho/p/d58cf81a4723.html",
+   "link_kind": "listing"
+  },
+  {
    "title": "抽選でプレゼントハワイ旅行(3泊5日)締切12/25(金)まで応募Webフォーム条件購入不要主催：昭和西川【公式】",
    "prize": "",
    "closes": "2026-12-25T23:59:59+09:00",
@@ -1208,7 +1276,7 @@
    "labels": [
     "応募条件不明"
    ],
-   "source": "ジッソク SNS不要・Web応募",
+   "source": "ジッソク 懸賞一覧・SNS",
    "link": "https://jissoku.com/kensho/p/ff6dc906de33.html",
    "link_kind": "listing"
   },
@@ -1259,7 +1327,7 @@
    "labels": [
     "応募条件不明"
    ],
-   "source": "ジッソク SNS不要・Web応募",
+   "source": "ジッソク 懸賞一覧・SNS",
    "link": "https://jissoku.com/kensho/p/d4288dacc25e.html",
    "link_kind": "listing"
   },
@@ -1276,7 +1344,7 @@
    "labels": [
     "その他の応募条件あり"
    ],
-   "source": "ジッソク SNS不要・Web応募",
+   "source": "ジッソク 懸賞一覧・SNS",
    "link": "https://www.fujidream.co.jp/campaign/aichi-members2026/",
    "link_kind": "official"
   },
@@ -1327,7 +1395,7 @@
    "labels": [
     "応募条件不明"
    ],
-   "source": "ジッソク SNS不要・Web応募",
+   "source": "ジッソク 懸賞一覧・SNS",
    "link": "https://www.nipponham-furusato.jp/cp/202612_001",
    "link_kind": "official"
   },
@@ -1344,7 +1412,7 @@
    "labels": [
     "応募条件不明"
    ],
-   "source": "ジッソク SNS不要・Web応募",
+   "source": "ジッソク 懸賞一覧・SNS",
    "link": "https://jissoku.com/kensho/p/3c0c423032b2.html",
    "link_kind": "listing"
   },
@@ -1433,7 +1501,7 @@
    "labels": [
     "応募条件不明"
    ],
-   "source": "ジッソク SNS不要・Web応募",
+   "source": "ジッソク 懸賞一覧・SNS",
    "link": "https://jissoku.com/kensho/p/258466aa74fb.html",
    "link_kind": "listing"
   },
@@ -1450,7 +1518,7 @@
    "labels": [
     "応募条件不明"
    ],
-   "source": "ジッソク SNS不要・Web応募",
+   "source": "ジッソク 懸賞一覧・SNS",
    "link": "https://www.hakatanoshio.co.jp/topics/12%e6%9c%88%e3%82%af%e3%82%a4%e3%82%bade%e3%83%97%e3%83%ac%e3%82%bc%e3%83%b3%e3%83%88%e3%82%ad%e3%83%a3%e3%83%b3%e3%83%9a%e3%83%bc%e3%83%b3-2/",
    "link_kind": "official"
   },
@@ -1467,7 +1535,7 @@
    "labels": [
     "応募条件不明"
    ],
-   "source": "ジッソク SNS不要・Web応募",
+   "source": "ジッソク 懸賞一覧・SNS",
    "link": "https://jissoku.com/kensho/p/325946234e24.html",
    "link_kind": "listing"
   },
@@ -1484,7 +1552,7 @@
    "labels": [
     "応募条件不明"
    ],
-   "source": "ジッソク SNS不要・Web応募",
+   "source": "ジッソク 懸賞一覧・SNS",
    "link": "https://jissoku.com/kensho/p/352fa629b665.html",
    "link_kind": "listing"
   },
@@ -1501,7 +1569,7 @@
    "labels": [
     "応募条件不明"
    ],
-   "source": "ジッソク SNS不要・Web応募",
+   "source": "ジッソク 懸賞一覧・SNS",
    "link": "https://jissoku.com/kensho/p/fcf1d627696b.html",
    "link_kind": "listing"
   },
@@ -1569,7 +1637,7 @@
    "labels": [
     "応募条件不明"
    ],
-   "source": "ジッソク SNS不要・Web応募",
+   "source": "ジッソク 懸賞一覧・SNS",
    "link": "https://jissoku.com/kensho/p/352c6f1793c9.html",
    "link_kind": "listing"
   },
@@ -1586,7 +1654,7 @@
    "labels": [
     "応募条件不明"
    ],
-   "source": "ジッソク SNS不要・Web応募",
+   "source": "ジッソク 懸賞一覧・SNS",
    "link": "https://jissoku.com/kensho/p/2a476846aaeb.html",
    "link_kind": "listing"
   },
@@ -1603,7 +1671,7 @@
    "labels": [
     "アンケート必須"
    ],
-   "source": "ジッソク SNS不要・Web応募",
+   "source": "ジッソク 懸賞一覧・SNS",
    "link": "https://www.pref.nagasaki.jp/doc/55167.html",
    "link_kind": "official"
   },
@@ -1620,7 +1688,7 @@
    "labels": [
     "応募条件不明"
    ],
-   "source": "ジッソク SNS不要・Web応募",
+   "source": "ジッソク 懸賞一覧・SNS",
    "link": "https://www.kyushu-qdh.jp/quiz/",
    "link_kind": "official"
   },
@@ -1637,7 +1705,7 @@
    "labels": [
     "応募条件不明"
    ],
-   "source": "ジッソク SNS不要・Web応募",
+   "source": "ジッソク 懸賞一覧・SNS",
    "link": "https://jissoku.com/kensho/p/672bacac15cd.html",
    "link_kind": "listing"
   },
@@ -1654,7 +1722,7 @@
    "labels": [
     "応募条件不明"
    ],
-   "source": "ジッソク SNS不要・Web応募",
+   "source": "ジッソク 懸賞一覧・SNS",
    "link": "https://www.ohbsn.com/niigata-school-story/?_gl=1%2Asqfqm7%2A_gcl_au%2AMTM4MjM0MDIwOC4xNzg1MDU1NTAw",
    "link_kind": "official"
   },
@@ -1671,7 +1739,7 @@
    "labels": [
     "応募条件不明"
    ],
-   "source": "ジッソク SNS不要・Web応募",
+   "source": "ジッソク 懸賞一覧・SNS",
    "link": "https://baj.or.jp/public_relations/battery-quiz/index.html",
    "link_kind": "official"
   },
@@ -1705,7 +1773,7 @@
    "labels": [
     "アンケート必須"
    ],
-   "source": "ジッソク SNS不要・Web応募",
+   "source": "ジッソク 懸賞一覧・SNS",
    "link": "https://www.ja-fujiizu.or.jp/news_topics/news.php?id=858",
    "link_kind": "official"
   },
@@ -1722,7 +1790,7 @@
    "labels": [
     "応募条件不明"
    ],
-   "source": "ジッソク SNS不要・Web応募",
+   "source": "ジッソク 懸賞一覧・SNS",
    "link": "https://jissoku.com/kensho/p/ea6eee2b12c9.html",
    "link_kind": "listing"
   },
@@ -1739,7 +1807,7 @@
    "labels": [
     "応募条件不明"
    ],
-   "source": "ジッソク SNS不要・Web応募",
+   "source": "ジッソク 懸賞一覧・SNS",
    "link": "https://tdy-remodel.com/rf/",
    "link_kind": "official"
   },
@@ -1756,7 +1824,7 @@
    "labels": [
     "応募条件不明"
    ],
-   "source": "ジッソク SNS不要・Web応募",
+   "source": "ジッソク 懸賞一覧・SNS",
    "link": "https://jissoku.com/kensho/p/4bd95241687c.html",
    "link_kind": "listing"
   },
@@ -1773,7 +1841,7 @@
    "labels": [
     "応募条件不明"
    ],
-   "source": "ジッソク SNS不要・Web応募",
+   "source": "ジッソク 懸賞一覧・SNS",
    "link": "https://social.ja-kyosai.or.jp/qa-cp/",
    "link_kind": "official"
   },
@@ -1790,7 +1858,7 @@
    "labels": [
     "その他の応募条件あり"
    ],
-   "source": "ジッソク SNS不要・Web応募",
+   "source": "ジッソク 懸賞一覧・SNS",
    "link": "https://jissoku.com/kensho/p/0446bbb2d7c5.html",
    "link_kind": "listing"
   },
@@ -1807,7 +1875,7 @@
    "labels": [
     "応募条件不明"
    ],
-   "source": "ジッソク SNS不要・Web応募",
+   "source": "ジッソク 懸賞一覧・SNS",
    "link": "https://jissoku.com/kensho/p/773aadb76144.html",
    "link_kind": "listing"
   },
@@ -1824,7 +1892,7 @@
    "labels": [
     "応募条件不明"
    ],
-   "source": "ジッソク SNS不要・Web応募",
+   "source": "ジッソク 懸賞一覧・SNS",
    "link": "https://jissoku.com/kensho/p/d3ade88ae1fe.html",
    "link_kind": "listing"
   },
@@ -1841,7 +1909,7 @@
    "labels": [
     "応募条件不明"
    ],
-   "source": "ジッソク SNS不要・Web応募",
+   "source": "ジッソク 懸賞一覧・SNS",
    "link": "https://jissoku.com/kensho/p/fb67c2ea5162.html",
    "link_kind": "listing"
   },
@@ -1858,7 +1926,7 @@
    "labels": [
     "単純応募"
    ],
-   "source": "ジッソク SNS不要・Web応募",
+   "source": "ジッソク 懸賞一覧・SNS",
    "link": "https://kitakinki.gr.jp/specialty/497241",
    "link_kind": "official"
   },
@@ -1875,7 +1943,7 @@
    "labels": [
     "応募条件不明"
    ],
-   "source": "ジッソク SNS不要・Web応募",
+   "source": "ジッソク 懸賞一覧・SNS",
    "link": "https://jissoku.com/kensho/p/b22062348a6f.html",
    "link_kind": "listing"
   },
@@ -1892,7 +1960,7 @@
    "labels": [
     "応募条件不明"
    ],
-   "source": "ジッソク SNS不要・Web応募",
+   "source": "ジッソク 懸賞一覧・SNS",
    "link": "https://jissoku.com/kensho/p/c51cc5227cbe.html",
    "link_kind": "listing"
   },
@@ -1909,7 +1977,7 @@
    "labels": [
     "その他の応募条件あり"
    ],
-   "source": "ジッソク SNS不要・Web応募",
+   "source": "ジッソク 懸賞一覧・SNS",
    "link": "https://jissoku.com/kensho/p/b4158c757bcf.html",
    "link_kind": "listing"
   },
@@ -1926,7 +1994,7 @@
    "labels": [
     "応募条件不明"
    ],
-   "source": "ジッソク SNS不要・Web応募",
+   "source": "ジッソク 懸賞一覧・SNS",
    "link": "https://jissoku.com/kensho/p/91fe216de607.html",
    "link_kind": "listing"
   },
@@ -1960,7 +2028,7 @@
    "labels": [
     "応募条件不明"
    ],
-   "source": "ジッソク SNS不要・Web応募",
+   "source": "ジッソク 懸賞一覧・SNS",
    "link": "https://jissoku.com/kensho/p/801512b6a368.html",
    "link_kind": "listing"
   },
@@ -1994,7 +2062,7 @@
    "labels": [
     "応募条件不明"
    ],
-   "source": "ジッソク SNS不要・Web応募",
+   "source": "ジッソク 懸賞一覧・SNS",
    "link": "https://jissoku.com/kensho/p/07a3cdbc3ea0.html",
    "link_kind": "listing"
   },
@@ -2011,7 +2079,7 @@
    "labels": [
     "応募条件不明"
    ],
-   "source": "ジッソク SNS不要・Web応募",
+   "source": "ジッソク 懸賞一覧・SNS",
    "link": "https://sakata-tsushin.com/present/detail_11/",
    "link_kind": "official"
   },
@@ -2049,7 +2117,7 @@
    "labels": [
     "応募条件不明"
    ],
-   "source": "ジッソク SNS不要・Web応募",
+   "source": "ジッソク 懸賞一覧・SNS",
    "link": "https://jissoku.com/kensho/p/c49042574cbb.html",
    "link_kind": "listing"
   },
@@ -2083,7 +2151,7 @@
    "labels": [
     "応募条件不明"
    ],
-   "source": "ジッソク SNS不要・Web応募",
+   "source": "ジッソク 懸賞一覧・SNS",
    "link": "https://www.studio-alice.co.jp/info/present/detail.php?id=12",
    "link_kind": "official"
   },
@@ -2100,7 +2168,7 @@
    "labels": [
     "応募条件不明"
    ],
-   "source": "ジッソク SNS不要・Web応募",
+   "source": "ジッソク 懸賞一覧・SNS",
    "link": "https://www.okashi-navi.com/quiz2026/",
    "link_kind": "official"
   },
@@ -2134,7 +2202,7 @@
    "labels": [
     "応募条件不明"
    ],
-   "source": "ジッソク SNS不要・Web応募",
+   "source": "ジッソク 懸賞一覧・SNS",
    "link": "https://www.cemedine.co.jp/special/corp/campaign/c88.html",
    "link_kind": "official"
   },
@@ -2151,9 +2219,26 @@
    "labels": [
     "単純応募"
    ],
-   "source": "ジッソク SNS不要・Web応募",
+   "source": "ジッソク 懸賞一覧・SNS",
    "link": "https://www.babypedia.net/subscription.html",
    "link_kind": "official"
+  },
+  {
+   "title": "旅行・レジャー20名抽選で20名様にプレゼントランドクルーザー本社工場見学ツアー招待締切1/19(火)まで主催：トヨタ自動車 @car_present",
+   "prize": "",
+   "closes": "2027-01-19T23:59:59+09:00",
+   "unconfirmed": "estimated",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "other"
+   ],
+   "labels": [
+    "その他の応募条件あり"
+   ],
+   "source": "ジッソク 懸賞一覧・SNS",
+   "link": "https://jissoku.com/kensho/p/a5caffc1e865.html",
+   "link_kind": "listing"
   },
   {
    "title": "1名抽選で1名様にプレゼントザ ロイヤルパークホテル 銀座6丁目 ペア宿泊券締切1/29(金)まで応募Webフォーム条件購入不要主催：公益財団法人東京都道路整備保全公社",
@@ -2168,7 +2253,7 @@
    "labels": [
     "応募条件不明"
    ],
-   "source": "ジッソク SNS不要・Web応募",
+   "source": "ジッソク 懸賞一覧・SNS",
    "link": "https://jissoku.com/kensho/p/58f9f495595e.html",
    "link_kind": "listing"
   },
@@ -2185,7 +2270,7 @@
    "labels": [
     "アンケート必須"
    ],
-   "source": "ジッソク SNS不要・Web応募",
+   "source": "ジッソク 懸賞一覧・SNS",
    "link": "https://toycard.co.jp/news/2026/1201_171.html",
    "link_kind": "official"
   },
@@ -2219,7 +2304,7 @@
    "labels": [
     "応募条件不明"
    ],
-   "source": "ジッソク SNS不要・Web応募",
+   "source": "ジッソク 懸賞一覧・SNS",
    "link": "https://www.comforts.jp/present/",
    "link_kind": "official"
   },
@@ -2253,7 +2338,7 @@
    "labels": [
     "応募条件不明"
    ],
-   "source": "ジッソク SNS不要・Web応募",
+   "source": "ジッソク 懸賞一覧・SNS",
    "link": "https://mailmagazine.agripark.tokyo/present/2026/028/",
    "link_kind": "official"
   },
@@ -2270,7 +2355,7 @@
    "labels": [
     "応募条件不明"
    ],
-   "source": "ジッソク SNS不要・Web応募",
+   "source": "ジッソク 懸賞一覧・SNS",
    "link": "https://jissoku.com/kensho/p/9a50b243b269.html",
    "link_kind": "listing"
   },
@@ -2287,7 +2372,7 @@
    "labels": [
     "応募条件不明"
    ],
-   "source": "ジッソク SNS不要・Web応募",
+   "source": "ジッソク 懸賞一覧・SNS",
    "link": "https://jissoku.com/kensho/p/e8d367e91027.html",
    "link_kind": "listing"
   },
@@ -2304,7 +2389,7 @@
    "labels": [
     "応募条件不明"
    ],
-   "source": "ジッソク SNS不要・Web応募",
+   "source": "ジッソク 懸賞一覧・SNS",
    "link": "https://jissoku.com/kensho/p/59d2e3398ddf.html",
    "link_kind": "listing"
   },
@@ -2355,7 +2440,7 @@
    "labels": [
     "応募条件不明"
    ],
-   "source": "ジッソク SNS不要・Web応募",
+   "source": "ジッソク 懸賞一覧・SNS",
    "link": "https://www.delta-i.co.jp/special-locabo/",
    "link_kind": "official"
   },
@@ -2406,7 +2491,7 @@
    "labels": [
     "応募条件不明"
    ],
-   "source": "ジッソク SNS不要・Web応募",
+   "source": "ジッソク 懸賞一覧・SNS",
    "link": "https://juunintoie.sakura.ne.jp/",
    "link_kind": "official"
   },
@@ -2423,7 +2508,7 @@
    "labels": [
     "その他の応募条件あり"
    ],
-   "source": "ジッソク SNS不要・Web応募",
+   "source": "ジッソク 懸賞一覧・SNS",
    "link": "https://www.jbrc-mob.com/campaign/agreement.php",
    "link_kind": "official"
   },
@@ -2440,7 +2525,7 @@
    "labels": [
     "アンケート必須"
    ],
-   "source": "ジッソク SNS不要・Web応募",
+   "source": "ジッソク 懸賞一覧・SNS",
    "link": "https://www.softbank.jp/mobile/campaigns/list/oiwai-super-chusen/",
    "link_kind": "official"
   },
@@ -2491,7 +2576,7 @@
    "labels": [
     "応募条件不明"
    ],
-   "source": "ジッソク SNS不要・Web応募",
+   "source": "ジッソク 懸賞一覧・SNS",
    "link": "https://www.hgvc.co.jp/2026sdv/91373",
    "link_kind": "official"
   },
@@ -2562,6 +2647,23 @@
    "source": "懸賞リサーチ",
    "link": "https://www.jtb.co.jp/myjtb/campaign/family/family26-01/",
    "link_kind": "official"
+  },
+  {
+   "title": "旅行・レジャー1名抽選で1名様にプレゼントJTB旅行カタログギフト10万円分締切3/31(水)まで主催：SUBARU @car_present",
+   "prize": "",
+   "closes": "2027-03-31T23:59:59+09:00",
+   "unconfirmed": "estimated",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "other"
+   ],
+   "labels": [
+    "その他の応募条件あり"
+   ],
+   "source": "ジッソク 懸賞一覧・SNS",
+   "link": "https://jissoku.com/kensho/p/c776926468f1.html",
+   "link_kind": "listing"
   },
   {
    "title": "【名言】名言大賞：賞金100万円(1点)20万円(3点)10万円(数点)",
