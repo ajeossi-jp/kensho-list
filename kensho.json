@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "generated": "2026-12-12T11:41:53+09:00",
- "digest": "1bd24d79d2445809c51f9972faa1ff4b41320a423927f5723bba364c43774404",
- "count": 171,
+ "generated": "2026-12-12T11:44:53+09:00",
+ "digest": "caed375fb7316e0eeb38cf99df550a46a8f7a647071ed40d17a328e38477aea1",
+ "count": 164,
  "items": [
   {
    "title": "ギフト券・ポイント12/12(土)締切1名抽選で1名様にプレゼント500ポイント締切12/12(土)まで主催：dショッピング @lecter_HL",
@@ -427,23 +427,6 @@
    "link_kind": "official"
   },
   {
-   "title": "アプリクーポン(10,000円分) 10名 2026年12月15日締切",
-   "prize": "",
-   "closes": "2026-12-15T23:59:59+09:00",
-   "unconfirmed": "estimated",
-   "winners": null,
-   "purchase": "unknown",
-   "conditions": [
-    "unknown"
-   ],
-   "labels": [
-    "応募条件不明"
-   ],
-   "source": "懸賞当確 おすすめ懸賞RSS",
-   "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149785",
-   "link_kind": "listing"
-  },
-  {
    "title": "コスメ・美容5名抽選で5名様にプレゼントnerugoo充電式コードレスホットアイマスク ほか締切12/15(火)まで応募Webフォーム条件購入不要主催：QVC Internati…",
    "prize": "",
    "closes": "2026-12-15T23:59:59+09:00",
@@ -616,23 +599,6 @@
    "link_kind": "official"
   },
   {
-   "title": "Amazonギフトカード(5千円分) 10名 2026年12月16日締切",
-   "prize": "",
-   "closes": "2026-12-16T23:59:59+09:00",
-   "unconfirmed": "estimated",
-   "winners": null,
-   "purchase": "unknown",
-   "conditions": [
-    "unknown"
-   ],
-   "labels": [
-    "応募条件不明"
-   ],
-   "source": "懸賞当確 新着プレゼント",
-   "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149810",
-   "link_kind": "listing"
-  },
-  {
    "title": "キャラ・グッズ1,000名その場で当たりが分かる（1,000名）Snow Manデザインお菓子缶締切12/16(水)まで主催：カルビー @yumecam_info",
    "prize": "",
    "closes": "2026-12-16T23:59:59+09:00",
@@ -664,23 +630,6 @@
    ],
    "source": "とれまがニュース プレゼント・キャンペーンRSS",
    "link": "https://news.toremaga.com/gourmet/restaurant/4395074.html",
-   "link_kind": "listing"
-  },
-  {
-   "title": "オイコス プロテインヨーグルト(1ケース) 100名 2026年12月17日締切",
-   "prize": "",
-   "closes": "2026-12-17T23:59:59+09:00",
-   "unconfirmed": "estimated",
-   "winners": null,
-   "purchase": "unknown",
-   "conditions": [
-    "unknown"
-   ],
-   "labels": [
-    "応募条件不明"
-   ],
-   "source": "懸賞当確 おすすめ懸賞RSS",
-   "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149788",
    "link_kind": "listing"
   },
   {
@@ -1077,23 +1026,6 @@
    "link_kind": "official"
   },
   {
-   "title": "えらべるデジタルギフト 5,000円分、アラプラス 糖ダウンEX 60名 2026年12月23日締切",
-   "prize": "",
-   "closes": "2026-12-23T23:59:59+09:00",
-   "unconfirmed": "estimated",
-   "winners": null,
-   "purchase": "unknown",
-   "conditions": [
-    "unknown"
-   ],
-   "labels": [
-    "応募条件不明"
-   ],
-   "source": "懸賞当確 おすすめ懸賞RSS",
-   "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149789",
-   "link_kind": "listing"
-  },
-  {
    "title": "その他抽選でプレゼント島根県産原木乾椎茸こうこ260g締切12/23(水)まで応募Webフォーム条件購入不要主催：JAしまね",
    "prize": "",
    "closes": "2026-12-23T23:59:59+09:00",
@@ -1159,23 +1091,6 @@
    ],
    "source": "ジッソク 懸賞一覧・SNS",
    "link": "https://jissoku.com/kensho/p/cb59a4df979c.html",
-   "link_kind": "listing"
-  },
-  {
-   "title": "楽天ポイント(5,000ポイント) 100名 2026年12月23日締切",
-   "prize": "",
-   "closes": "2026-12-23T23:59:59+09:00",
-   "unconfirmed": "estimated",
-   "winners": null,
-   "purchase": "unknown",
-   "conditions": [
-    "unknown"
-   ],
-   "labels": [
-    "応募条件不明"
-   ],
-   "source": "懸賞当確 おすすめ懸賞RSS",
-   "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149790",
    "link_kind": "listing"
   },
   {
@@ -1696,14 +1611,14 @@
    "title": "8x4デオドラントパテ 2026年12月31日締切",
    "prize": "",
    "closes": "2026-12-31T23:59:59+09:00",
-   "unconfirmed": "estimated",
+   "unconfirmed": "start",
    "winners": null,
    "purchase": "unknown",
    "conditions": [
-    "unknown"
+    "survey"
    ],
    "labels": [
-    "応募条件不明"
+    "アンケート必須"
    ],
    "source": "懸賞当確 おすすめ懸賞RSS",
    "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149780",
@@ -2220,23 +2135,6 @@
    "link_kind": "official"
   },
   {
-   "title": "冬アスパラガス 2名 2027年1月10日締切",
-   "prize": "",
-   "closes": "2027-01-10T23:59:59+09:00",
-   "unconfirmed": "estimated",
-   "winners": null,
-   "purchase": "unknown",
-   "conditions": [
-    "unknown"
-   ],
-   "labels": [
-    "応募条件不明"
-   ],
-   "source": "懸賞当確 新着プレゼント",
-   "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149811",
-   "link_kind": "listing"
-  },
-  {
    "title": "大谷翔平選手オリジナルクッション、nishikawaタオル",
    "prize": "",
    "closes": "2027-01-12T23:59:59+09:00",
@@ -2289,23 +2187,6 @@
    ],
    "source": "ジッソク 懸賞一覧・SNS",
    "link": "https://jissoku.com/kensho/p/c49042574cbb.html",
-   "link_kind": "listing"
-  },
-  {
-   "title": "シルコットノンアルコール除菌 ウェットティッシュ外出用スリムタイプ 60名 2027年1月13日締切",
-   "prize": "",
-   "closes": "2027-01-13T23:59:59+09:00",
-   "unconfirmed": "estimated",
-   "winners": null,
-   "purchase": "unknown",
-   "conditions": [
-    "unknown"
-   ],
-   "labels": [
-    "応募条件不明"
-   ],
-   "source": "懸賞当確 おすすめ懸賞RSS",
-   "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149782",
    "link_kind": "listing"
   },
   {
@@ -2669,14 +2550,14 @@
    "title": "JCB商品券(1万円分) 50名 2027年2月28日締切",
    "prize": "",
    "closes": "2027-02-28T23:59:59+09:00",
-   "unconfirmed": "estimated",
+   "unconfirmed": "start",
    "winners": null,
    "purchase": "unknown",
    "conditions": [
-    "unknown"
+    "survey"
    ],
    "labels": [
-    "応募条件不明"
+    "アンケート必須"
    ],
    "source": "懸賞当確 おすすめ懸賞RSS",
    "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149794",
