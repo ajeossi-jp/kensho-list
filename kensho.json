@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated": "2026-12-12T17:52:49+09:00",
- "digest": "ae9cd12e01bfdb73a2d6bf601baae6f4a41e905390c0ee71717a37fe942881de",
+ "generated": "2026-12-12T17:58:21+09:00",
+ "digest": "0adb359b182436066bca4a0140a9f1258d9936d00b8dbcb90d45f1ebbdcb22d5",
  "count": 170,
  "items": [
   {
@@ -2147,7 +2147,7 @@
     "quiz"
    ],
    "labels": [
-    "クイズ（回答確認待ち）"
+    "クイズ（正答確認済み）"
    ],
    "source": "URL登録",
    "link": "https://www.hisamitsu.info/feitas/campaign/",
