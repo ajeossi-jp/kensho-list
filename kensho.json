@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "generated": "2026-12-12T13:51:53+09:00",
- "digest": "df143ca5f3a91842769da5622664e907df7886647b47d376f37d17ce99b63303",
- "count": 151,
+ "generated": "2026-12-12T17:52:49+09:00",
+ "digest": "ae9cd12e01bfdb73a2d6bf601baae6f4a41e905390c0ee71717a37fe942881de",
+ "count": 170,
  "items": [
   {
    "title": "ギフト券・ポイント12/12(土)締切1名抽選で1名様にプレゼント500ポイント締切12/12(土)まで主催：dショッピング @lecter_HL",
@@ -190,7 +190,7 @@
     "other"
    ],
    "labels": [
-    "クイズ必須",
+    "クイズ（回答確認待ち）",
     "SNSフォロー必須",
     "SNSリポスト・投稿・いいね必須",
     "その他の応募条件あり"
@@ -332,7 +332,7 @@
     "other"
    ],
    "labels": [
-    "クイズ必須",
+    "クイズ（回答確認待ち）",
     "SNSフォロー必須",
     "SNSリポスト・投稿・いいね必須",
     "その他の応募条件あり"
@@ -856,6 +856,23 @@
    "link_kind": "official"
   },
   {
+   "title": "ギフト券・ポイント10名抽選で10名様にプレゼントQUOカード1000円分&ホ－ちゃんグッズ締切12/20(日)まで応募Webフォーム条件購入不要主催：一般財団法人北海道電気保安…",
+   "prize": "",
+   "closes": "2026-12-20T23:59:59+09:00",
+   "unconfirmed": "estimated",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "quiz"
+   ],
+   "labels": [
+    "クイズ（回答確認待ち）"
+   ],
+   "source": "ジッソク 懸賞一覧・SNS",
+   "link": "https://www.hochan.jp/57172/",
+   "link_kind": "official"
+  },
+  {
    "title": "ピーナッツチョコ(20名様)",
    "prize": "",
    "closes": "2026-12-20T23:59:59+09:00",
@@ -887,6 +904,23 @@
    ],
    "source": "Lucky Dip! オープン懸賞",
    "link": "https://www.anpanman.jp/jr-shikoku/",
+   "link_kind": "official"
+  },
+  {
+   "title": "おしえて！キユーピー クイズキャンペーン",
+   "prize": "",
+   "closes": "2026-12-21T15:00:00+09:00",
+   "unconfirmed": "",
+   "winners": null,
+   "purchase": "free",
+   "conditions": [
+    "quiz"
+   ],
+   "labels": [
+    "クイズ（回答確認待ち）"
+   ],
+   "source": "懸賞リサーチ",
+   "link": "https://www.kewpie.co.jp/cp/202611-quiz/",
    "link_kind": "official"
   },
   {
@@ -922,6 +956,23 @@
    "source": "ジッソク 懸賞一覧・SNS",
    "link": "https://jissoku.com/kensho/p/5e55e9da459b.html",
    "link_kind": "listing"
+  },
+  {
+   "title": "キユーピー スモールバスタオル(30名様)",
+   "prize": "",
+   "closes": "2026-12-21T15:00:00+09:00",
+   "unconfirmed": "start",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "quiz"
+   ],
+   "labels": [
+    "クイズ（回答確認待ち）"
+   ],
+   "source": "Lucky Dip! オープン懸賞",
+   "link": "https://www.kewpie.co.jp/cp/202611-quiz/",
+   "link_kind": "official"
   },
   {
    "title": "九州産 黒毛和牛おまかせ焼肉(500g) eギフト、giftee Café Box 500円分",
@@ -1274,7 +1325,7 @@
     "quiz"
    ],
    "labels": [
-    "クイズ必須"
+    "クイズ（回答確認待ち）"
    ],
    "source": "Lucky Dip! オープン懸賞",
    "link": "https://www.yunker.jp/quiz_cp/",
@@ -1404,6 +1455,23 @@
    "link_kind": "listing"
   },
   {
+   "title": "伯方塩業 12月クイズdeプレゼントキャンペーン",
+   "prize": "",
+   "closes": "2026-12-31T23:59:59+09:00",
+   "unconfirmed": "",
+   "winners": null,
+   "purchase": "free",
+   "conditions": [
+    "quiz"
+   ],
+   "labels": [
+    "クイズ（回答確認待ち）"
+   ],
+   "source": "AI調査",
+   "link": "https://www.hakatanoshio.co.jp/topics/12%E6%9C%88%E3%82%AF%E3%82%A4%E3%82%BAde%E3%83%97%E3%83%AC%E3%82%BC%E3%83%B3%E3%83%88%E3%82%AD%E3%83%A3%E3%83%B3%E3%83%9A%E3%83%BC%E3%83%B3-2/",
+   "link_kind": "listing"
+  },
+  {
    "title": "月刊スターキャット・年末特大プレゼント",
    "prize": "",
    "closes": "2026-12-31T23:59:59+09:00",
@@ -1419,6 +1487,40 @@
    "source": "AI調査",
    "link": "https://www.starcat.co.jp/campaign/present/guide/2026/",
    "link_kind": "listing"
+  },
+  {
+   "title": "100名抽選で100名様にプレゼントJCBギフトカード1,000円分締切12/31(木)まで応募Webフォーム条件購入不要主催：一般社団法人 全国軽自動車協会連合会",
+   "prize": "",
+   "closes": "2026-12-31T23:59:59+09:00",
+   "unconfirmed": "estimated",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "ジッソク 懸賞一覧・SNS",
+   "link": "https://jissoku.com/kensho/p/258466aa74fb.html",
+   "link_kind": "listing"
+  },
+  {
+   "title": "10名抽選で10名様にプレゼント伯方の塩 バスソルト 瀬戸内海の思い出かんきつイエロー締切12/31(木)まで応募Webフォーム条件購入不要主催：伯方塩業株式会社",
+   "prize": "伯方の塩 バスソルト（10名）",
+   "closes": "2026-12-31T23:59:59+09:00",
+   "unconfirmed": "estimated",
+   "winners": 10,
+   "purchase": "unknown",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "ジッソク 懸賞一覧・SNS",
+   "link": "https://www.hakatanoshio.co.jp/topics/12%e6%9c%88%e3%82%af%e3%82%a4%e3%82%bade%e3%83%97%e3%83%ac%e3%82%bc%e3%83%b3%e3%83%88%e3%82%ad%e3%83%a3%e3%83%b3%e3%83%9a%e3%83%bc%e3%83%b3-2/",
+   "link_kind": "official"
   },
   {
    "title": "1名抽選で1名様にプレゼント最新ドライバーテーラーメイドQi4D締切12/31(木)まで応募Webフォーム条件購入不要主催：GDOグループ",
@@ -1503,6 +1605,25 @@
    ],
    "source": "AI調査",
    "link": "https://social.ja-kyosai.or.jp/qa-cp/",
+   "link_kind": "listing"
+  },
+  {
+   "title": "Sansan ＫＢＣオーガスタゴルフトーナメント２０２６ 12月クイズキャンペーン",
+   "prize": "",
+   "closes": "2026-12-31T23:59:59+09:00",
+   "unconfirmed": "",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "quiz",
+    "survey"
+   ],
+   "labels": [
+    "クイズ（回答確認待ち）",
+    "アンケート必須"
+   ],
+   "source": "AI調査",
+   "link": "https://www.golfdigest.co.jp/special/discover/sansan/2026/quiz/12/",
    "link_kind": "listing"
   },
   {
@@ -1591,6 +1712,57 @@
    "link_kind": "official"
   },
   {
+   "title": "ギフト券・ポイント105名抽選で105名様にプレゼントJCBギフトカード5万円分/QUOカード1,000円分締切12/31(木)まで応募クイズ・Webフォーム条件購入不要主催：電…",
+   "prize": "",
+   "closes": "2026-12-31T23:59:59+09:00",
+   "unconfirmed": "estimated",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "quiz"
+   ],
+   "labels": [
+    "クイズ（回答確認待ち）"
+   ],
+   "source": "ジッソク 懸賞一覧・SNS",
+   "link": "https://jissoku.com/kensho/p/210e1fe3704b.html",
+   "link_kind": "listing"
+  },
+  {
+   "title": "ギフト券・ポイント10名抽選で10名様にプレゼントQUOカード（1,000円分）締切12/31(木)まで応募Webフォーム条件購入不要主催：九州電気保安協会",
+   "prize": "",
+   "closes": "2026-12-31T23:59:59+09:00",
+   "unconfirmed": "estimated",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "ジッソク 懸賞一覧・SNS",
+   "link": "https://www.kyushu-qdh.jp/quiz/",
+   "link_kind": "official"
+  },
+  {
+   "title": "ギフト券・ポイント10名抽選で10名様にプレゼントオリジナルQUOカード千円分締切12/31(木)まで応募Webフォーム条件購入不要主催：関西電気保安協会",
+   "prize": "",
+   "closes": "2026-12-31T23:59:59+09:00",
+   "unconfirmed": "estimated",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "ジッソク 懸賞一覧・SNS",
+   "link": "https://jissoku.com/kensho/p/672bacac15cd.html",
+   "link_kind": "listing"
+  },
+  {
    "title": "ギフト券・ポイント50名抽選で50名様にプレゼント図書カードネットギフト 1,000円分締切12/31(木)まで応募Webフォーム条件購入不要主催：新潟県、新潟県教育委員会",
    "prize": "",
    "closes": "2026-12-31T23:59:59+09:00",
@@ -1605,6 +1777,23 @@
    ],
    "source": "ジッソク 懸賞一覧・SNS",
    "link": "https://www.ohbsn.com/niigata-school-story/?_gl=1%2Asqfqm7%2A_gcl_au%2AMTM4MjM0MDIwOC4xNzg1MDU1NTAw",
+   "link_kind": "official"
+  },
+  {
+   "title": "ギフト券・ポイント5名抽選で5名様にプレゼントJCBギフトカード 5万円分×5名様締切12/31(木)まで応募Webフォーム条件購入不要主催：一般社団法人電池工業会",
+   "prize": "",
+   "closes": "2026-12-31T23:59:59+09:00",
+   "unconfirmed": "",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "ジッソク 懸賞一覧・SNS",
+   "link": "https://baj.or.jp/public_relations/battery-quiz/index.html",
    "link_kind": "official"
   },
   {
@@ -1812,6 +2001,23 @@
    "link_kind": "listing"
   },
   {
+   "title": "5名抽選で5名様にプレゼントNEKO LAB「猫クッキー缶 大缶 ホワイト」クッキー9種＋金平糖締切1/3(日)まで応募Webフォーム条件購入不要主催：株式会社JAFメディアワー…",
+   "prize": "",
+   "closes": "2027-01-03T23:59:59+09:00",
+   "unconfirmed": "estimated",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "ジッソク 懸賞一覧・SNS",
+   "link": "https://jissoku.com/kensho/p/c51cc5227cbe.html",
+   "link_kind": "listing"
+  },
+  {
    "title": "旅行・レジャー抽選でプレゼントセブパシフィック航空 セントレアーセブ ペア往復航空券ペア ほか締切1/3(日)まで応募Webフォーム条件購入不要主催：中部国際空港 セントレア",
    "prize": "",
    "closes": "2027-01-03T23:59:59+09:00",
@@ -1931,6 +2137,23 @@
    "link_kind": "official"
   },
   {
+   "title": "フェイタス Zプレミアム 効きめで選ぶ キャンペーン",
+   "prize": "カタログギフト・デジタルギフト",
+   "closes": "2027-01-11T23:59:00+09:00",
+   "unconfirmed": "",
+   "winners": 1000,
+   "purchase": "free",
+   "conditions": [
+    "quiz"
+   ],
+   "labels": [
+    "クイズ（回答確認待ち）"
+   ],
+   "source": "URL登録",
+   "link": "https://www.hisamitsu.info/feitas/campaign/",
+   "link_kind": "listing"
+  },
+  {
    "title": "大谷翔平選手オリジナルクッション、nishikawaタオル",
    "prize": "",
    "closes": "2027-01-12T23:59:59+09:00",
@@ -1960,7 +2183,7 @@
     "sns_post"
    ],
    "labels": [
-    "クイズ必須",
+    "クイズ（回答確認待ち）",
     "SNSフォロー必須",
     "SNSリポスト・投稿・いいね必須"
    ],
@@ -1983,6 +2206,40 @@
    ],
    "source": "ジッソク 懸賞一覧・SNS",
    "link": "https://jissoku.com/kensho/p/c49042574cbb.html",
+   "link_kind": "listing"
+  },
+  {
+   "title": "ギフト券・ポイント60名抽選で60名様にプレゼントQUOカード5,000円分/塩のクッション締切1/13(水)まで応募クイズ・Webフォーム条件購入不要主催：クッキングソルト @…",
+   "prize": "",
+   "closes": "2027-01-13T23:59:59+09:00",
+   "unconfirmed": "estimated",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "quiz"
+   ],
+   "labels": [
+    "クイズ（回答確認待ち）"
+   ],
+   "source": "ジッソク 懸賞一覧・SNS",
+   "link": "https://jissoku.com/kensho/p/ddc15ce6c20c.html",
+   "link_kind": "listing"
+  },
+  {
+   "title": "シルコットノンアルコール除菌 ウェットティッシュ外出用スリムタイプ 60名 2027年1月13日締切",
+   "prize": "",
+   "closes": "2027-01-13T09:00:00+09:00",
+   "unconfirmed": "start",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "quiz"
+   ],
+   "labels": [
+    "クイズ（回答確認待ち）"
+   ],
+   "source": "懸賞当確 おすすめ懸賞RSS",
+   "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149782",
    "link_kind": "listing"
   },
   {
@@ -2033,6 +2290,23 @@
     "応募条件不明"
    ],
    "source": "ジッソク 懸賞一覧・SNS",
+   "link": "https://www.okashi-navi.com/quiz2026/",
+   "link_kind": "official"
+  },
+  {
+   "title": "お菓子クイズキャンペーン",
+   "prize": "",
+   "closes": "2027-01-15T23:59:59+09:00",
+   "unconfirmed": "start",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "quiz"
+   ],
+   "labels": [
+    "クイズ（回答確認待ち）"
+   ],
+   "source": "懸賞リサーチ",
    "link": "https://www.okashi-navi.com/quiz2026/",
    "link_kind": "official"
   },
@@ -2204,6 +2478,23 @@
    ],
    "source": "ジッソク 懸賞一覧・SNS",
    "link": "https://www.atpress.ne.jp/news/2535216",
+   "link_kind": "official"
+  },
+  {
+   "title": "JTBトラベルギフト3万円分や、北海道 焼鮭・いくらセット",
+   "prize": "",
+   "closes": "2027-01-31T23:59:00+09:00",
+   "unconfirmed": "",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "quiz"
+   ],
+   "labels": [
+    "クイズ（回答確認待ち）"
+   ],
+   "source": "懸賞ニュース",
+   "link": "https://www.tokyo-np.co.jp/koudoku/2026huyu",
    "link_kind": "official"
   },
   {
@@ -2428,6 +2719,25 @@
    "link_kind": "listing"
   },
   {
+   "title": "旅行・レジャー28名抽選で28名様にプレゼント旅行券10万円分締切3/8(月)まで応募クイズ・Webフォーム条件購入不要主催：全国ビスケット協会 @rofes_ailab",
+   "prize": "",
+   "closes": "2027-03-08T23:59:59+09:00",
+   "unconfirmed": "estimated",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "quiz",
+    "other"
+   ],
+   "labels": [
+    "クイズ（回答確認待ち）",
+    "その他の応募条件あり"
+   ],
+   "source": "ジッソク 懸賞一覧・SNS",
+   "link": "https://jissoku.com/kensho/p/cacd2a933930.html",
+   "link_kind": "listing"
+  },
+  {
    "title": "近畿日本ツーリスト旅行券10万円分(28名様)ビスケットセット2200円相当(2280名)",
    "prize": "",
    "closes": "2027-03-08T23:59:59+09:00",
@@ -2544,6 +2854,23 @@
    ],
    "source": "ジッソク 懸賞一覧・SNS",
    "link": "https://jissoku.com/kensho/p/c776926468f1.html",
+   "link_kind": "listing"
+  },
+  {
+   "title": "東洋紡・ウィンターキャンペーン",
+   "prize": "",
+   "closes": "2027-03-31T23:59:59+09:00",
+   "unconfirmed": "start",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "quiz"
+   ],
+   "labels": [
+    "クイズ（回答確認待ち）"
+   ],
+   "source": "AI調査",
+   "link": "https://lifescience.toyobo.co.jp/user_data/pdf/2026WinterCampaign.pdf",
    "link_kind": "listing"
   },
   {
