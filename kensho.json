@@ -1,26 +1,9 @@
 {
  "schema": 1,
- "generated": "2026-12-12T17:58:21+09:00",
- "digest": "0adb359b182436066bca4a0140a9f1258d9936d00b8dbcb90d45f1ebbdcb22d5",
- "count": 170,
+ "generated": "2026-12-13T00:03:58+09:00",
+ "digest": "b601ab65c54df192f93800b795568e771326ce8590640f513c935173b2172414",
+ "count": 169,
  "items": [
-  {
-   "title": "ギフト券・ポイント12/12(土)締切1名抽選で1名様にプレゼント500ポイント締切12/12(土)まで主催：dショッピング @lecter_HL",
-   "prize": "",
-   "closes": "2026-12-12T23:59:59+09:00",
-   "unconfirmed": "estimated",
-   "winners": null,
-   "purchase": "unknown",
-   "conditions": [
-    "unknown"
-   ],
-   "labels": [
-    "応募条件不明"
-   ],
-   "source": "ジッソク 懸賞一覧・SNS",
-   "link": "https://jissoku.com/kensho/p/a23214535bcb.html",
-   "link_kind": "listing"
-  },
   {
    "title": "ダンディーQUOカードプレゼントキャンペーン",
    "prize": "オリジナルQUOカード 1,000円分",
