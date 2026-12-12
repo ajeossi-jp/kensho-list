@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "generated": "2026-12-12T10:43:57+09:00",
- "digest": "e93084b169d4640603a78ae1982e55991768f04237d83a0941f2e1a8a7573fbd",
- "count": 158,
+ "generated": "2026-12-12T10:59:17+09:00",
+ "digest": "859127729bb5ea002d5ab75dc3d196dbda5455d70b8b20172aac023893e8d963",
+ "count": 161,
  "items": [
   {
    "title": "ギフト券・ポイント12/12(土)締切1名抽選で1名様にプレゼント500ポイント締切12/12(土)まで主催：dショッピング @lecter_HL",
@@ -597,6 +597,23 @@
    "source": "ジッソク 懸賞一覧・SNS",
    "link": "https://be-story.jp/present/298300/",
    "link_kind": "official"
+  },
+  {
+   "title": "Amazonギフトカード(5千円分) 10名 2026年12月16日締切",
+   "prize": "",
+   "closes": "2026-12-16T23:59:59+09:00",
+   "unconfirmed": "estimated",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "懸賞当確 新着プレゼント",
+   "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149810",
+   "link_kind": "listing"
   },
   {
    "title": "キャラ・グッズ1,000名その場で当たりが分かる（1,000名）Snow Manデザインお菓子缶締切12/16(水)まで主催：カルビー @yumecam_info",
@@ -1278,6 +1295,23 @@
    ],
    "source": "ジッソク 懸賞一覧・SNS",
    "link": "https://jissoku.com/kensho/p/ff6dc906de33.html",
+   "link_kind": "listing"
+  },
+  {
+   "title": "明治のお菓子セット 30名 2026年12月25日締切",
+   "prize": "",
+   "closes": "2026-12-25T23:59:59+09:00",
+   "unconfirmed": "estimated",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "懸賞当確 新着プレゼント",
+   "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149809",
    "link_kind": "listing"
   },
   {
@@ -2082,6 +2116,23 @@
    "source": "ジッソク 懸賞一覧・SNS",
    "link": "https://sakata-tsushin.com/present/detail_11/",
    "link_kind": "official"
+  },
+  {
+   "title": "冬アスパラガス 2名 2027年1月10日締切",
+   "prize": "",
+   "closes": "2027-01-10T23:59:59+09:00",
+   "unconfirmed": "estimated",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "懸賞当確 新着プレゼント",
+   "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149811",
+   "link_kind": "listing"
   },
   {
    "title": "日本電機工業会・換気の日クイズ",
