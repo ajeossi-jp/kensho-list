@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated": "2026-12-12T10:33:48+09:00",
- "digest": "d97b2d02f144c827369b938d2c53fb3b58cceae318521d3d3babe3a9ef8df89e",
+ "generated": "2026-12-12T10:40:11+09:00",
+ "digest": "6ccfc6c80e56d72a0df503aacec0e45826dcc71758ada07c1a152a56dfa4841b",
  "count": 323,
  "items": [
   {
@@ -799,8 +799,8 @@
   {
    "title": "その他2名抽選で2名様にプレゼント第68回 輝く！日本レコード大賞ご観覧権締切12/14(月)まで応募Webフォーム条件購入不要主催：株式会社TBSテレビ",
    "prize": "",
-   "closes": "2026-12-14T23:59:59+09:00",
-   "unconfirmed": "estimated",
+   "closes": "2026-12-14T12:00:00+09:00",
+   "unconfirmed": "start",
    "winners": null,
    "purchase": "unknown",
    "conditions": [
@@ -810,8 +810,8 @@
     "応募条件不明"
    ],
    "source": "ジッソク SNS不要・Web応募",
-   "link": "https://jissoku.com/kensho/p/6bc624c6bd1e.html",
-   "link_kind": "listing"
+   "link": "https://www.tbs.co.jp/kanran/check/26_68th_recordaward.html",
+   "link_kind": "official"
   },
   {
    "title": "ゲーム・おもちゃ3名抽選で3名様にプレゼント応募者の名前にちなんだゲーム内スキル締切12/14(月)まで応募Xでフォロー&リポスト条件購入不要主催：Salted Hoya @sa…",
@@ -1417,19 +1417,19 @@
   {
    "title": "100名抽選で100名様にプレゼント「マギー コンソメ 香料・着色料 無添加」（8本入 36g）×2袋締切12/16(水)まで応募Webフォーム条件購入不要主催：株式会社ABCス…",
    "prize": "",
-   "closes": "2026-12-16T23:59:59+09:00",
-   "unconfirmed": "estimated",
+   "closes": "2026-12-16T23:59:00+09:00",
+   "unconfirmed": "",
    "winners": null,
    "purchase": "unknown",
    "conditions": [
-    "unknown"
+    "existing_member"
    ],
    "labels": [
-    "応募条件不明"
+    "既存会員限定"
    ],
    "source": "ジッソク SNS不要・Web応募",
-   "link": "https://jissoku.com/kensho/p/2c21434938db.html",
-   "link_kind": "listing"
+   "link": "https://ouchi-gohan.jp/4676/",
+   "link_kind": "official"
   },
   {
    "title": "18名抽選で18名様にプレゼント【MTG シックスパッド】 ボディフィット3締切12/16(水)まで応募Webフォーム条件購入不要主催：株式会社光文社",
@@ -1672,8 +1672,8 @@
     "応募条件不明"
    ],
    "source": "ジッソク SNS不要・Web応募",
-   "link": "https://jissoku.com/kensho/p/7e64685dcf61.html",
-   "link_kind": "listing"
+   "link": "https://genki-mama.com/articles/1Cx84",
+   "link_kind": "official"
   },
   {
    "title": "3名抽選で3名様にプレゼントニッカン特製QUOカード締切12/18(金)まで応募Xでフォロー&リポスト条件購入不要主催：日刊スポーツ(高知競輪) @nikkan_keirin2",
@@ -2168,8 +2168,8 @@
   {
    "title": "75名抽選で75名様にプレゼントルル75周年オリジナルかぜのマストアイテム ほか締切12/23(水)まで応募Webフォーム条件購入不要主催：第一三共ヘルスケア株式会社",
    "prize": "",
-   "closes": "2026-12-23T23:59:59+09:00",
-   "unconfirmed": "estimated",
+   "closes": "2026-12-23T17:00:00+09:00",
+   "unconfirmed": "",
    "winners": null,
    "purchase": "unknown",
    "conditions": [
@@ -2179,8 +2179,8 @@
     "応募条件不明"
    ],
    "source": "ジッソク SNS不要・Web応募",
-   "link": "https://jissoku.com/kensho/p/2a75bca2858d.html",
-   "link_kind": "listing"
+   "link": "https://www.daiichisankyo-hc.co.jp/site_lulu/lulu-a/75th/",
+   "link_kind": "official"
   },
   {
    "title": "その他抽選でプレゼント島根県産原木乾椎茸こうこ260g締切12/23(水)まで応募Webフォーム条件購入不要主催：JAしまね",
@@ -2470,8 +2470,8 @@
     "応募条件不明"
    ],
    "source": "ジッソク SNS不要・Web応募",
-   "link": "https://jissoku.com/kensho/p/f517dd6b752d.html",
-   "link_kind": "listing"
+   "link": "https://www.daiichisankyo-hc.co.jp/kenko-bijuku/present/",
+   "link_kind": "official"
   },
   {
    "title": "抽選でオーストラリア旅行が当たる！「コアラに会える🐨コアラマットレスでぐっすりキャンペーン」が12月3日にスタート",
