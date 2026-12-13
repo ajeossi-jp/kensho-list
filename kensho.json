@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "generated": "2026-12-13T11:18:04+09:00",
- "digest": "a1fccaf4321e5fc9f70da8293ce969ea80a04194daa3db48fba0e3dd009a2fbe",
- "count": 184,
+ "generated": "2026-12-13T11:27:16+09:00",
+ "digest": "bf36bcb930fae1f17501618265a2361546513ccc5b7ff20cb6ffa3d7492c6608",
+ "count": 185,
  "items": [
   {
    "title": "ダンディーQUOカードプレゼントキャンペーン",
@@ -2785,6 +2785,23 @@
    "source": "ジッソク 懸賞一覧・SNS",
    "link": "https://jissoku.com/kensho/p/e8d367e91027.html",
    "link_kind": "listing"
+  },
+  {
+   "title": "レッドイーグルス北海道 公式戦ペア観戦チケット",
+   "prize": "",
+   "closes": "2027-02-05T23:59:59+09:00",
+   "unconfirmed": "start",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "other"
+   ],
+   "labels": [
+    "その他の応募条件あり"
+   ],
+   "source": "懸賞ニュース",
+   "link": "https://www.nichiryo-pan.co.jp/campaign/campaign_202612/",
+   "link_kind": "official"
   },
   {
    "title": "30名抽選で30名様にプレゼント『エマール リフレッシュグリーンの香り』ほか締切2/8(月)まで応募Webフォーム条件購入不要主催：花王株式会社",
