@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "generated": "2026-12-13T11:27:16+09:00",
- "digest": "bf36bcb930fae1f17501618265a2361546513ccc5b7ff20cb6ffa3d7492c6608",
- "count": 185,
+ "generated": "2026-12-13T11:31:12+09:00",
+ "digest": "1ff84fd311f1b6370b74f8316b545edcea74dd5ca9fd34df72da3287e50c6eb0",
+ "count": 178,
  "items": [
   {
    "title": "ダンディーQUOカードプレゼントキャンペーン",
@@ -71,23 +71,6 @@
    "source": "ジッソク 懸賞一覧・SNS",
    "link": "https://www.biteki.com/3081527/",
    "link_kind": "official"
-  },
-  {
-   "title": "QUOカードPay 1,000円分 30名 2026年12月13日締切",
-   "prize": "",
-   "closes": "2026-12-13T23:59:59+09:00",
-   "unconfirmed": "estimated",
-   "winners": null,
-   "purchase": "unknown",
-   "conditions": [
-    "unknown"
-   ],
-   "labels": [
-    "応募条件不明"
-   ],
-   "source": "懸賞当確 新着プレゼント",
-   "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149817",
-   "link_kind": "listing"
   },
   {
    "title": "ギフト券・ポイント12/13(日)締切1,022名抽選で1,022名様にプレゼントデジタルギフト2,000円分締切12/13(日)まで主催：セカンドストリート @ju3_da",
@@ -393,23 +376,6 @@
    "link_kind": "official"
   },
   {
-   "title": "VIVANTポテトチップス＆湖池屋スナック詰め合わせ 30名 2026年12月15日締切",
-   "prize": "",
-   "closes": "2026-12-15T23:59:59+09:00",
-   "unconfirmed": "estimated",
-   "winners": null,
-   "purchase": "unknown",
-   "conditions": [
-    "unknown"
-   ],
-   "labels": [
-    "応募条件不明"
-   ],
-   "source": "懸賞当確 新着プレゼント",
-   "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149815",
-   "link_kind": "listing"
-  },
-  {
    "title": "その他抽選でプレゼントお気に入り登録した賞品2点締切12/15(火)まで応募Webフォーム条件購入不要主催：FANCL",
    "prize": "",
    "closes": "2026-12-15T23:59:59+09:00",
@@ -630,23 +596,6 @@
    ],
    "source": "とれまがニュース プレゼント・キャンペーンRSS",
    "link": "https://news.toremaga.com/gourmet/restaurant/4395074.html",
-   "link_kind": "listing"
-  },
-  {
-   "title": "ドクターエア エクサガン LUXE 5名 2026年12月17日締切",
-   "prize": "",
-   "closes": "2026-12-17T23:59:59+09:00",
-   "unconfirmed": "estimated",
-   "winners": null,
-   "purchase": "unknown",
-   "conditions": [
-    "unknown"
-   ],
-   "labels": [
-    "応募条件不明"
-   ],
-   "source": "懸賞当確 おすすめ懸賞RSS",
-   "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149800",
    "link_kind": "listing"
   },
   {
@@ -961,14 +910,14 @@
    "title": "ラ・リヴィエ・ドゥ・サーブル『DUO CUBE 〜ほしいもショコラ〜』 3名 2026年12月20日締切",
    "prize": "",
    "closes": "2026-12-20T23:59:59+09:00",
-   "unconfirmed": "estimated",
+   "unconfirmed": "start",
    "winners": null,
    "purchase": "unknown",
    "conditions": [
-    "unknown"
+    "quiz"
    ],
    "labels": [
-    "応募条件不明"
+    "クイズ（回答確認待ち）"
    ],
    "source": "懸賞当確 新着プレゼント",
    "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149818",
@@ -1179,23 +1128,6 @@
    "link_kind": "listing"
   },
   {
-   "title": "江ノ電オリジナル700形ペンケース、えのんマスコットキーチェーン など 6名 2026年12月23日締切",
-   "prize": "",
-   "closes": "2026-12-23T23:59:59+09:00",
-   "unconfirmed": "estimated",
-   "winners": null,
-   "purchase": "unknown",
-   "conditions": [
-    "unknown"
-   ],
-   "labels": [
-    "応募条件不明"
-   ],
-   "source": "懸賞当確 新着プレゼント",
-   "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149820",
-   "link_kind": "listing"
-  },
-  {
    "title": "白糠漁協 恋間売れ筋セット、鍛高譚シリーズセット、えらべるデジタルセレクトギフト 500円分 1209名 2026年12月23日締切",
    "prize": "",
    "closes": "2026-12-23T23:59:59+09:00",
@@ -1244,23 +1176,6 @@
    ],
    "source": "ジッソク 懸賞一覧・SNS",
    "link": "https://jissoku.com/kensho/p/76041e4bbb69.html",
-   "link_kind": "listing"
-  },
-  {
-   "title": "Tohato おかしの福袋 50名 2026年12月24日締切",
-   "prize": "",
-   "closes": "2026-12-24T23:59:59+09:00",
-   "unconfirmed": "estimated",
-   "winners": null,
-   "purchase": "unknown",
-   "conditions": [
-    "unknown"
-   ],
-   "labels": [
-    "応募条件不明"
-   ],
-   "source": "懸賞当確 おすすめ懸賞RSS",
-   "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149795",
    "link_kind": "listing"
   },
   {
@@ -1347,23 +1262,6 @@
    "source": "懸賞リサーチ",
    "link": "https://www.community.sbfoods.co.jp/announcements/lpwja8c1bnzyaqyl",
    "link_kind": "official"
-  },
-  {
-   "title": "冬のお守りセット 20名 2026年12月25日締切",
-   "prize": "",
-   "closes": "2026-12-25T23:59:59+09:00",
-   "unconfirmed": "estimated",
-   "winners": null,
-   "purchase": "unknown",
-   "conditions": [
-    "unknown"
-   ],
-   "labels": [
-    "応募条件不明"
-   ],
-   "source": "懸賞当確 新着プレゼント",
-   "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149814",
-   "link_kind": "listing"
   },
   {
    "title": "抽選でプレゼントクリスマスプレゼント締切12/25(金)まで主催：+Lei Ohana",
@@ -2205,23 +2103,6 @@
    "link_kind": "listing"
   },
   {
-   "title": "図書カードネットギフト(2,000円分) 30名 2027年1月4日締切",
-   "prize": "",
-   "closes": "2027-01-04T23:59:59+09:00",
-   "unconfirmed": "estimated",
-   "winners": null,
-   "purchase": "unknown",
-   "conditions": [
-    "unknown"
-   ],
-   "labels": [
-    "応募条件不明"
-   ],
-   "source": "懸賞当確 おすすめ懸賞RSS",
-   "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149798",
-   "link_kind": "listing"
-  },
-  {
    "title": "モランボンのすき焼のたれ、スープでしゃぶしゃぶとつけだれのセット（計4商品）(100名様)",
    "prize": "すき焼のたれ・スープでしゃぶしゃぶ・しゃぶしゃぶのつけだれ2種",
    "closes": "2027-01-05T23:59:59+09:00",
@@ -2327,7 +2208,7 @@
    "title": "クラフトビール2本セット、SETOCHOCO 倉敷みかん など 100名 2027年1月11日締切",
    "prize": "",
    "closes": "2027-01-11T23:59:59+09:00",
-   "unconfirmed": "estimated",
+   "unconfirmed": "start",
    "winners": null,
    "purchase": "unknown",
    "conditions": [
@@ -2433,14 +2314,14 @@
    "title": "新潟県産促成山菜3種詰め合わせ 10名 2027年1月13日締切",
    "prize": "",
    "closes": "2027-01-13T23:59:59+09:00",
-   "unconfirmed": "estimated",
+   "unconfirmed": "start",
    "winners": null,
    "purchase": "unknown",
    "conditions": [
-    "unknown"
+    "survey"
    ],
    "labels": [
-    "応募条件不明"
+    "アンケート必須"
    ],
    "source": "懸賞当確 新着プレゼント",
    "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149816",
