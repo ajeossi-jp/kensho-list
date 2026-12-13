@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "generated": "2026-12-14T00:04:01+09:00",
- "digest": "22b8d0cf76a17c8b2ad0d6e9228854b9904e40a4ce9a6305fafef7d3fe441d56",
- "count": 167,
+ "generated": "2026-12-14T08:24:18+09:00",
+ "digest": "02ea8a2878e85fbe665b7b3ef3992fd3ec22d47526521bf16504f26342748683",
+ "count": 168,
  "items": [
   {
    "title": "よつ葉でミルクリスマスキャンペーン",
@@ -1245,6 +1245,23 @@
    "source": "ジッソク 懸賞一覧・SNS",
    "link": "https://www.nipponham-furusato.jp/cp/202612_001",
    "link_kind": "official"
+  },
+  {
+   "title": "【12/28まで】いまなら新規ご成約の方限定でオプション10万円分プレゼント！クリスマスオプションプレゼントキャンペーン開催！【株式会社ビークルファン】",
+   "prize": "",
+   "closes": "2026-12-28T23:59:59+09:00",
+   "unconfirmed": "estimated",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "とれまがニュース プレゼント・キャンペーンRSS",
+   "link": "https://news.toremaga.com/economy/motor/4407171.html",
+   "link_kind": "listing"
   },
   {
    "title": "三重県木曽岬町“チーズハンバーグデミグラスソース”",
