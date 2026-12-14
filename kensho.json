@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "generated": "2026-12-15T00:04:00+09:00",
- "digest": "7313533fbe4d8b816c88356b11b157e842b1f3b76933e70d589d5890daaf3e44",
- "count": 165,
+ "generated": "2026-12-15T08:49:16+09:00",
+ "digest": "17d6aa0ba192bf0f8d79096005686d0d1084f051697ec6b88289cbe017764507",
+ "count": 166,
  "items": [
   {
    "title": "ノースヒルズ 2027年オリジナルカレンダープレゼント",
@@ -268,23 +268,6 @@
    "link_kind": "official"
   },
   {
-   "title": "3名抽選で3名様にプレゼントアプソリュM.D. R.セット セラム 50ml ¥29,700（ランコム）締切12/16(水)まで応募Webフォーム条件購入不要主催：株式会社光文社",
-   "prize": "",
-   "closes": "2026-12-16T23:59:00+09:00",
-   "unconfirmed": "start",
-   "winners": null,
-   "purchase": "unknown",
-   "conditions": [
-    "unknown"
-   ],
-   "labels": [
-    "応募条件不明"
-   ],
-   "source": "ジッソク 懸賞一覧・SNS",
-   "link": "https://be-story.jp/present/298300/",
-   "link_kind": "official"
-  },
-  {
    "title": "キャラ・グッズ1,000名その場で当たりが分かる（1,000名）Snow Manデザインお菓子缶締切12/16(水)まで主催：カルビー @yumecam_info",
    "prize": "",
    "closes": "2026-12-16T23:59:59+09:00",
@@ -299,6 +282,23 @@
    ],
    "source": "ジッソク 懸賞一覧・SNS",
    "link": "https://jissoku.com/kensho/p/86d0a1da9110.html",
+   "link_kind": "listing"
+  },
+  {
+   "title": "美ST 大人のエイジングを解決するケアアイテム18名プレゼント",
+   "prize": "",
+   "closes": "2026-12-16T23:59:00+09:00",
+   "unconfirmed": "start",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "other"
+   ],
+   "labels": [
+    "その他の応募条件あり"
+   ],
+   "source": "AI調査",
+   "link": "https://be-story.jp/present/298251/",
    "link_kind": "listing"
   },
   {
@@ -515,10 +515,10 @@
    "winners": null,
    "purchase": "unknown",
    "conditions": [
-    "unknown"
+    "quiz"
    ],
    "labels": [
-    "応募条件不明"
+    "クイズ（正答確認済み）"
    ],
    "source": "ジッソク 懸賞一覧・SNS",
    "link": "https://goods.jccu.coop/cp/hccp2026/",
@@ -557,6 +557,25 @@
    "source": "ジッソク 懸賞一覧・SNS",
    "link": "https://hugkum.sho.jp/817982",
    "link_kind": "official"
+  },
+  {
+   "title": "JAあいち中央 ACT2026年12月号 イチゴ「くらベリー」",
+   "prize": "",
+   "closes": "2026-12-20T23:59:59+09:00",
+   "unconfirmed": "start",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "quiz",
+    "survey"
+   ],
+   "labels": [
+    "クイズ（回答確認待ち）",
+    "アンケート必須"
+   ],
+   "source": "AI調査",
+   "link": "https://www.jaac.or.jp/event/present/act/",
+   "link_kind": "listing"
   },
   {
    "title": "ギフト券・ポイント10名抽選で10名様にプレゼントQUOカード1000円分&ホ－ちゃんグッズ締切12/20(日)まで応募Webフォーム条件購入不要主催：一般財団法人北海道電気保安…",
@@ -600,10 +619,10 @@
    "winners": null,
    "purchase": "unknown",
    "conditions": [
-    "unknown"
+    "survey"
    ],
    "labels": [
-    "応募条件不明"
+    "アンケート必須"
    ],
    "source": "Lucky Dip! オープン懸賞",
    "link": "https://www.anpanman.jp/jr-shikoku/",
@@ -1110,10 +1129,10 @@
    "winners": null,
    "purchase": "unknown",
    "conditions": [
-    "unknown"
+    "survey"
    ],
    "labels": [
-    "応募条件不明"
+    "アンケート必須"
    ],
    "source": "ジッソク 懸賞一覧・SNS",
    "link": "https://www.nipponham-furusato.jp/cp/202612_001",
