@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "generated": "2026-12-14T11:32:13+09:00",
- "digest": "ed3ecdd0cdc7f8b3e5ce910f3f7f5ec162e72130d035b7ab0d5873556d8cb662",
- "count": 173,
+ "generated": "2026-12-14T12:00:33+09:00",
+ "digest": "319ed49d8e8b666ed91316ba4505c90e02d79e9dd1b53784c0ca25c053643901",
+ "count": 172,
  "items": [
   {
    "title": "よつ葉でミルクリスマスキャンペーン",
@@ -112,23 +112,6 @@
    ],
    "source": "ジッソク 懸賞一覧・SNS",
    "link": "https://www.seisankanri.net/",
-   "link_kind": "official"
-  },
-  {
-   "title": "その他12/14(月)締切2名抽選で2名様にプレゼント第68回 輝く！日本レコード大賞ご観覧権締切12/14(月)まで応募Webフォーム条件購入不要主催：株式会社TBSテレビ",
-   "prize": "",
-   "closes": "2026-12-14T12:00:00+09:00",
-   "unconfirmed": "start",
-   "winners": null,
-   "purchase": "unknown",
-   "conditions": [
-    "unknown"
-   ],
-   "labels": [
-    "応募条件不明"
-   ],
-   "source": "ジッソク 懸賞一覧・SNS",
-   "link": "https://www.tbs.co.jp/kanran/check/26_68th_recordaward.html",
    "link_kind": "official"
   },
   {
