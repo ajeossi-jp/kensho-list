@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "generated": "2026-12-14T10:54:04+09:00",
- "digest": "e234330bbfca3d505161750d638db2a9576745b716a3660d0b4225e3e5edde28",
- "count": 169,
+ "generated": "2026-12-14T11:22:27+09:00",
+ "digest": "79629ed9d0ea1411b70df9765044152e49e525ca914008fb20eafb4d6e1f1414",
+ "count": 171,
  "items": [
   {
    "title": "よつ葉でミルクリスマスキャンペーン",
@@ -1831,6 +1831,23 @@
    "link_kind": "listing"
   },
   {
+   "title": "雪室熟成和牛サーロイン・雪室熟成和牛・アルトバイエルン・ヨード卵・光ギフト券(全員)",
+   "prize": "",
+   "closes": "2026-12-31T23:59:59+09:00",
+   "unconfirmed": "start",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "other"
+   ],
+   "labels": [
+    "その他の応募条件あり"
+   ],
+   "source": "懸賞ニュース",
+   "link": "https://www.itoham.co.jp/Portals/0/campaign/grandalt202609/",
+   "link_kind": "official"
+  },
+  {
    "title": "食べ物・飲み物20名抽選で20名様にプレゼント博多和牛のステーキ締切12/31(木)まで応募Webフォーム条件購入不要主催：博多和牛販売促進協議会",
    "prize": "",
    "closes": "2026-12-31T23:59:59+09:00",
@@ -1914,6 +1931,23 @@
    "source": "ジッソク 懸賞一覧・SNS",
    "link": "https://jissoku.com/kensho/p/c51cc5227cbe.html",
    "link_kind": "listing"
+  },
+  {
+   "title": "ちゅ～るクッション+いなばペットフード詰め合わせ、majicaポイント500ポイント等",
+   "prize": "",
+   "closes": "2027-01-03T23:59:59+09:00",
+   "unconfirmed": "",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "app_install"
+   ],
+   "labels": [
+    "アプリのインストール必須"
+   ],
+   "source": "懸賞ニュース",
+   "link": "https://www.majica-net.com/campaign/ciao-churu3/",
+   "link_kind": "official"
   },
   {
    "title": "旅行・レジャー抽選でプレゼントセブパシフィック航空 セントレアーセブ ペア往復航空券ペア ほか締切1/3(日)まで応募Webフォーム条件購入不要主催：中部国際空港 セントレア",
