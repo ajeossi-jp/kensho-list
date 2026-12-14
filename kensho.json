@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "generated": "2026-12-14T12:00:33+09:00",
- "digest": "319ed49d8e8b666ed91316ba4505c90e02d79e9dd1b53784c0ca25c053643901",
- "count": 172,
+ "generated": "2026-12-14T13:03:44+09:00",
+ "digest": "9f9a82ab10b7ef3c59392b1258f03386043e6dab25070f86ad23d82a482772f2",
+ "count": 171,
  "items": [
   {
    "title": "よつ葉でミルクリスマスキャンペーン",
@@ -21,29 +21,6 @@
    ],
    "source": "よつ葉乳業",
    "link": "https://www.yotsuba.co.jp/yotsubamilkchristmas2026/",
-   "link_kind": "listing"
-  },
-  {
-   "title": "特選街web・辻利の抹茶ミルク2種",
-   "prize": "",
-   "closes": "2026-12-14T12:59:00+09:00",
-   "unconfirmed": "",
-   "winners": null,
-   "purchase": "free",
-   "conditions": [
-    "quiz",
-    "sns_follow",
-    "sns_post",
-    "other"
-   ],
-   "labels": [
-    "クイズ（回答確認待ち）",
-    "SNSフォロー必須",
-    "SNSリポスト・投稿・いいね必須",
-    "その他の応募条件あり"
-   ],
-   "source": "AI調査",
-   "link": "https://tokusengai.com/contact/present",
    "link_kind": "listing"
   },
   {
