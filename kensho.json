@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "generated": "2026-12-14T11:27:10+09:00",
- "digest": "6f4d3b59ef415025ec3ed31414c5d2e541048728e0e1ba3ab192a76e25c4c265",
- "count": 172,
+ "generated": "2026-12-14T11:32:13+09:00",
+ "digest": "ed3ecdd0cdc7f8b3e5ce910f3f7f5ec162e72130d035b7ab0d5873556d8cb662",
+ "count": 173,
  "items": [
   {
    "title": "よつ葉でミルクリスマスキャンペーン",
@@ -1964,6 +1964,23 @@
    ],
    "source": "懸賞ニュース",
    "link": "https://www.majica-net.com/campaign/ciao-churu3/",
+   "link_kind": "official"
+  },
+  {
+   "title": "ジョニーウォーカー・ホワイトホースのオリジナルグッズ（クロノスドーム・保冷トートバッグ等）",
+   "prize": "",
+   "closes": "2027-01-03T23:59:59+09:00",
+   "unconfirmed": "",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "app_install"
+   ],
+   "labels": [
+    "アプリのインストール必須"
+   ],
+   "source": "懸賞ニュース",
+   "link": "https://www.majica-net.com/campaign/kirin47/",
    "link_kind": "official"
   },
   {
