@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "generated": "2026-12-14T11:22:27+09:00",
- "digest": "79629ed9d0ea1411b70df9765044152e49e525ca914008fb20eafb4d6e1f1414",
- "count": 171,
+ "generated": "2026-12-14T11:27:10+09:00",
+ "digest": "6f4d3b59ef415025ec3ed31414c5d2e541048728e0e1ba3ab192a76e25c4c265",
+ "count": 172,
  "items": [
   {
    "title": "よつ葉でミルクリスマスキャンペーン",
@@ -786,6 +786,23 @@
    "source": "ジッソク 懸賞一覧・SNS",
    "link": "https://jissoku.com/kensho/p/8cafb8ef0053.html",
    "link_kind": "listing"
+  },
+  {
+   "title": "選べる国産和牛カタログギフトや、美味百撰 銀杏",
+   "prize": "",
+   "closes": "2026-12-20T23:59:59+09:00",
+   "unconfirmed": "",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "懸賞ニュース",
+   "link": "https://cocoromembers.jp.sharp/sic-front/static/contents/campaign/202610_417/index_25648217.html",
+   "link_kind": "official"
   },
   {
    "title": "おしえて！キユーピー クイズキャンペーン",
