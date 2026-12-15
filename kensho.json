@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "generated": "2026-12-15T11:28:12+09:00",
- "digest": "2c024e6e82b938acd3695925cfc1915425faec2c79b1787995ec257d77850d28",
- "count": 181,
+ "generated": "2026-12-15T11:31:15+09:00",
+ "digest": "b36d5c15c17860bb54d056c65d8ae5a8dbb3b86cf5a5e06f8b8e13a14420b61c",
+ "count": 175,
  "items": [
   {
    "title": "ノースヒルズ 2027年オリジナルカレンダープレゼント",
@@ -595,40 +595,6 @@
    "link_kind": "official"
   },
   {
-   "title": "サーティワンeGift(1,000円分) 1000名 2026年12月20日締切",
-   "prize": "",
-   "closes": "2026-12-20T23:59:59+09:00",
-   "unconfirmed": "estimated",
-   "winners": null,
-   "purchase": "unknown",
-   "conditions": [
-    "unknown"
-   ],
-   "labels": [
-    "応募条件不明"
-   ],
-   "source": "懸賞当確 新着プレゼント",
-   "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149829",
-   "link_kind": "listing"
-  },
-  {
-   "title": "ピュアポテト詰め合わせ 100名 2026年12月20日締切",
-   "prize": "",
-   "closes": "2026-12-20T23:59:59+09:00",
-   "unconfirmed": "estimated",
-   "winners": null,
-   "purchase": "unknown",
-   "conditions": [
-    "unknown"
-   ],
-   "labels": [
-    "応募条件不明"
-   ],
-   "source": "懸賞当確 新着プレゼント",
-   "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149832",
-   "link_kind": "listing"
-  },
-  {
    "title": "ピーナッツチョコ(20名様)",
    "prize": "",
    "closes": "2026-12-20T23:59:59+09:00",
@@ -802,7 +768,7 @@
    "title": "出口さんのサイン入り写真集 10名 2026年12月21日締切",
    "prize": "",
    "closes": "2026-12-21T23:59:59+09:00",
-   "unconfirmed": "estimated",
+   "unconfirmed": "start",
    "winners": null,
    "purchase": "unknown",
    "conditions": [
@@ -899,23 +865,6 @@
    "source": "ジッソク 懸賞一覧・SNS",
    "link": "https://ja-shimane.jp/archives/6924/",
    "link_kind": "official"
-  },
-  {
-   "title": "オリジナルデザインタオル、赤いきつね緑のたぬき 30名 2026年12月23日締切",
-   "prize": "",
-   "closes": "2026-12-23T23:59:59+09:00",
-   "unconfirmed": "estimated",
-   "winners": null,
-   "purchase": "unknown",
-   "conditions": [
-    "unknown"
-   ],
-   "labels": [
-    "応募条件不明"
-   ],
-   "source": "懸賞当確 新着プレゼント",
-   "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149830",
-   "link_kind": "listing"
   },
   {
    "title": "ルル75周年 かぜのマストアイテム プレゼントキャンペーン",
@@ -1068,23 +1017,6 @@
    ],
    "source": "とれまがニュース プレゼント・キャンペーンRSS",
    "link": "https://news.toremaga.com/life/home/4391721.html",
-   "link_kind": "listing"
-  },
-  {
-   "title": "語学書1年分 3名 2026年12月24日締切",
-   "prize": "",
-   "closes": "2026-12-24T23:59:59+09:00",
-   "unconfirmed": "estimated",
-   "winners": null,
-   "purchase": "unknown",
-   "conditions": [
-    "unknown"
-   ],
-   "labels": [
-    "応募条件不明"
-   ],
-   "source": "懸賞当確 新着プレゼント",
-   "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149834",
    "link_kind": "listing"
   },
   {
@@ -2032,14 +1964,16 @@
    "title": "4K Mini LED液晶レグザ、富士フイルム instax mini Evo 2 など 17名 2027年1月4日締切",
    "prize": "",
    "closes": "2027-01-04T23:59:59+09:00",
-   "unconfirmed": "estimated",
+   "unconfirmed": "start",
    "winners": null,
    "purchase": "unknown",
    "conditions": [
-    "unknown"
+    "quiz",
+    "survey"
    ],
    "labels": [
-    "応募条件不明"
+    "クイズ（回答確認待ち）",
+    "アンケート必須"
    ],
    "source": "懸賞当確 新着プレゼント",
    "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149835",
@@ -2133,8 +2067,8 @@
   {
    "title": "宝塚大劇場公演・東京宝塚劇場公演のペアチケット、キユーピー商品詰め合わせ 90名 2027年1月8日締切",
    "prize": "",
-   "closes": "2027-01-08T23:59:59+09:00",
-   "unconfirmed": "estimated",
+   "closes": "2027-01-08T15:00:00+09:00",
+   "unconfirmed": "start",
    "winners": null,
    "purchase": "unknown",
    "conditions": [
@@ -2213,23 +2147,6 @@
    ],
    "source": "URL登録",
    "link": "https://www.hisamitsu.info/feitas/campaign/",
-   "link_kind": "listing"
-  },
-  {
-   "title": "めぐりズム 医療機器 下着の内側面に貼るシート 50名 2027年1月11日締切",
-   "prize": "",
-   "closes": "2027-01-11T23:59:59+09:00",
-   "unconfirmed": "estimated",
-   "winners": null,
-   "purchase": "unknown",
-   "conditions": [
-    "unknown"
-   ],
-   "labels": [
-    "応募条件不明"
-   ],
-   "source": "懸賞当確 新着プレゼント",
-   "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149837",
    "link_kind": "listing"
   },
   {
@@ -2422,23 +2339,6 @@
    "source": "懸賞リサーチ",
    "link": "https://www.okashi-navi.com/quiz2026/",
    "link_kind": "official"
-  },
-  {
-   "title": "パナソニック ヘアードライヤー ナノケア、HARIO ガラスのせいろ蒸し器 など 100名 2027年1月17日締切",
-   "prize": "",
-   "closes": "2027-01-17T23:59:59+09:00",
-   "unconfirmed": "estimated",
-   "winners": null,
-   "purchase": "unknown",
-   "conditions": [
-    "unknown"
-   ],
-   "labels": [
-    "応募条件不明"
-   ],
-   "source": "懸賞当確 新着プレゼント",
-   "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149833",
-   "link_kind": "listing"
   },
   {
    "title": "セメダインC 米寿記念キャンペーン",
