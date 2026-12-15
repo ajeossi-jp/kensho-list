@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "generated": "2026-12-15T11:09:53+09:00",
- "digest": "eb1933405d1c2239ef3b4196e107416ce767fcecb7ee4a911ac57d0f55a127bd",
- "count": 180,
+ "generated": "2026-12-15T11:28:12+09:00",
+ "digest": "2c024e6e82b938acd3695925cfc1915425faec2c79b1787995ec257d77850d28",
+ "count": 181,
  "items": [
   {
    "title": "ノースヒルズ 2027年オリジナルカレンダープレゼント",
@@ -2179,6 +2179,23 @@
    ],
    "source": "ジッソク 懸賞一覧・SNS",
    "link": "https://sakata-tsushin.com/present/detail_11/",
+   "link_kind": "official"
+  },
+  {
+   "title": "日本全国のスキー場ペアリフト...",
+   "prize": "",
+   "closes": "2027-01-10T23:59:59+09:00",
+   "unconfirmed": "",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "懸賞ニュース",
+   "link": "https://surfsnow.jp/topics/gelande_open/",
    "link_kind": "official"
   },
   {
