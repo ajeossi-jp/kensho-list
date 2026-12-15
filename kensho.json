@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "generated": "2026-12-15T11:35:18+09:00",
- "digest": "eb067bacd257fd271491c4943a6e01226e7d6c535f8ec679caa058fbe70d5934",
- "count": 172,
+ "generated": "2026-12-15T13:03:45+09:00",
+ "digest": "52484489854a953e0682f2812709ba6ab0b3c76fccd2553e52cbb68fba8d37ba",
+ "count": 171,
  "items": [
   {
    "title": "ノースヒルズ 2027年オリジナルカレンダープレゼント",
@@ -19,29 +19,6 @@
    ],
    "source": "ノースヒルズ公式",
    "link": "https://www.northhills.co.jp/calendarpresent/",
-   "link_kind": "listing"
-  },
-  {
-   "title": "特選街web・パナソニックのセラミックファンヒーター",
-   "prize": "",
-   "closes": "2026-12-15T12:59:00+09:00",
-   "unconfirmed": "",
-   "winners": null,
-   "purchase": "free",
-   "conditions": [
-    "quiz",
-    "sns_follow",
-    "sns_post",
-    "other"
-   ],
-   "labels": [
-    "クイズ（回答確認待ち）",
-    "SNSフォロー必須",
-    "SNSリポスト・投稿・いいね必須",
-    "その他の応募条件あり"
-   ],
-   "source": "AI調査",
-   "link": "https://tokusengai.com/contact/present",
    "link_kind": "listing"
   },
   {
