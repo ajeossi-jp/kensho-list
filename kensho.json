@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "generated": "2026-12-15T11:31:15+09:00",
- "digest": "b36d5c15c17860bb54d056c65d8ae5a8dbb3b86cf5a5e06f8b8e13a14420b61c",
- "count": 175,
+ "generated": "2026-12-15T11:35:18+09:00",
+ "digest": "eb067bacd257fd271491c4943a6e01226e7d6c535f8ec679caa058fbe70d5934",
+ "count": 172,
  "items": [
   {
    "title": "ノースヒルズ 2027年オリジナルカレンダープレゼント",
@@ -663,23 +663,6 @@
    "link_kind": "listing"
   },
   {
-   "title": "無料引換券「ローソンオリジナル菓子」 50000名 2026年12月20日締切",
-   "prize": "",
-   "closes": "2026-12-20T23:59:59+09:00",
-   "unconfirmed": "estimated",
-   "winners": null,
-   "purchase": "unknown",
-   "conditions": [
-    "unknown"
-   ],
-   "labels": [
-    "応募条件不明"
-   ],
-   "source": "懸賞当確 新着プレゼント",
-   "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149839",
-   "link_kind": "listing"
-  },
-  {
    "title": "選べる国産和牛カタログギフトや、美味百撰 銀杏",
    "prize": "",
    "closes": "2026-12-20T23:59:59+09:00",
@@ -831,23 +814,6 @@
    "source": "ジッソク 懸賞一覧・SNS",
    "link": "https://www.daiichisankyo-hc.co.jp/site_lulu/lulu-a/75th/",
    "link_kind": "official"
-  },
-  {
-   "title": "えらべるPay(500円分) 50名 2026年12月23日締切",
-   "prize": "",
-   "closes": "2026-12-23T23:59:59+09:00",
-   "unconfirmed": "estimated",
-   "winners": null,
-   "purchase": "unknown",
-   "conditions": [
-    "unknown"
-   ],
-   "labels": [
-    "応募条件不明"
-   ],
-   "source": "懸賞当確 新着プレゼント",
-   "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149840",
-   "link_kind": "listing"
   },
   {
    "title": "その他抽選でプレゼント島根県産原木乾椎茸こうこ260g締切12/23(水)まで応募Webフォーム条件購入不要主催：JAしまね",
@@ -1142,7 +1108,7 @@
    "title": "オリジナルもっちりぬいぐるみ3種、QBBひとくちチーズデザート詰め合わせセット 13名 2026年12月27日締切",
    "prize": "",
    "closes": "2026-12-27T23:59:59+09:00",
-   "unconfirmed": "estimated",
+   "unconfirmed": "start",
    "winners": null,
    "purchase": "unknown",
    "conditions": [
@@ -2356,23 +2322,6 @@
    "source": "セメダイン公式",
    "link": "https://form.run/@cemedine-QPg5oslboL0gKRLyKtLY",
    "link_kind": "entry"
-  },
-  {
-   "title": "アソビュー！ギフト、お菓子セット など 28名 2027年1月18日締切",
-   "prize": "",
-   "closes": "2027-01-18T23:59:59+09:00",
-   "unconfirmed": "estimated",
-   "winners": null,
-   "purchase": "unknown",
-   "conditions": [
-    "unknown"
-   ],
-   "labels": [
-    "応募条件不明"
-   ],
-   "source": "懸賞当確 新着プレゼント",
-   "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149838",
-   "link_kind": "listing"
   },
   {
    "title": "アソビュー！ギフト・図書カード・森永製菓のお菓子セット",
