@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "generated": "2026-12-16T00:04:01+09:00",
- "digest": "0a2083ea0cd015281f02cbced7830ff5a0247a5130aff75d5751d82b57245314",
- "count": 159,
+ "generated": "2026-12-16T08:34:17+09:00",
+ "digest": "28c208895b82ffe944704450f466a3b09ecf4bee70810280db5ca213a11bacfd",
+ "count": 160,
  "items": [
   {
    "title": "12/16(水)締切18名抽選で18名様にプレゼント【MTG シックスパッド】 ボディフィット3締切12/16(水)まで応募Webフォーム条件購入不要主催：株式会社光文社",
@@ -892,6 +892,23 @@
    ],
    "source": "懸賞当確 新着プレゼント",
    "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149841",
+   "link_kind": "listing"
+  },
+  {
+   "title": "プレゼント企画！和菓子と限定グッズがもらえるプレゼントキャンペーンを開始！ 和菓子専科・明日香野【12/14～12/27】",
+   "prize": "",
+   "closes": "2026-12-27T23:59:59+09:00",
+   "unconfirmed": "estimated",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "とれまがニュース プレゼント・キャンペーンRSS",
+   "link": "https://news.toremaga.com/gourmet/sweets/4409277.html",
    "link_kind": "listing"
   },
   {
