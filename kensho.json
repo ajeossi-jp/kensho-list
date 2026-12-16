@@ -1,14 +1,14 @@
 {
  "schema": 1,
- "generated": "2026-12-16T10:53:53+09:00",
- "digest": "3bc43c72931f492a5fa574036ab02c1edbf73d19c0bfe6c6f87f4f5846311782",
- "count": 172,
+ "generated": "2026-12-16T11:01:05+09:00",
+ "digest": "a27ee1f19e2d145f6cfaf7d4ff71e837b20224825518f4551d1b5352ce476ed6",
+ "count": 167,
  "items": [
   {
    "title": "12/16(水)締切10名抽選で10名様にプレゼント「ヤマサのこだわりしょうゆ」2品セット締切12/16(水)まで応募Webフォーム条件購入不要主催：BS朝日",
    "prize": "",
-   "closes": "2026-12-16T23:59:59+09:00",
-   "unconfirmed": "estimated",
+   "closes": "2026-12-16T21:59:00+09:00",
+   "unconfirmed": "start",
    "winners": null,
    "purchase": "unknown",
    "conditions": [
@@ -18,8 +18,8 @@
     "応募条件不明"
    ],
    "source": "ジッソク SNS不要・Web応募",
-   "link": "https://jissoku.com/kensho/p/843dae547f09.html",
-   "link_kind": "listing"
+   "link": "https://www.bs-asahi.co.jp/fish_eat/present/20261209sp/",
+   "link_kind": "official"
   },
   {
    "title": "12/16(水)締切18名抽選で18名様にプレゼント【MTG シックスパッド】 ボディフィット3締切12/16(水)まで応募Webフォーム条件購入不要主催：株式会社光文社",
@@ -105,8 +105,8 @@
     "応募条件不明"
    ],
    "source": "ジッソク SNS不要・Web応募",
-   "link": "https://jissoku.com/kensho/p/0e5720606ecd.html",
-   "link_kind": "listing"
+   "link": "https://one.rakuten.co.jp/lp/link/chotokufestival/dailygift/",
+   "link_kind": "official"
   },
   {
    "title": "【ほっともっと】プレゼントキャンペーン開催『HOTTO LIFE magazine』掲載記念「7ORDER」直筆サイン入り色紙が当たる！12.7(月)～12.17(木)の期間開催",
@@ -126,23 +126,6 @@
    "link_kind": "listing"
   },
   {
-   "title": "その他12/17(木)締切1,000名抽選で1,000名様にプレゼント会津高原 南郷スキー場[ 福島県 - 猪苗代・会津・裏磐梯 ]リフト1日券ほか締切12/17(木)まで応募W…",
-   "prize": "",
-   "closes": "2026-12-17T23:59:59+09:00",
-   "unconfirmed": "estimated",
-   "winners": null,
-   "purchase": "unknown",
-   "conditions": [
-    "unknown"
-   ],
-   "labels": [
-    "応募条件不明"
-   ],
-   "source": "ジッソク SNS不要・Web応募",
-   "link": "https://jissoku.com/kensho/p/b751a8bc729b.html",
-   "link_kind": "listing"
-  },
-  {
    "title": "3名抽選で3名様にプレゼント「L8020乳酸菌シリーズ」全6点セット締切12/18(金)まで応募Webフォーム条件購入不要主催：元気ママ応援プロジェクト",
    "prize": "",
    "closes": "2026-12-18T23:59:59+09:00",
@@ -158,23 +141,6 @@
    "source": "ジッソク SNS不要・Web応募",
    "link": "https://genki-mama.com/articles/1Cx84",
    "link_kind": "official"
-  },
-  {
-   "title": "抽選でプレゼントUMIUMA「八戸たけわ食堂 煮魚ギフトBOX（4個入り）」締切12/18(金)まで応募Webフォーム条件購入不要主催：ESSEonline",
-   "prize": "",
-   "closes": "2026-12-18T23:59:59+09:00",
-   "unconfirmed": "estimated",
-   "winners": null,
-   "purchase": "unknown",
-   "conditions": [
-    "unknown"
-   ],
-   "labels": [
-    "応募条件不明"
-   ],
-   "source": "ジッソク SNS不要・Web応募",
-   "link": "https://jissoku.com/kensho/p/f844aee885f0.html",
-   "link_kind": "listing"
   },
   {
    "title": "旅行・レジャー抽選でプレゼント台湾(台北/高雄)ペア往復航空券締切12/18(金)まで条件購入不要主催：ジェットスター @tabiwari_radar",
@@ -874,8 +840,8 @@
     "応募条件不明"
    ],
    "source": "ジッソク SNS不要・Web応募",
-   "link": "https://jissoku.com/kensho/p/f908638d5920.html",
-   "link_kind": "listing"
+   "link": "https://genki-mama.com/articles/VbENI",
+   "link_kind": "official"
   },
   {
    "title": "抽選でプレゼントクリスマスプレゼント締切12/25(金)まで主催：+Lei Ohana",
@@ -1010,8 +976,8 @@
     "応募条件不明"
    ],
    "source": "ジッソク SNS不要・Web応募",
-   "link": "https://jissoku.com/kensho/p/33871408cd5d.html",
-   "link_kind": "listing"
+   "link": "https://www.tfm.co.jp/f/treasures/special_edition",
+   "link_kind": "official"
   },
   {
    "title": "旅行・レジャー10名抽選で10名様にプレゼントFDA富士山遊覧フライトご招待締切12/27(日)まで応募Webフォーム条件購入不要主催：フジドリームエアラインズ",
@@ -1435,14 +1401,14 @@
    "winners": null,
    "purchase": "unknown",
    "conditions": [
-    "unknown"
+    "survey"
    ],
    "labels": [
-    "応募条件不明"
+    "アンケート必須"
    ],
    "source": "ジッソク SNS不要・Web応募",
-   "link": "https://jissoku.com/kensho/p/6c4e9ffc36b4.html",
-   "link_kind": "listing"
+   "link": "https://www.mamecomi.jp/trial/302/detail",
+   "link_kind": "official"
   },
   {
    "title": "その他抽選でプレゼント雲仙あかね豚冷凍ハンバーグ2個入り3袋セット締切12/31(木)まで応募Webフォーム条件購入不要主催：長崎県",
@@ -1616,10 +1582,10 @@
   },
   {
    "title": "抽選でプレゼントYogibo「Neck Pillow X Logo」締切12/31(木)まで応募Webフォーム条件購入不要主催：TOKYO FM",
-   "prize": "",
+   "prize": "図書カードNEXT3000円分（10名）",
    "closes": "2026-12-31T23:59:59+09:00",
-   "unconfirmed": "estimated",
-   "winners": null,
+   "unconfirmed": "start",
+   "winners": 10,
    "purchase": "unknown",
    "conditions": [
     "unknown"
@@ -1628,8 +1594,8 @@
     "応募条件不明"
    ],
    "source": "ジッソク SNS不要・Web応募",
-   "link": "https://jissoku.com/kensho/p/4e260fdfe41c.html",
-   "link_kind": "listing"
+   "link": "https://www.tfm.co.jp/present/",
+   "link_kind": "official"
   },
   {
    "title": "抽選でプレゼント入浴剤・バスケア バブ メディキュア クイック 4錠入り締切12/31(木)まで応募Webフォーム条件購入不要主催：花王株式会社",
@@ -1959,19 +1925,21 @@
   {
    "title": "旅行・レジャー4名抽選で4名様にプレゼント「PGMホテルリゾート沖縄」デラックスツイン1泊宿泊券締切1/5(火)まで応募Webフォーム条件購入不要主催：株式会社JALブランドコミ…",
    "prize": "",
-   "closes": "2027-01-05T23:59:59+09:00",
-   "unconfirmed": "estimated",
+   "closes": "2027-01-05T23:59:00+09:00",
+   "unconfirmed": "start",
    "winners": null,
    "purchase": "unknown",
    "conditions": [
+    "survey",
     "other"
    ],
    "labels": [
+    "アンケート必須",
     "その他の応募条件あり"
    ],
    "source": "ジッソク SNS不要・Web応募",
-   "link": "https://jissoku.com/kensho/p/f89b9edef41e.html",
-   "link_kind": "listing"
+   "link": "https://www.jalbrand.co.jp/skyward202612/",
+   "link_kind": "official"
   },
   {
    "title": "宝塚大劇場公演・東京宝塚劇場公演のペアチケット、キユーピー商品詰め合わせ 90名 2027年1月8日締切",
@@ -2025,23 +1993,6 @@
    "link_kind": "official"
   },
   {
-   "title": "抽選でプレゼントクナイプ バスソルト ピスタチオの香り（850g）締切1/10(日)まで応募Webフォーム条件購入不要主催：株式会社マイナビ",
-   "prize": "",
-   "closes": "2027-01-10T23:59:59+09:00",
-   "unconfirmed": "estimated",
-   "winners": null,
-   "purchase": "unknown",
-   "conditions": [
-    "unknown"
-   ],
-   "labels": [
-    "応募条件不明"
-   ],
-   "source": "ジッソク SNS不要・Web応募",
-   "link": "https://jissoku.com/kensho/p/79b8f0b098ba.html",
-   "link_kind": "listing"
-  },
-  {
    "title": "日本全国のスキー場ペアリフト...",
    "prize": "",
    "closes": "2027-01-10T23:59:59+09:00",
@@ -2073,23 +2024,6 @@
    ],
    "source": "URL登録",
    "link": "https://www.hisamitsu.info/feitas/campaign/",
-   "link_kind": "listing"
-  },
-  {
-   "title": "94名抽選で94名様にプレゼント選べる豪華ペア宿泊締切1/11(月)まで応募Webフォーム条件購入不要主催：株式会社コシダカ",
-   "prize": "",
-   "closes": "2027-01-11T23:59:59+09:00",
-   "unconfirmed": "estimated",
-   "winners": null,
-   "purchase": "unknown",
-   "conditions": [
-    "unknown"
-   ],
-   "labels": [
-    "応募条件不明"
-   ],
-   "source": "ジッソク SNS不要・Web応募",
-   "link": "https://jissoku.com/kensho/p/db8322720e9e.html",
    "link_kind": "listing"
   },
   {
@@ -2570,23 +2504,6 @@
    ],
    "source": "ジッソク SNS不要・Web応募",
    "link": "https://jissoku.com/kensho/p/59d2e3398ddf.html",
-   "link_kind": "listing"
-  },
-  {
-   "title": "4名抽選で4名様にプレゼントPGMホテルリゾート沖縄 ペア宿泊券（1泊朝食付き）締切2/26(金)まで応募Webフォーム条件購入不要主催：株式会社文藝春秋",
-   "prize": "",
-   "closes": "2027-02-26T23:59:59+09:00",
-   "unconfirmed": "estimated",
-   "winners": null,
-   "purchase": "unknown",
-   "conditions": [
-    "unknown"
-   ],
-   "labels": [
-    "応募条件不明"
-   ],
-   "source": "ジッソク SNS不要・Web応募",
-   "link": "https://jissoku.com/kensho/p/b4960b3930e9.html",
    "link_kind": "listing"
   },
   {
