@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "generated": "2026-12-17T06:39:37+09:00",
- "digest": "0a9d88297819d8bb9f90b405809a9384b1624d82c99da5befd83665203831509",
- "count": 164,
+ "generated": "2026-12-17T08:39:13+09:00",
+ "digest": "eb6d8bf77008b4ce3cacbe5e1c41df01ea916f76145af462c9f5bdf4f5b32b2e",
+ "count": 165,
  "items": [
   {
    "title": "12/17(木)締切抽選でプレゼントお米食べ比べセット締切12/17(木)まで応募Webフォーム条件購入不要主催：楽天グループ株式会社",
@@ -2708,6 +2708,23 @@
    ],
    "source": "ジッソク 懸賞一覧・SNS",
    "link": "https://jissoku.com/kensho/p/b77197ac7330.html",
+   "link_kind": "listing"
+  },
+  {
+   "title": "【みんなの介護×小田急ポイントカード】「小田急ポイントプレゼントキャンペーン」を12月16日（水）から27年3月31日（水）まで実施！沿線の施設見学で最大5,200円相当をプレゼ…",
+   "prize": "",
+   "closes": "2027-03-31T23:59:59+09:00",
+   "unconfirmed": "estimated",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "とれまがニュース プレゼント・キャンペーンRSS",
+   "link": "https://news.toremaga.com/life/senior/4412011.html",
    "link_kind": "listing"
   },
   {
