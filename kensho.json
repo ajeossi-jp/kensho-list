@@ -1,96 +1,9 @@
 {
  "schema": 1,
- "generated": "2026-12-16T11:39:31+09:00",
- "digest": "c0afc97cf51deaeb08211c702369612133902e882d80a437515b1625088bf633",
- "count": 169,
+ "generated": "2026-12-17T06:39:37+09:00",
+ "digest": "0a9d88297819d8bb9f90b405809a9384b1624d82c99da5befd83665203831509",
+ "count": 164,
  "items": [
-  {
-   "title": "12/16(水)締切10名抽選で10名様にプレゼント「ヤマサのこだわりしょうゆ」2品セット締切12/16(水)まで応募Webフォーム条件購入不要主催：BS朝日",
-   "prize": "",
-   "closes": "2026-12-16T21:59:00+09:00",
-   "unconfirmed": "start",
-   "winners": null,
-   "purchase": "unknown",
-   "conditions": [
-    "other"
-   ],
-   "labels": [
-    "その他の応募条件あり"
-   ],
-   "source": "ジッソク 懸賞一覧・SNS",
-   "link": "https://www.bs-asahi.co.jp/fish_eat/present/20261209sp/",
-   "link_kind": "official"
-  },
-  {
-   "title": "12/16(水)締切18名抽選で18名様にプレゼント【MTG シックスパッド】 ボディフィット3締切12/16(水)まで応募Webフォーム条件購入不要主催：株式会社光文社",
-   "prize": "",
-   "closes": "2026-12-16T23:59:59+09:00",
-   "unconfirmed": "estimated",
-   "winners": null,
-   "purchase": "unknown",
-   "conditions": [
-    "unknown"
-   ],
-   "labels": [
-    "応募条件不明"
-   ],
-   "source": "ジッソク 懸賞一覧・SNS",
-   "link": "https://jissoku.com/kensho/p/9aa07aee572c.html",
-   "link_kind": "listing"
-  },
-  {
-   "title": "12/16(水)締切2名抽選で2名様にプレゼント日本↔南アフリカ 往復エコノミークラス航空券締切12/16(水)まで応募Webフォーム条件購入不要主催：VELTRA（ベルトラ）株…",
-   "prize": "",
-   "closes": "2026-12-16T23:59:59+09:00",
-   "unconfirmed": "",
-   "winners": null,
-   "purchase": "unknown",
-   "conditions": [
-    "free_member",
-    "survey"
-   ],
-   "labels": [
-    "無料会員登録必須",
-    "アンケート必須"
-   ],
-   "source": "ジッソク 懸賞一覧・SNS",
-   "link": "https://www.veltra.com/jp/special/africa/south-africa/come-find-your-joy/",
-   "link_kind": "official"
-  },
-  {
-   "title": "キャラ・グッズ12/16(水)締切1,000名その場で当たりが分かる（1,000名）Snow Manデザインお菓子缶締切12/16(水)まで主催：カルビー @yumecam_in…",
-   "prize": "",
-   "closes": "2026-12-16T23:59:59+09:00",
-   "unconfirmed": "estimated",
-   "winners": null,
-   "purchase": "unknown",
-   "conditions": [
-    "unknown"
-   ],
-   "labels": [
-    "応募条件不明"
-   ],
-   "source": "ジッソク 懸賞一覧・SNS",
-   "link": "https://jissoku.com/kensho/p/86d0a1da9110.html",
-   "link_kind": "listing"
-  },
-  {
-   "title": "美ST 大人のエイジングを解決するケアアイテム18名プレゼント",
-   "prize": "",
-   "closes": "2026-12-16T23:59:00+09:00",
-   "unconfirmed": "start",
-   "winners": null,
-   "purchase": "unknown",
-   "conditions": [
-    "other"
-   ],
-   "labels": [
-    "その他の応募条件あり"
-   ],
-   "source": "AI調査",
-   "link": "https://be-story.jp/present/298251/",
-   "link_kind": "listing"
-  },
   {
    "title": "12/17(木)締切抽選でプレゼントお米食べ比べセット締切12/17(木)まで応募Webフォーム条件購入不要主催：楽天グループ株式会社",
    "prize": "",
