@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "generated": "2026-12-16T11:30:30+09:00",
- "digest": "81392bb0f5d575b3980972d92867209b51a3819143a36d090e2b60501a4349e7",
- "count": 172,
+ "generated": "2026-12-16T11:35:54+09:00",
+ "digest": "850531118718cfd2a4c9bc7b0dac7069499c7b1018c974b8ca57c2b2ca6c9648",
+ "count": 169,
  "items": [
   {
    "title": "12/16(水)締切10名抽選で10名様にプレゼント「ヤマサのこだわりしょうゆ」2品セット締切12/16(水)まで応募Webフォーム条件購入不要主催：BS朝日",
@@ -123,23 +123,6 @@
    ],
    "source": "とれまがニュース プレゼント・キャンペーンRSS",
    "link": "https://news.toremaga.com/gourmet/restaurant/4395074.html",
-   "link_kind": "listing"
-  },
-  {
-   "title": "ゲーミングモニター 1名 2026年12月17日締切",
-   "prize": "",
-   "closes": "2026-12-17T23:59:59+09:00",
-   "unconfirmed": "estimated",
-   "winners": null,
-   "purchase": "unknown",
-   "conditions": [
-    "unknown"
-   ],
-   "labels": [
-    "応募条件不明"
-   ],
-   "source": "懸賞当確 おすすめ懸賞RSS",
-   "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149822",
    "link_kind": "listing"
   },
   {
@@ -399,40 +382,6 @@
    ],
    "source": "AI調査",
    "link": "https://www.jaac.or.jp/event/present/act/",
-   "link_kind": "listing"
-  },
-  {
-   "title": "えらべるPay 500円分 50名 2026年12月20日締切",
-   "prize": "",
-   "closes": "2026-12-20T23:59:59+09:00",
-   "unconfirmed": "estimated",
-   "winners": null,
-   "purchase": "unknown",
-   "conditions": [
-    "unknown"
-   ],
-   "labels": [
-    "応募条件不明"
-   ],
-   "source": "懸賞当確 おすすめ懸賞RSS",
-   "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149823",
-   "link_kind": "listing"
-  },
-  {
-   "title": "えらべるPay 500円分 50名 2026年12月20日締切",
-   "prize": "",
-   "closes": "2026-12-20T23:59:59+09:00",
-   "unconfirmed": "estimated",
-   "winners": null,
-   "purchase": "unknown",
-   "conditions": [
-    "unknown"
-   ],
-   "labels": [
-    "応募条件不明"
-   ],
-   "source": "懸賞当確 おすすめ懸賞RSS",
-   "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149824",
    "link_kind": "listing"
   },
   {
