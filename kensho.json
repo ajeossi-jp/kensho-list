@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "generated": "2026-12-17T11:42:17+09:00",
- "digest": "6d1d7b7c8f99248672a6f2de64dfd5f7d0793152e65e27cd2894e6107b19033d",
- "count": 179,
+ "generated": "2026-12-17T11:44:52+09:00",
+ "digest": "8d4294b24a4c53da40ed3d18f521bf70e297fa606f0a47a2a01a87cce4d8dfa0",
+ "count": 178,
  "items": [
   {
    "title": "12/17(木)締切抽選でプレゼントお米食べ比べセット締切12/17(木)まで応募Webフォーム条件購入不要主催：楽天グループ株式会社",
@@ -1116,8 +1116,8 @@
   {
    "title": "秋田みやび先生・しのとうこ先生 直筆合同サイン色紙 6名 2026年12月30日締切",
    "prize": "",
-   "closes": "2026-12-30T23:59:59+09:00",
-   "unconfirmed": "estimated",
+   "closes": "2026-12-30T23:59:00+09:00",
+   "unconfirmed": "start",
    "winners": null,
    "purchase": "unknown",
    "conditions": [
@@ -1715,23 +1715,6 @@
    "link_kind": "listing"
   },
   {
-   "title": "豪華年末福袋 10名 2026年12月31日締切",
-   "prize": "",
-   "closes": "2026-12-31T23:59:59+09:00",
-   "unconfirmed": "estimated",
-   "winners": null,
-   "purchase": "unknown",
-   "conditions": [
-    "unknown"
-   ],
-   "labels": [
-    "応募条件不明"
-   ],
-   "source": "懸賞当確 新着プレゼント",
-   "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149849",
-   "link_kind": "listing"
-  },
-  {
    "title": "雪室熟成和牛サーロイン・雪室熟成和牛・アルトバイエルン・ヨード卵・光ギフト券(全員)",
    "prize": "",
    "closes": "2026-12-31T23:59:59+09:00",
@@ -2240,10 +2223,10 @@
    "winners": null,
    "purchase": "unknown",
    "conditions": [
-    "unknown"
+    "other"
    ],
    "labels": [
-    "応募条件不明"
+    "その他の応募条件あり"
    ],
    "source": "懸賞ニュース",
    "link": "https://iko-yo.net/articles/27108",
@@ -2257,10 +2240,10 @@
    "winners": null,
    "purchase": "unknown",
    "conditions": [
-    "unknown"
+    "other"
    ],
    "labels": [
-    "応募条件不明"
+    "その他の応募条件あり"
    ],
    "source": "懸賞ニュース",
    "link": "https://iko-yo.net/articles/27106",
@@ -2372,7 +2355,7 @@
    "title": "賞金100万円 1名 2027年1月17日締切",
    "prize": "",
    "closes": "2027-01-17T23:59:59+09:00",
-   "unconfirmed": "estimated",
+   "unconfirmed": "start",
    "winners": null,
    "purchase": "unknown",
    "conditions": [
