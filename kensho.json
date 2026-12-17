@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "generated": "2026-12-17T11:19:56+09:00",
- "digest": "0ad8b450697c97b9ea857409d20beba598f9ced5fba27ae096081c4a95ce9b75",
- "count": 177,
+ "generated": "2026-12-17T11:37:33+09:00",
+ "digest": "ef2bc24d85ad23152d272bdcbcf8bf0aad8fda97371cb09a7330943adddd5e93",
+ "count": 179,
  "items": [
   {
    "title": "12/17(木)締切抽選でプレゼントお米食べ比べセット締切12/17(木)まで応募Webフォーム条件購入不要主催：楽天グループ株式会社",
@@ -1916,9 +1916,26 @@
     "クイズ（回答確認待ち）",
     "アンケート必須"
    ],
-   "source": "懸賞当確 新着プレゼント",
+   "source": "懸賞当確 おすすめ懸賞RSS",
    "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149835",
    "link_kind": "listing"
+  },
+  {
+   "title": "4K Mini LED液晶レグザや、富士フイルム instax mini Evo 2",
+   "prize": "",
+   "closes": "2027-01-04T23:59:59+09:00",
+   "unconfirmed": "start",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "other"
+   ],
+   "labels": [
+    "その他の応募条件あり"
+   ],
+   "source": "懸賞ニュース",
+   "link": "https://www.tvguide.or.jp/news/bigp2027/",
+   "link_kind": "official"
   },
   {
    "title": "その他抽選でプレゼント五角頭の頭部に｢祈成就」の刻印を入れた「ゆるみ止めねじ」締切1/4(月)まで応募Webフォーム条件購入不要主催：日東精工株式会社",
@@ -2037,7 +2054,7 @@
    "labels": [
     "応募条件不明"
    ],
-   "source": "懸賞当確 新着プレゼント",
+   "source": "懸賞当確 おすすめ懸賞RSS",
    "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149831",
    "link_kind": "listing"
   },
@@ -2248,6 +2265,23 @@
    "source": "懸賞当確 新着プレゼント",
    "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149816",
    "link_kind": "listing"
+  },
+  {
+   "title": "チームラボ バイオヴォルテックス 京都 – 大成建設 無料チケット",
+   "prize": "",
+   "closes": "2027-01-14T23:59:59+09:00",
+   "unconfirmed": "",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "懸賞ニュース",
+   "link": "https://iko-yo.net/articles/27106",
+   "link_kind": "official"
   },
   {
    "title": "一週間分のロカボナッツ 10周年キャンペーン 第2弾",
