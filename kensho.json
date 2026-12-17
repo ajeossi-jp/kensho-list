@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated": "2026-12-17T11:37:33+09:00",
- "digest": "ef2bc24d85ad23152d272bdcbcf8bf0aad8fda97371cb09a7330943adddd5e93",
+ "generated": "2026-12-17T11:42:17+09:00",
+ "digest": "6d1d7b7c8f99248672a6f2de64dfd5f7d0793152e65e27cd2894e6107b19033d",
  "count": 179,
  "items": [
   {
@@ -385,8 +385,8 @@
   {
    "title": "出場レーサーサイン入り GPジャンパー、ウッド調ラウンド加湿器 など 185名 2026年12月20日締切",
    "prize": "",
-   "closes": "2026-12-20T23:59:59+09:00",
-   "unconfirmed": "estimated",
+   "closes": "2026-12-20T23:59:00+09:00",
+   "unconfirmed": "start",
    "winners": null,
    "purchase": "unknown",
    "conditions": [
@@ -553,23 +553,6 @@
    "link_kind": "listing"
   },
   {
-   "title": "お家ぴかぴかセット 100名 2026年12月22日締切",
-   "prize": "",
-   "closes": "2026-12-22T23:59:59+09:00",
-   "unconfirmed": "estimated",
-   "winners": null,
-   "purchase": "unknown",
-   "conditions": [
-    "unknown"
-   ],
-   "labels": [
-    "応募条件不明"
-   ],
-   "source": "懸賞当確 新着プレゼント",
-   "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149846",
-   "link_kind": "listing"
-  },
-  {
    "title": "九州産 黒毛和牛おまかせ焼肉(500g) eギフト、giftee Café Box 500円分",
    "prize": "",
    "closes": "2026-12-22T23:59:59+09:00",
@@ -623,8 +606,8 @@
   {
    "title": "うす焼サラダ 5名 2026年12月23日締切",
    "prize": "",
-   "closes": "2026-12-23T23:59:59+09:00",
-   "unconfirmed": "estimated",
+   "closes": "2026-12-23T12:00:00+09:00",
+   "unconfirmed": "start",
    "winners": null,
    "purchase": "unknown",
    "conditions": [
@@ -1359,14 +1342,14 @@
    "title": "Nintendo Switchソフト『ぼくと釣り日記』＆淡水釣りセット 1名 2026年12月31日締切",
    "prize": "",
    "closes": "2026-12-31T23:59:59+09:00",
-   "unconfirmed": "estimated",
+   "unconfirmed": "start",
    "winners": null,
    "purchase": "unknown",
    "conditions": [
-    "unknown"
+    "quiz"
    ],
    "labels": [
-    "応募条件不明"
+    "クイズ（回答確認待ち）"
    ],
    "source": "懸賞当確 新着プレゼント",
    "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149843",
@@ -2161,23 +2144,6 @@
    "link_kind": "official"
   },
   {
-   "title": "天使のお菓子セット 30名 2027年1月12日締切",
-   "prize": "",
-   "closes": "2027-01-12T23:59:59+09:00",
-   "unconfirmed": "estimated",
-   "winners": null,
-   "purchase": "unknown",
-   "conditions": [
-    "unknown"
-   ],
-   "labels": [
-    "応募条件不明"
-   ],
-   "source": "懸賞当確 新着プレゼント",
-   "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149844",
-   "link_kind": "listing"
-  },
-  {
    "title": "日本電機工業会・換気の日クイズ",
    "prize": "神戸牛 ステーキ用 肩ロース肉430g(2枚)（10名） ／ ののじキャベツピーラー スーパーライト(グリーン/イエロー)（100名）",
    "closes": "2027-01-12T00:00:00+09:00",
@@ -2265,6 +2231,23 @@
    "source": "懸賞当確 新着プレゼント",
    "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149816",
    "link_kind": "listing"
+  },
+  {
+   "title": "BUB RESORT Tsukuba 1泊2食付き無料宿泊券",
+   "prize": "",
+   "closes": "2027-01-14T23:59:59+09:00",
+   "unconfirmed": "",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "懸賞ニュース",
+   "link": "https://iko-yo.net/articles/27108",
+   "link_kind": "official"
   },
   {
    "title": "チームラボ バイオヴォルテックス 京都 – 大成建設 無料チケット",
@@ -2367,6 +2350,23 @@
    "source": "ジッソク 懸賞一覧・SNS",
    "link": "https://jissoku.com/kensho/p/5efce3605c36.html",
    "link_kind": "listing"
+  },
+  {
+   "title": "小江戸川越七福神オリジナル手ぬぐい",
+   "prize": "",
+   "closes": "2027-01-15T23:59:59+09:00",
+   "unconfirmed": "start",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "懸賞ニュース",
+   "link": "https://www.kawagoe.com/7fukujin/present.html",
+   "link_kind": "official"
   },
   {
    "title": "賞金100万円 1名 2027年1月17日締切",
