@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "generated": "2026-12-18T11:03:53+09:00",
- "digest": "675e6aa1412ebae623e00379ad7c1d4197e76ac4bb6bbd701a3e82ac2579e635",
- "count": 181,
+ "generated": "2026-12-18T11:10:16+09:00",
+ "digest": "74dcd7687521466c30fa641f25683ba548a1d696d24b37a0ece839a62dec4240",
+ "count": 179,
  "items": [
   {
    "title": "12/18(金)締切3名抽選で3名様にプレゼント「L8020乳酸菌シリーズ」全6点セット締切12/18(金)まで応募Webフォーム条件購入不要主催：元気ママ応援プロジェクト",
@@ -1409,23 +1409,6 @@
    "link_kind": "listing"
   },
   {
-   "title": "その他50名抽選で50名様にプレゼントネピア 鼻セレブ ティシュプレミアム締切12/31(木)まで応募Webフォーム条件購入不要主催：王子ネピア株式会社",
-   "prize": "",
-   "closes": "2026-12-31T23:59:59+09:00",
-   "unconfirmed": "estimated",
-   "winners": null,
-   "purchase": "unknown",
-   "conditions": [
-    "unknown"
-   ],
-   "labels": [
-    "応募条件不明"
-   ],
-   "source": "ジッソク SNS不要・Web応募",
-   "link": "https://jissoku.com/kensho/p/f1c06a9395c3.html",
-   "link_kind": "listing"
-  },
-  {
    "title": "その他50名抽選で50名様にプレゼントハキラオリジナル厚手キャンバスポケットマルチトート ほか締切12/31(木)まで応募Webフォーム条件購入不要主催：雪印ビーンスターク株式会…",
    "prize": "",
    "closes": "2026-12-31T23:59:59+09:00",
@@ -2025,23 +2008,6 @@
    "link_kind": "listing"
   },
   {
-   "title": "抽選でプレゼント兵庫会場 宝塚大劇場 宙組公演ご招待 ほか締切1/8(金)まで応募Webフォーム条件購入不要主催：キユーピー株式会社",
-   "prize": "",
-   "closes": "2027-01-08T23:59:59+09:00",
-   "unconfirmed": "estimated",
-   "winners": null,
-   "purchase": "unknown",
-   "conditions": [
-    "unknown"
-   ],
-   "labels": [
-    "応募条件不明"
-   ],
-   "source": "ジッソク SNS不要・Web応募",
-   "link": "https://jissoku.com/kensho/p/0d7635433eee.html",
-   "link_kind": "listing"
-  },
-  {
    "title": "33名抽選で33名様にプレゼントTSUBAKIヘアケア・ペット集毛機・ヘアアイロン等締切1/10(日)まで応募アンケート・Webフォーム条件購入不要主催：わかちこ（最新情報と懸賞…",
    "prize": "",
    "closes": "2027-01-10T23:59:59+09:00",
@@ -2338,7 +2304,7 @@
    "title": "その他30名抽選で30名様にプレゼント小江戸川越七福神のオリジナル手ぬぐい締切1/15(金)まで応募Webフォーム条件購入不要主催：小江戸川越七福神霊場会",
    "prize": "",
    "closes": "2027-01-15T23:59:59+09:00",
-   "unconfirmed": "estimated",
+   "unconfirmed": "start",
    "winners": null,
    "purchase": "unknown",
    "conditions": [
@@ -2348,8 +2314,8 @@
     "応募条件不明"
    ],
    "source": "ジッソク SNS不要・Web応募",
-   "link": "https://jissoku.com/kensho/p/958cea21ebf2.html",
-   "link_kind": "listing"
+   "link": "https://kawagoe.com/7fukujin/present.html",
+   "link_kind": "official"
   },
   {
    "title": "コスメ・美容抽選でプレゼントコスメ・美容健康食品など締切1/15(金)まで主催：キレイナビPRESS @tiwauu",
@@ -2695,18 +2661,18 @@
    "title": "1名抽選で1名様にプレゼントSUBARU「CROSSTREK」締切2/14(日)まで応募Webフォーム条件購入不要主催：FM NACK5 エフエムナックファイブ",
    "prize": "",
    "closes": "2027-02-14T23:59:59+09:00",
-   "unconfirmed": "estimated",
+   "unconfirmed": "",
    "winners": null,
    "purchase": "unknown",
    "conditions": [
-    "unknown"
+    "quiz"
    ],
    "labels": [
-    "応募条件不明"
+    "クイズ（回答確認待ち）"
    ],
    "source": "ジッソク SNS不要・Web応募",
-   "link": "https://jissoku.com/kensho/p/afe93c97c8bb.html",
-   "link_kind": "listing"
+   "link": "https://nack5.biz/car-present_2027/",
+   "link_kind": "official"
   },
   {
    "title": "SAPPORO 乾杯をもっとおいしく",
