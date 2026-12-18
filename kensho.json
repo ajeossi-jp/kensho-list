@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "generated": "2026-12-18T11:24:56+09:00",
- "digest": "619d5f9e729bbe0edcc6d9fd58eea51b4f7b5658c76547582d8a5be5d97f0562",
- "count": 193,
+ "generated": "2026-12-18T11:42:23+09:00",
+ "digest": "3b9ccc9bc2aec9cb5a9066ad7df1295fad56c791c4fc424c6b2c61c3f12e7d84",
+ "count": 191,
  "items": [
   {
    "title": "12/18(金)締切3名抽選で3名様にプレゼント「L8020乳酸菌シリーズ」全6点セット締切12/18(金)まで応募Webフォーム条件購入不要主催：元気ママ応援プロジェクト",
@@ -553,23 +553,6 @@
    "link_kind": "listing"
   },
   {
-   "title": "CANSON モンバル 4冊セット 6名 2026年12月21日締切",
-   "prize": "",
-   "closes": "2026-12-21T23:59:59+09:00",
-   "unconfirmed": "estimated",
-   "winners": null,
-   "purchase": "unknown",
-   "conditions": [
-    "unknown"
-   ],
-   "labels": [
-    "応募条件不明"
-   ],
-   "source": "懸賞当確 新着プレゼント",
-   "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149853",
-   "link_kind": "listing"
-  },
-  {
    "title": "キユーピー スモールバスタオル(30名様)",
    "prize": "",
    "closes": "2026-12-21T15:00:00+09:00",
@@ -873,23 +856,6 @@
    ],
    "source": "ジッソク 懸賞一覧・SNS",
    "link": "https://jissoku.com/kensho/p/85023e0a30cf.html",
-   "link_kind": "listing"
-  },
-  {
-   "title": "「オールフリー」1本無料引換クーポン 200000名 2026年12月25日締切",
-   "prize": "",
-   "closes": "2026-12-25T23:59:59+09:00",
-   "unconfirmed": "estimated",
-   "winners": null,
-   "purchase": "unknown",
-   "conditions": [
-    "unknown"
-   ],
-   "labels": [
-    "応募条件不明"
-   ],
-   "source": "懸賞当確 新着プレゼント",
-   "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149852",
    "link_kind": "listing"
   },
   {
@@ -1664,23 +1630,6 @@
    "link_kind": "official"
   },
   {
-   "title": "レグザ 55V型4K 液晶テレビ、タイガー炊飯器、シャープ 空気清浄機 3名 2026年12月31日締切",
-   "prize": "",
-   "closes": "2026-12-31T23:59:59+09:00",
-   "unconfirmed": "estimated",
-   "winners": null,
-   "purchase": "unknown",
-   "conditions": [
-    "unknown"
-   ],
-   "labels": [
-    "応募条件不明"
-   ],
-   "source": "懸賞当確 新着プレゼント",
-   "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149854",
-   "link_kind": "listing"
-  },
-  {
    "title": "家電・スマホ20名抽選で20名様にプレゼントイチゴ1ケース締切12/31(木)まで応募Webフォーム条件購入不要主催：ＪＡふじ伊豆",
    "prize": "",
    "closes": "2026-12-31T23:59:59+09:00",
@@ -2059,8 +2008,8 @@
   {
    "title": "アサヒスーパードライ、アサヒ ゴールド 200名 2027年1月5日締切",
    "prize": "",
-   "closes": "2027-01-05T23:59:59+09:00",
-   "unconfirmed": "estimated",
+   "closes": "2027-01-05T10:00:00+09:00",
+   "unconfirmed": "start",
    "winners": null,
    "purchase": "unknown",
    "conditions": [
@@ -2673,6 +2622,23 @@
    "source": "ジッソク 懸賞一覧・SNS",
    "link": "https://jissoku.com/kensho/p/1f9c6ce497cb.html",
    "link_kind": "listing"
+  },
+  {
+   "title": "愛犬・愛猫用フードにおやつ、ペット用グッズなど",
+   "prize": "",
+   "closes": "2027-01-20T23:59:59+09:00",
+   "unconfirmed": "start",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "懸賞ニュース",
+   "link": "https://sp.walkerplus.com/wannyan/",
+   "link_kind": "official"
   },
   {
    "title": "1名抽選で1名様にプレゼントザ ロイヤルパークホテル 銀座6丁目 ペア宿泊券締切1/29(金)まで応募Webフォーム条件購入不要主催：公益財団法人東京都道路整備保全公社",
