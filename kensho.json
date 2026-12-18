@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "generated": "2026-12-18T11:42:23+09:00",
- "digest": "3b9ccc9bc2aec9cb5a9066ad7df1295fad56c791c4fc424c6b2c61c3f12e7d84",
- "count": 191,
+ "generated": "2026-12-18T11:45:53+09:00",
+ "digest": "384b052baef9a11666285f7054d9b7936897f26f0fc96ff1dd1a09daef5c9391",
+ "count": 187,
  "items": [
   {
    "title": "12/18(金)締切3名抽選で3名様にプレゼント「L8020乳酸菌シリーズ」全6点セット締切12/18(金)まで応募Webフォーム条件購入不要主催：元気ママ応援プロジェクト",
@@ -281,40 +281,6 @@
    "link_kind": "listing"
   },
   {
-   "title": "miino 3商品計18袋 150名 2026年12月20日締切",
-   "prize": "",
-   "closes": "2026-12-20T23:59:59+09:00",
-   "unconfirmed": "estimated",
-   "winners": null,
-   "purchase": "unknown",
-   "conditions": [
-    "unknown"
-   ],
-   "labels": [
-    "応募条件不明"
-   ],
-   "source": "懸賞当確 新着プレゼント",
-   "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149858",
-   "link_kind": "listing"
-  },
-  {
-   "title": "「ダブルシュー」無料クーポン 50000名 2026年12月20日締切",
-   "prize": "",
-   "closes": "2026-12-20T23:59:59+09:00",
-   "unconfirmed": "estimated",
-   "winners": null,
-   "purchase": "unknown",
-   "conditions": [
-    "unknown"
-   ],
-   "labels": [
-    "応募条件不明"
-   ],
-   "source": "懸賞当確 新着プレゼント",
-   "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149857",
-   "link_kind": "listing"
-  },
-  {
    "title": "ギフト券・ポイント1,010名抽選で1,010名様にプレゼント賞金10万円/商品詰め合わせ締切12/20(日)まで応募Webフォーム・その他条件購入不要主催：ロフェAIラボ @r…",
    "prize": "",
    "closes": "2026-12-20T23:59:59+09:00",
@@ -465,23 +431,6 @@
    ],
    "source": "ジッソク 懸賞一覧・SNS",
    "link": "https://jissoku.com/kensho/p/8cafb8ef0053.html",
-   "link_kind": "listing"
-  },
-  {
-   "title": "明治 エッセル スーパーカップ 超バニラ＜冬＞6個詰め合わせ」 10名 2026年12月20日締切",
-   "prize": "",
-   "closes": "2026-12-20T23:59:59+09:00",
-   "unconfirmed": "estimated",
-   "winners": null,
-   "purchase": "unknown",
-   "conditions": [
-    "unknown"
-   ],
-   "labels": [
-    "応募条件不明"
-   ],
-   "source": "懸賞当確 新着プレゼント",
-   "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149856",
    "link_kind": "listing"
   },
   {
@@ -2023,23 +1972,6 @@
    "link_kind": "listing"
   },
   {
-   "title": "ムーニー 低刺激であんしん 30名 2027年1月5日締切",
-   "prize": "",
-   "closes": "2027-01-05T23:59:59+09:00",
-   "unconfirmed": "estimated",
-   "winners": null,
-   "purchase": "unknown",
-   "conditions": [
-    "unknown"
-   ],
-   "labels": [
-    "応募条件不明"
-   ],
-   "source": "懸賞当確 新着プレゼント",
-   "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149855",
-   "link_kind": "listing"
-  },
-  {
    "title": "今月のプレゼント｜キャンペーン情報｜アサヒグループ食品",
    "prize": "",
    "closes": "2027-01-05T10:00:00+09:00",
@@ -2197,8 +2129,8 @@
   {
    "title": "ココロート編集部員がピックアップした ロート社員の2026年ベストアイテム 53名 2027年1月11日締切",
    "prize": "",
-   "closes": "2027-01-11T23:59:59+09:00",
-   "unconfirmed": "estimated",
+   "closes": "2027-01-11T23:59:00+09:00",
+   "unconfirmed": "start",
    "winners": null,
    "purchase": "unknown",
    "conditions": [
@@ -2439,8 +2371,8 @@
   {
    "title": "カゴメ商品詰め合わせ 100名 2027年1月15日締切",
    "prize": "",
-   "closes": "2027-01-15T23:59:59+09:00",
-   "unconfirmed": "estimated",
+   "closes": "2027-01-15T23:59:00+09:00",
+   "unconfirmed": "start",
    "winners": null,
    "purchase": "unknown",
    "conditions": [
