@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated": "2026-12-19T11:45:34+09:00",
- "digest": "2ad90b5827f27c36b73c80396d87d605cab15283bc6cb76ea7cc2293ded91901",
+ "generated": "2026-12-19T11:51:11+09:00",
+ "digest": "9c6778038ac121c808e109ea315eaa894c09c4908222b566d87edbf1c0b17f4c",
  "count": 194,
  "items": [
   {
@@ -2663,14 +2663,14 @@
    "title": "花王商品3点セット 70名 2027年1月24日締切",
    "prize": "",
    "closes": "2027-01-24T23:59:59+09:00",
-   "unconfirmed": "estimated",
+   "unconfirmed": "start",
    "winners": null,
    "purchase": "unknown",
    "conditions": [
-    "unknown"
+    "survey"
    ],
    "labels": [
-    "応募条件不明"
+    "アンケート必須"
    ],
    "source": "懸賞当確 おすすめ懸賞RSS",
    "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149850",
