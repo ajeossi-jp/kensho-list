@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "generated": "2026-12-19T11:29:33+09:00",
- "digest": "2295ecaf4861c21236ccf2a1b4c570c498c2e8cdd8ab2c1a23e1dea80f8f54d5",
- "count": 201,
+ "generated": "2026-12-19T11:34:37+09:00",
+ "digest": "beaa5d484c06efcf8a325e1cef615f2cb0ec21534746c4e62f95a0d34382e68b",
+ "count": 193,
  "items": [
   {
    "title": "本・マンガ・映画12/19(土)締切10名抽選で10名様にプレゼント三井記念美術館 ペアご鑑賞券 ほか締切12/19(土)まで応募Webフォーム条件購入不要主催：NPO法人東京中…",
@@ -250,7 +250,7 @@
    "title": "「東条湖おもちゃ王国」親子ペアチケット 50名 2026年12月20日締切",
    "prize": "",
    "closes": "2026-12-20T23:59:59+09:00",
-   "unconfirmed": "estimated",
+   "unconfirmed": "start",
    "winners": null,
    "purchase": "unknown",
    "conditions": [
@@ -859,23 +859,6 @@
    "link_kind": "listing"
   },
   {
-   "title": "果汁グミシリーズ詰合せ 20名 2026年12月25日締切",
-   "prize": "",
-   "closes": "2026-12-25T23:59:59+09:00",
-   "unconfirmed": "estimated",
-   "winners": null,
-   "purchase": "unknown",
-   "conditions": [
-    "unknown"
-   ],
-   "labels": [
-    "応募条件不明"
-   ],
-   "source": "懸賞当確 新着プレゼント",
-   "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149867",
-   "link_kind": "listing"
-  },
-  {
    "title": "食べ物・飲み物1,225名その場で当たりが分かる（1,225名）Coke ONドリンクチケット締切12/25(金)まで主催：ガシャポン×Coke ON @maruttotoku",
    "prize": "",
    "closes": "2026-12-25T23:59:59+09:00",
@@ -944,23 +927,6 @@
    "link_kind": "listing"
   },
   {
-   "title": "Sudio×Boseの融合ヘッドホン 「SoundBase」 1名 2026年12月27日締切",
-   "prize": "",
-   "closes": "2026-12-27T23:59:59+09:00",
-   "unconfirmed": "estimated",
-   "winners": null,
-   "purchase": "unknown",
-   "conditions": [
-    "unknown"
-   ],
-   "labels": [
-    "応募条件不明"
-   ],
-   "source": "懸賞当確 新着プレゼント",
-   "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149870",
-   "link_kind": "listing"
-  },
-  {
    "title": "オリジナルもっちりぬいぐるみ3種、QBBひとくちチーズデザート詰め合わせセット 13名 2026年12月27日締切",
    "prize": "",
    "closes": "2026-12-27T23:59:59+09:00",
@@ -995,27 +961,10 @@
    "link_kind": "listing"
   },
   {
-   "title": "スシローで使えるお食事券(1万円分) 10名 2026年12月27日締切",
-   "prize": "",
-   "closes": "2026-12-27T23:59:59+09:00",
-   "unconfirmed": "estimated",
-   "winners": null,
-   "purchase": "unknown",
-   "conditions": [
-    "unknown"
-   ],
-   "labels": [
-    "応募条件不明"
-   ],
-   "source": "懸賞当確 新着プレゼント",
-   "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149871",
-   "link_kind": "listing"
-  },
-  {
    "title": "ディアヒップ 3枚セット、グラマリッチブラ、カップイン タートルネックトップス 50名 2026年12月27日締切",
    "prize": "",
-   "closes": "2026-12-27T23:59:59+09:00",
-   "unconfirmed": "estimated",
+   "closes": "2026-12-27T23:59:00+09:00",
+   "unconfirmed": "start",
    "winners": null,
    "purchase": "unknown",
    "conditions": [
@@ -1026,23 +975,6 @@
    ],
    "source": "懸賞当確 新着プレゼント",
    "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149865",
-   "link_kind": "listing"
-  },
-  {
-   "title": "ドクターエア 3Dネックマッサージャープレミアム 2名 2026年12月27日締切",
-   "prize": "",
-   "closes": "2026-12-27T23:59:59+09:00",
-   "unconfirmed": "estimated",
-   "winners": null,
-   "purchase": "unknown",
-   "conditions": [
-    "unknown"
-   ],
-   "labels": [
-    "応募条件不明"
-   ],
-   "source": "懸賞当確 新着プレゼント",
-   "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149869",
    "link_kind": "listing"
   },
   {
@@ -1681,23 +1613,6 @@
    "link_kind": "official"
   },
   {
-   "title": "奇跡の歯ブラシ(1年分) 100名 2026年12月31日締切",
-   "prize": "",
-   "closes": "2026-12-31T23:59:59+09:00",
-   "unconfirmed": "estimated",
-   "winners": null,
-   "purchase": "unknown",
-   "conditions": [
-    "unknown"
-   ],
-   "labels": [
-    "応募条件不明"
-   ],
-   "source": "懸賞当確 新着プレゼント",
-   "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149862",
-   "link_kind": "listing"
-  },
-  {
    "title": "家電・スマホ20名抽選で20名様にプレゼントイチゴ1ケース締切12/31(木)まで応募Webフォーム条件購入不要主催：ＪＡふじ伊豆",
    "prize": "",
    "closes": "2026-12-31T23:59:59+09:00",
@@ -2163,15 +2078,17 @@
   {
    "title": "大村湾パーキングエリア(上り線)お土産セット、ちわたや茶バター 2本セット 10名 2027年1月8日締切",
    "prize": "",
-   "closes": "2027-01-08T23:59:59+09:00",
-   "unconfirmed": "estimated",
+   "closes": "2027-01-08T08:59:00+09:00",
+   "unconfirmed": "start",
    "winners": null,
    "purchase": "unknown",
    "conditions": [
-    "unknown"
+    "quiz",
+    "survey"
    ],
    "labels": [
-    "応募条件不明"
+    "クイズ（回答確認待ち）",
+    "アンケート必須"
    ],
    "source": "懸賞当確 新着プレゼント",
    "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149868",
@@ -2423,7 +2340,7 @@
    "title": "ONO＋8186「ユーロブルー・ハイブリットストレッチデニム 逆開Gジャケ」 1名 2027年1月14日締切",
    "prize": "",
    "closes": "2027-01-14T23:59:59+09:00",
-   "unconfirmed": "estimated",
+   "unconfirmed": "start",
    "winners": null,
    "purchase": "unknown",
    "conditions": [
@@ -2468,23 +2385,6 @@
    ],
    "source": "Cowork応募履歴",
    "link": "https://www.delta-i.co.jp/special-locabo/",
-   "link_kind": "listing"
-  },
-  {
-   "title": "唐津の特産品 40名 2027年1月14日締切",
-   "prize": "",
-   "closes": "2027-01-14T23:59:59+09:00",
-   "unconfirmed": "estimated",
-   "winners": null,
-   "purchase": "unknown",
-   "conditions": [
-    "unknown"
-   ],
-   "labels": [
-    "応募条件不明"
-   ],
-   "source": "懸賞当確 新着プレゼント",
-   "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149864",
    "link_kind": "listing"
   },
   {
@@ -2604,23 +2504,6 @@
    ],
    "source": "ジッソク 懸賞一覧・SNS",
    "link": "https://jissoku.com/kensho/p/5efce3605c36.html",
-   "link_kind": "listing"
-  },
-  {
-   "title": "スタッフセレクトアイテム 2名 2027年1月15日締切",
-   "prize": "",
-   "closes": "2027-01-15T23:59:59+09:00",
-   "unconfirmed": "estimated",
-   "winners": null,
-   "purchase": "unknown",
-   "conditions": [
-    "unknown"
-   ],
-   "labels": [
-    "応募条件不明"
-   ],
-   "source": "懸賞当確 新着プレゼント",
-   "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149866",
    "link_kind": "listing"
   },
   {
@@ -2775,23 +2658,6 @@
    "source": "懸賞ニュース",
    "link": "https://sp.walkerplus.com/wannyan/",
    "link_kind": "official"
-  },
-  {
-   "title": "プロ クオリティ シリーズ(3種類) 50名 2027年1月25日締切",
-   "prize": "",
-   "closes": "2027-01-25T23:59:59+09:00",
-   "unconfirmed": "estimated",
-   "winners": null,
-   "purchase": "unknown",
-   "conditions": [
-    "unknown"
-   ],
-   "labels": [
-    "応募条件不明"
-   ],
-   "source": "懸賞当確 新着プレゼント",
-   "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149863",
-   "link_kind": "listing"
   },
   {
    "title": "抽選でプレゼント賞金10万円＋ 佐久間氏と行く 推し街ロケ 動画制作・出演締切1/25(月)まで応募Webフォーム条件購入不要主催：株式会社いえらぶGROUP",
