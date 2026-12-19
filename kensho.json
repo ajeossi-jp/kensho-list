@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "generated": "2026-12-19T11:51:11+09:00",
- "digest": "9c6778038ac121c808e109ea315eaa894c09c4908222b566d87edbf1c0b17f4c",
- "count": 194,
+ "generated": "2026-12-19T12:39:13+09:00",
+ "digest": "71749e0557a33b8e1ef5c17aa742a96a289562edb336b58d01cb490cf9fbfe79",
+ "count": 196,
  "items": [
   {
    "title": "本・マンガ・映画12/19(土)締切10名抽選で10名様にプレゼント三井記念美術館 ペアご鑑賞券 ほか締切12/19(土)まで応募Webフォーム条件購入不要主催：NPO法人東京中…",
@@ -1114,6 +1114,23 @@
    "link_kind": "official"
   },
   {
+   "title": "共立食品オリジナルお楽しみボックス",
+   "prize": "",
+   "closes": "2026-12-28T23:59:59+09:00",
+   "unconfirmed": "",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "懸賞ニュース",
+   "link": "https://www.kyoritsu-foods.co.jp/contest/",
+   "link_kind": "official"
+  },
+  {
    "title": "家電・スマホ1名抽選で1名様にプレゼントパナソニック電動アシスト自転車 ほか締切12/28(月)まで応募Webフォーム条件購入不要主催：ママリ運営事務局",
    "prize": "",
    "closes": "2026-12-28T23:59:59+09:00",
@@ -1235,6 +1252,23 @@
    "source": "AI調査",
    "link": "https://www.starcat.co.jp/campaign/present/guide/2026/",
    "link_kind": "listing"
+  },
+  {
+   "title": "10,000 WAON POINT",
+   "prize": "",
+   "closes": "2026-12-31T23:59:59+09:00",
+   "unconfirmed": "",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "懸賞ニュース",
+   "link": "https://www.waon.net/campaign/202612_chargecp/",
+   "link_kind": "official"
   },
   {
    "title": "100名抽選で100名様にプレゼントJCBギフトカード1,000円分締切12/31(木)まで応募Webフォーム条件購入不要主催：一般社団法人 全国軽自動車協会連合会",
