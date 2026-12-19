@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "generated": "2026-12-19T11:34:37+09:00",
- "digest": "beaa5d484c06efcf8a325e1cef615f2cb0ec21534746c4e62f95a0d34382e68b",
- "count": 193,
+ "generated": "2026-12-19T11:45:34+09:00",
+ "digest": "2ad90b5827f27c36b73c80396d87d605cab15283bc6cb76ea7cc2293ded91901",
+ "count": 194,
  "items": [
   {
    "title": "本・マンガ・映画12/19(土)締切10名抽選で10名様にプレゼント三井記念美術館 ペアご鑑賞券 ほか締切12/19(土)まで応募Webフォーム条件購入不要主催：NPO法人東京中…",
@@ -361,7 +361,7 @@
    "labels": [
     "応募条件不明"
    ],
-   "source": "懸賞当確 新着プレゼント",
+   "source": "懸賞当確 おすすめ懸賞RSS",
    "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149845",
    "link_kind": "listing"
   },
@@ -2536,7 +2536,7 @@
    "labels": [
     "応募条件不明"
    ],
-   "source": "懸賞当確 新着プレゼント",
+   "source": "懸賞当確 おすすめ懸賞RSS",
    "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149848",
    "link_kind": "listing"
   },
@@ -2658,6 +2658,23 @@
    "source": "懸賞ニュース",
    "link": "https://sp.walkerplus.com/wannyan/",
    "link_kind": "official"
+  },
+  {
+   "title": "花王商品3点セット 70名 2027年1月24日締切",
+   "prize": "",
+   "closes": "2027-01-24T23:59:59+09:00",
+   "unconfirmed": "estimated",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "懸賞当確 おすすめ懸賞RSS",
+   "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149850",
+   "link_kind": "listing"
   },
   {
    "title": "抽選でプレゼント賞金10万円＋ 佐久間氏と行く 推し街ロケ 動画制作・出演締切1/25(月)まで応募Webフォーム条件購入不要主催：株式会社いえらぶGROUP",
