@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "generated": "2026-12-20T11:34:11+09:00",
- "digest": "67733a23c791670cf9f27a9b17bd817ed824a6d82999ad22acfd92f75aa890e7",
- "count": 209,
+ "generated": "2026-12-20T11:39:27+09:00",
+ "digest": "f050cbeea28c52c038d90b0e417c115db08e0f0adaaf4c8d3000d5b1f08e3e06",
+ "count": 200,
  "items": [
   {
    "title": "【富士観光開発公式マスコット】ふじっピオリジナル卓上カレンダープレゼントキャンペーンをX(旧Twitter)&Instagramで2026年12月7日（月）～12月20日（日）に…",
@@ -468,23 +468,6 @@
    "link_kind": "listing"
   },
   {
-   "title": "SSKドレッシング 4名 2026年12月22日締切",
-   "prize": "",
-   "closes": "2026-12-22T23:59:59+09:00",
-   "unconfirmed": "estimated",
-   "winners": null,
-   "purchase": "unknown",
-   "conditions": [
-    "unknown"
-   ],
-   "labels": [
-    "応募条件不明"
-   ],
-   "source": "懸賞当確 新着プレゼント",
-   "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149874",
-   "link_kind": "listing"
-  },
-  {
    "title": "九州産 黒毛和牛おまかせ焼肉(500g) eギフト、giftee Café Box 500円分",
    "prize": "",
    "closes": "2026-12-22T23:59:59+09:00",
@@ -534,23 +517,6 @@
    "source": "ジッソク SNS不要・Web応募",
    "link": "https://www.daiichisankyo-hc.co.jp/site_lulu/lulu-a/75th/",
    "link_kind": "official"
-  },
-  {
-   "title": "ABCマート「adidas Originals CORDUROY BB CAP」 3名 2026年12月23日締切",
-   "prize": "",
-   "closes": "2026-12-23T23:59:59+09:00",
-   "unconfirmed": "estimated",
-   "winners": null,
-   "purchase": "unknown",
-   "conditions": [
-    "unknown"
-   ],
-   "labels": [
-    "応募条件不明"
-   ],
-   "source": "懸賞当確 新着プレゼント",
-   "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149882",
-   "link_kind": "listing"
   },
   {
    "title": "うす焼サラダ 5名 2026年12月23日締切",
@@ -946,8 +912,8 @@
   {
    "title": "「リーガグラン京都」ペア宿泊券 3名 2026年12月27日締切",
    "prize": "",
-   "closes": "2026-12-27T23:59:59+09:00",
-   "unconfirmed": "estimated",
+   "closes": "2026-12-27T23:59:00+09:00",
+   "unconfirmed": "start",
    "winners": null,
    "purchase": "unknown",
    "conditions": [
@@ -995,23 +961,6 @@
    "link_kind": "listing"
   },
   {
-   "title": "ジョーシンギフトカード 10,000円分、QUOカードPay 10,000円分 10名 2026年12月27日締切",
-   "prize": "",
-   "closes": "2026-12-27T23:59:59+09:00",
-   "unconfirmed": "estimated",
-   "winners": null,
-   "purchase": "unknown",
-   "conditions": [
-    "unknown"
-   ],
-   "labels": [
-    "応募条件不明"
-   ],
-   "source": "懸賞当確 新着プレゼント",
-   "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149883",
-   "link_kind": "listing"
-  },
-  {
    "title": "ディアヒップ 3枚セット、グラマリッチブラ、カップイン タートルネックトップス 50名 2026年12月27日締切",
    "prize": "",
    "closes": "2026-12-27T23:59:00+09:00",
@@ -1043,23 +992,6 @@
    ],
    "source": "とれまがニュース プレゼント・キャンペーンRSS",
    "link": "https://news.toremaga.com/gourmet/sweets/4409277.html",
-   "link_kind": "listing"
-  },
-  {
-   "title": "三河屋製菓自慢の商品詰合せ 10名 2026年12月27日締切",
-   "prize": "",
-   "closes": "2026-12-27T23:59:59+09:00",
-   "unconfirmed": "estimated",
-   "winners": null,
-   "purchase": "unknown",
-   "conditions": [
-    "unknown"
-   ],
-   "labels": [
-    "応募条件不明"
-   ],
-   "source": "懸賞当確 新着プレゼント",
-   "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149878",
    "link_kind": "listing"
   },
   {
@@ -1216,34 +1148,17 @@
    "link_kind": "listing"
   },
   {
-   "title": "PlayStation 5、グルメカタログギフト(3,000円分) 150名 2026年12月30日締切",
-   "prize": "",
-   "closes": "2026-12-30T23:59:59+09:00",
-   "unconfirmed": "estimated",
-   "winners": null,
-   "purchase": "unknown",
-   "conditions": [
-    "unknown"
-   ],
-   "labels": [
-    "応募条件不明"
-   ],
-   "source": "懸賞当確 新着プレゼント",
-   "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149885",
-   "link_kind": "listing"
-  },
-  {
    "title": "「HANRO」コットンシームレス キャミソール ホワイトカラー 5名 2026年12月30日締切",
    "prize": "",
-   "closes": "2026-12-30T23:59:59+09:00",
-   "unconfirmed": "estimated",
+   "closes": "2026-12-30T23:00:00+09:00",
+   "unconfirmed": "start",
    "winners": null,
    "purchase": "unknown",
    "conditions": [
-    "unknown"
+    "survey"
    ],
    "labels": [
-    "応募条件不明"
+    "アンケート必須"
    ],
    "source": "懸賞当確 新着プレゼント",
    "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149879",
@@ -1472,23 +1387,6 @@
    ],
    "source": "懸賞当確 おすすめ懸賞RSS",
    "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149780",
-   "link_kind": "listing"
-  },
-  {
-   "title": "Amazonギフトカード5万円分 5名 2026年12月31日締切",
-   "prize": "",
-   "closes": "2026-12-31T23:59:59+09:00",
-   "unconfirmed": "estimated",
-   "winners": null,
-   "purchase": "unknown",
-   "conditions": [
-    "unknown"
-   ],
-   "labels": [
-    "応募条件不明"
-   ],
-   "source": "懸賞当確 新着プレゼント",
-   "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149881",
    "link_kind": "listing"
   },
   {
@@ -1902,23 +1800,6 @@
    "link_kind": "listing"
   },
   {
-   "title": "粧美堂「Gelee by Decorative Nail カラージェル 3本セット」 10名 2026年12月31日締切",
-   "prize": "",
-   "closes": "2026-12-31T23:59:59+09:00",
-   "unconfirmed": "estimated",
-   "winners": null,
-   "purchase": "unknown",
-   "conditions": [
-    "unknown"
-   ],
-   "labels": [
-    "応募条件不明"
-   ],
-   "source": "懸賞当確 新着プレゼント",
-   "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149884",
-   "link_kind": "listing"
-  },
-  {
    "title": "雪室熟成和牛サーロイン・雪室熟成和牛・アルトバイエルン・ヨード卵・光ギフト券(全員)",
    "prize": "",
    "closes": "2026-12-31T23:59:59+09:00",
@@ -2041,14 +1922,14 @@
    "title": "RANGEMATE WIDE with STEAMER、サラダカフェドレッシング 3本セット など 12名 2027年1月3日締切",
    "prize": "",
    "closes": "2027-01-03T23:59:59+09:00",
-   "unconfirmed": "estimated",
+   "unconfirmed": "start",
    "winners": null,
    "purchase": "unknown",
    "conditions": [
-    "unknown"
+    "survey"
    ],
    "labels": [
-    "応募条件不明"
+    "アンケート必須"
    ],
    "source": "懸賞当確 新着プレゼント",
    "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149877",
@@ -2404,7 +2285,7 @@
    "title": "黒毛和牛 ひつまぶし御膳 4人前、たなかみ米(5kg)、Amazonギフトカード 230名 2027年1月11日締切",
    "prize": "",
    "closes": "2027-01-11T23:59:59+09:00",
-   "unconfirmed": "estimated",
+   "unconfirmed": "start",
    "winners": null,
    "purchase": "unknown",
    "conditions": [
@@ -2731,7 +2612,7 @@
    "title": "きのこセット、信州牛バラ 焼肉用、新潟県産米「新之助」 35名 2027年1月17日締切",
    "prize": "",
    "closes": "2027-01-17T23:59:59+09:00",
-   "unconfirmed": "estimated",
+   "unconfirmed": "start",
    "winners": null,
    "purchase": "unknown",
    "conditions": [
@@ -2879,23 +2760,6 @@
    "source": "懸賞ニュース",
    "link": "https://sp.walkerplus.com/wannyan/",
    "link_kind": "official"
-  },
-  {
-   "title": "ホクレン「ななつぼしこめ粉」 10名 2027年1月22日締切",
-   "prize": "",
-   "closes": "2027-01-22T23:59:59+09:00",
-   "unconfirmed": "estimated",
-   "winners": null,
-   "purchase": "unknown",
-   "conditions": [
-    "unknown"
-   ],
-   "labels": [
-    "応募条件不明"
-   ],
-   "source": "懸賞当確 新着プレゼント",
-   "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149880",
-   "link_kind": "listing"
   },
   {
    "title": "花王商品3点セット 70名 2027年1月24日締切",
@@ -3153,23 +3017,6 @@
    "source": "ジッソク SNS不要・Web応募",
    "link": "https://nack5.biz/car-present_2027/",
    "link_kind": "official"
-  },
-  {
-   "title": "ホルスヴァーサルター Mk-II、TS-27 オプティマスプライム MTMTEコレクション、RMZ-016 ブレードライガーパンツァー 30名 2027年2月14日締切",
-   "prize": "",
-   "closes": "2027-02-14T23:59:59+09:00",
-   "unconfirmed": "estimated",
-   "winners": null,
-   "purchase": "unknown",
-   "conditions": [
-    "unknown"
-   ],
-   "labels": [
-    "応募条件不明"
-   ],
-   "source": "懸賞当確 新着プレゼント",
-   "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149875",
-   "link_kind": "listing"
   },
   {
    "title": "SAPPORO 乾杯をもっとおいしく",
