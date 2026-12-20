@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "generated": "2026-12-21T00:04:03+09:00",
- "digest": "4b975053788b1ea7c029df97af5d841a0291786adafb66c6f73fd7736239301f",
- "count": 178,
+ "generated": "2026-12-21T08:54:40+09:00",
+ "digest": "831a6e6d34686ea4b9824996ed6579a2bebc7c76fe83df904f132cfde12a503a",
+ "count": 181,
  "items": [
   {
    "title": "おしえて！キユーピー クイズキャンペーン",
@@ -2231,6 +2231,23 @@
    "link_kind": "official"
   },
   {
+   "title": "小江戸川越七福神オリジナル手ぬぐい(30名様)",
+   "prize": "",
+   "closes": "2027-01-15T23:59:59+09:00",
+   "unconfirmed": "start",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "Lucky Dip! オープン懸賞",
+   "link": "https://www.kawagoe.com/7fukujin/present.html",
+   "link_kind": "official"
+  },
+  {
    "title": "きのこセット、信州牛バラ 焼肉用、新潟県産米「新之助」 35名 2027年1月17日締切",
    "prize": "",
    "closes": "2027-01-17T23:59:59+09:00",
@@ -2571,6 +2588,23 @@
    "link_kind": "listing"
   },
   {
+   "title": "東京産イチゴ(10名様)",
+   "prize": "",
+   "closes": "2027-01-31T23:59:59+09:00",
+   "unconfirmed": "",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "Lucky Dip! オープン懸賞",
+   "link": "https://mailmagazine.agripark.tokyo/present/2026/028/",
+   "link_kind": "official"
+  },
+  {
    "title": "応募者全員もらえる楽天ポイント500ポイント締切2/1(月)まで応募Webフォーム条件購入不要主催：楽天 モフログ @ke_ma_net",
    "prize": "",
    "closes": "2027-02-01T23:59:59+09:00",
@@ -2638,6 +2672,23 @@
    ],
    "source": "ジッソク SNS不要・Web応募",
    "link": "https://nack5.biz/car-present_2027/",
+   "link_kind": "official"
+  },
+  {
+   "title": "【仏壇にまつわるエッセイ＆写真】商品券2万円分、1万円分、5000円分、匂い袋等(合計21名様)",
+   "prize": "",
+   "closes": "2027-02-20T23:59:59+09:00",
+   "unconfirmed": "",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "Lucky Dip! オープン懸賞",
+   "link": "https://kogeisha.com/contest/16597.php",
    "link_kind": "official"
   },
   {
