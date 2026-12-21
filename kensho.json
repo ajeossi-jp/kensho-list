@@ -1,26 +1,9 @@
 {
  "schema": 1,
- "generated": "2026-12-21T13:24:49+09:00",
- "digest": "1fa8203d8e0fc4b9e26143deba5acc8eeb65d19ec4cb81705500e1b09aaf7aa9",
- "count": 187,
+ "generated": "2026-12-21T15:03:46+09:00",
+ "digest": "05f13b260d80fd927ec85a761adff75af6c90e843627816eedcb802cd54a25f3",
+ "count": 185,
  "items": [
-  {
-   "title": "おしえて！キユーピー クイズキャンペーン",
-   "prize": "",
-   "closes": "2026-12-21T15:00:00+09:00",
-   "unconfirmed": "",
-   "winners": null,
-   "purchase": "free",
-   "conditions": [
-    "quiz"
-   ],
-   "labels": [
-    "クイズ（回答確認待ち）"
-   ],
-   "source": "懸賞リサーチ",
-   "link": "https://www.kewpie.co.jp/cp/202611-quiz/",
-   "link_kind": "official"
-  },
   {
    "title": "松尾太陽、柏木悠の直筆サイン入りソックスが当たる！ファミマTV「ファミBASKET」プレゼントキャンペーンが12月8日（火）よりスタート！",
    "prize": "松尾太陽または柏木悠の直筆サイン入りラインソックス",
@@ -54,23 +37,6 @@
    "source": "ジッソク SNS不要・Web応募",
    "link": "https://jissoku.com/kensho/p/5e55e9da459b.html",
    "link_kind": "listing"
-  },
-  {
-   "title": "キユーピー スモールバスタオル(30名様)",
-   "prize": "",
-   "closes": "2026-12-21T15:00:00+09:00",
-   "unconfirmed": "start",
-   "winners": null,
-   "purchase": "unknown",
-   "conditions": [
-    "quiz"
-   ],
-   "labels": [
-    "クイズ（回答確認待ち）"
-   ],
-   "source": "Lucky Dip! オープン懸賞",
-   "link": "https://www.kewpie.co.jp/cp/202611-quiz/",
-   "link_kind": "official"
   },
   {
    "title": "出口さんのサイン入り写真集 10名 2026年12月21日締切",
