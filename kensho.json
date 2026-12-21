@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "generated": "2026-12-22T08:01:18+09:00",
- "digest": "a9961ad2273dc489568ab99d08de596538e1cffe3f8247594232b4cd23e43e84",
- "count": 186,
+ "generated": "2026-12-22T08:55:19+09:00",
+ "digest": "6c13a42bdf0f7e5918846b224e3c24965cb23ff4a83bdd004f8ebe136613dfe1",
+ "count": 187,
  "items": [
   {
    "title": "ゲーム・おもちゃ12/22(火)締切応募者全員もらえるクリスマスガチャチケット1枚締切12/22(火)まで応募その他条件購入不要主催：Master of Epic @Yamane…",
@@ -2671,6 +2671,23 @@
    "source": "ジッソク 懸賞一覧・SNS",
    "link": "https://jissoku.com/kensho/p/e8d367e91027.html",
    "link_kind": "listing"
+  },
+  {
+   "title": "おしえて！キユーピー クイズキャンペーン",
+   "prize": "",
+   "closes": "2027-02-02T15:00:00+09:00",
+   "unconfirmed": "start",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "quiz"
+   ],
+   "labels": [
+    "クイズ（回答確認待ち）"
+   ],
+   "source": "懸賞リサーチ",
+   "link": "https://www.kewpie.co.jp/cp/202612-quiz/",
+   "link_kind": "official"
   },
   {
    "title": "レッドイーグルス北海道 公式戦ペア観戦チケット",
