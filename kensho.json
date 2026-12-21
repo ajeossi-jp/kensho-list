@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "generated": "2026-12-21T08:54:40+09:00",
- "digest": "831a6e6d34686ea4b9824996ed6579a2bebc7c76fe83df904f132cfde12a503a",
- "count": 181,
+ "generated": "2026-12-21T11:18:57+09:00",
+ "digest": "950469a0e05768a2c3bad88beb2971d6ecfdf64761a5ba800214be34069b8580",
+ "count": 184,
  "items": [
   {
    "title": "おしえて！キユーピー クイズキャンペーン",
@@ -583,6 +583,23 @@
    "link_kind": "listing"
   },
   {
+   "title": "ギフト券・ポイント67,000名抽選で67,000名様にプレゼント名馬オリジナルQUOカードなど締切12/27(日)まで応募Webフォーム主催：JRA @nagisa5552",
+   "prize": "",
+   "closes": "2026-12-27T23:59:59+09:00",
+   "unconfirmed": "estimated",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "ジッソク SNS不要・Web応募",
+   "link": "https://jissoku.com/kensho/p/4112bbb43657.html",
+   "link_kind": "listing"
+  },
+  {
    "title": "ディアヒップ 3枚セット、グラマリッチブラ、カップイン タートルネックトップス 50名 2026年12月27日締切",
    "prize": "",
    "closes": "2026-12-27T23:59:00+09:00",
@@ -716,6 +733,23 @@
    ],
    "source": "とれまがニュース プレゼント・キャンペーンRSS",
    "link": "https://news.toremaga.com/economy/motor/4407171.html",
+   "link_kind": "listing"
+  },
+  {
+   "title": "ギフト券・ポイント20名抽選で20名様にプレゼントQUOカード1,000円分締切12/28(月)まで応募Webフォーム・その他条件購入不要主催：VideoProc @shigum…",
+   "prize": "",
+   "closes": "2026-12-28T23:59:59+09:00",
+   "unconfirmed": "estimated",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "ジッソク SNS不要・Web応募",
+   "link": "https://jissoku.com/kensho/p/6b69f4a6ec43.html",
    "link_kind": "listing"
   },
   {
@@ -2859,6 +2893,23 @@
    ],
    "source": "ジッソク 懸賞一覧・SNS",
    "link": "https://jissoku.com/kensho/p/c2722fab8e57.html",
+   "link_kind": "listing"
+  },
+  {
+   "title": "抽選でプレゼント優勝者に1,000万円締切3/1(月)まで応募Webフォーム条件購入不要主催：ABCテレビ",
+   "prize": "",
+   "closes": "2027-03-01T23:59:59+09:00",
+   "unconfirmed": "estimated",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "ジッソク SNS不要・Web応募",
+   "link": "https://jissoku.com/kensho/p/4d7a04d4ef6d.html",
    "link_kind": "listing"
   },
   {
