@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "generated": "2026-12-21T11:18:57+09:00",
- "digest": "950469a0e05768a2c3bad88beb2971d6ecfdf64761a5ba800214be34069b8580",
- "count": 184,
+ "generated": "2026-12-21T11:39:04+09:00",
+ "digest": "f8cbffb82be7e65e20dde0364b391768cdf358ce934097f85f4426066305abfe",
+ "count": 188,
  "items": [
   {
    "title": "おしえて！キユーピー クイズキャンペーン",
@@ -107,6 +107,23 @@
    "link_kind": "official"
   },
   {
+   "title": "外付けSSD、ジップアップジャケット 5名 2026年12月22日締切",
+   "prize": "",
+   "closes": "2026-12-22T23:59:59+09:00",
+   "unconfirmed": "estimated",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "懸賞当確 新着プレゼント",
+   "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149894",
+   "link_kind": "listing"
+  },
+  {
    "title": "60名抽選で60名様にプレゼント日本発国際線エコノミークラス往復航空券締切12/23(水)まで応募Webフォーム条件購入不要主催：ANAホールディングス株式会社",
    "prize": "",
    "closes": "2026-12-23T23:59:59+09:00",
@@ -155,6 +172,23 @@
    ],
    "source": "懸賞当確 新着プレゼント",
    "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149783",
+   "link_kind": "listing"
+  },
+  {
+   "title": "こぶた抱き枕、スーパーカップ1.5倍 しょうゆラーメン 1名 2026年12月23日締切",
+   "prize": "",
+   "closes": "2026-12-23T23:59:59+09:00",
+   "unconfirmed": "estimated",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "懸賞当確 新着プレゼント",
+   "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149892",
    "link_kind": "listing"
   },
   {
@@ -393,6 +427,23 @@
    ],
    "source": "ジッソク SNS不要・Web応募",
    "link": "https://jissoku.com/kensho/p/85023e0a30cf.html",
+   "link_kind": "listing"
+  },
+  {
+   "title": "SIXPAD フットフィット3 コンパクト 1名 2026年12月25日締切",
+   "prize": "",
+   "closes": "2026-12-25T23:59:59+09:00",
+   "unconfirmed": "estimated",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "懸賞当確 新着プレゼント",
+   "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149893",
    "link_kind": "listing"
   },
   {
@@ -1301,6 +1352,23 @@
    "source": "ジッソク SNS不要・Web応募",
    "link": "https://baj.or.jp/public_relations/battery-quiz/index.html",
    "link_kind": "official"
+  },
+  {
+   "title": "ビューティー詰め合わせ6点セット 20名 2026年12月31日締切",
+   "prize": "",
+   "closes": "2026-12-31T23:59:59+09:00",
+   "unconfirmed": "estimated",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "懸賞当確 新着プレゼント",
+   "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149895",
+   "link_kind": "listing"
   },
   {
    "title": "ラ・フランス（3kg）(8名様)",
