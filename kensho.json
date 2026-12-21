@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "generated": "2026-12-21T11:55:04+09:00",
- "digest": "ce2280207f347cd785551b3c5512b59170bea67c901458eef94eda908e8b5573",
- "count": 184,
+ "generated": "2026-12-21T12:42:03+09:00",
+ "digest": "6bc7d45bfebb0eebbff1bbb02d1d98b924b3642d3cd1162a15ac23813a41f7da",
+ "count": 187,
  "items": [
   {
    "title": "おしえて！キユーピー クイズキャンペーン",
@@ -2299,6 +2299,23 @@
    "link_kind": "listing"
   },
   {
+   "title": "賞金100万円",
+   "prize": "",
+   "closes": "2027-01-17T23:59:59+09:00",
+   "unconfirmed": "",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "simple"
+   ],
+   "labels": [
+    "単純応募"
+   ],
+   "source": "懸賞ニュース",
+   "link": "https://anamizu-hotel-project.com/",
+   "link_kind": "official"
+  },
+  {
    "title": "賞金100万円 1名 2027年1月17日締切",
    "prize": "",
    "closes": "2027-01-17T23:59:59+09:00",
@@ -2605,6 +2622,23 @@
    "link_kind": "official"
   },
   {
+   "title": "ノートパソコン・電動アシスト自転車・液晶テレビ・JCBギフトカード・松阪牛など",
+   "prize": "",
+   "closes": "2027-01-31T23:59:00+09:00",
+   "unconfirmed": "start",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "懸賞ニュース",
+   "link": "https://yomipo.yomiuri.co.jp/present/list/newyear",
+   "link_kind": "official"
+  },
+  {
    "title": "ベビー・キッズ5名抽選で5名様にプレゼント花巻温泉郷 新鉛温泉 結びの宿 愛隣館「花かんむり/ 温泉露天風呂付客室」 1泊2日ご宿泊券（夕・朝食付）ほか締切1/31(日)まで応募…",
    "prize": "",
    "closes": "2027-01-31T23:59:59+09:00",
@@ -2705,6 +2739,23 @@
     "その他の応募条件あり"
    ],
    "source": "ジッソク SNS不要・Web応募",
+   "link": "https://nack5.biz/car-present_2027/",
+   "link_kind": "official"
+  },
+  {
+   "title": "SUBARU「CROSSTREK」",
+   "prize": "",
+   "closes": "2027-02-14T23:59:59+09:00",
+   "unconfirmed": "",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "quiz"
+   ],
+   "labels": [
+    "クイズ（回答確認待ち）"
+   ],
+   "source": "懸賞ニュース",
    "link": "https://nack5.biz/car-present_2027/",
    "link_kind": "official"
   },
