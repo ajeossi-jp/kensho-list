@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "generated": "2026-12-22T12:54:04+09:00",
- "digest": "5230560950082eb930f6bdd041490e43c8a401be062d42aa17f9f5592bdffedb",
- "count": 191,
+ "generated": "2026-12-22T16:58:57+09:00",
+ "digest": "f1670b913b3239335b51a96bb5a1145639acfeabeadd2f09f37deec9587f11fa",
+ "count": 193,
  "items": [
   {
    "title": "ゲーム・おもちゃ12/22(火)締切応募者全員もらえるクリスマスガチャチケット1枚締切12/22(火)まで応募その他条件購入不要主催：Master of Epic @Yamane…",
@@ -1815,6 +1815,40 @@
    "source": "ジッソク 懸賞一覧・SNS",
    "link": "https://www.jalbrand.co.jp/skyward202612/",
    "link_kind": "official"
+  },
+  {
+   "title": "LIVE GUIDE 年末年始プレゼントキャンペーン",
+   "prize": "",
+   "closes": "2027-01-06T23:59:59+09:00",
+   "unconfirmed": "start",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "Cowork応募履歴",
+   "link": "https://live.osie.site/column/present/yearend-2026/",
+   "link_kind": "listing"
+  },
+  {
+   "title": "エバラ食品 プチッと鍋 デカポクッション プレゼント",
+   "prize": "",
+   "closes": "2027-01-08T23:59:59+09:00",
+   "unconfirmed": "start",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "Cowork応募履歴",
+   "link": "https://4ab23a61.form.kintoneapp.com/public/dekapocushioncp202611",
+   "link_kind": "entry"
   },
   {
    "title": "大村湾パーキングエリア(上り線)お土産セット、ちわたや茶バター 2本セット 10名 2027年1月8日締切",
