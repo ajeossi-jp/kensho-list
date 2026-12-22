@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "generated": "2026-12-22T11:59:50+09:00",
- "digest": "73c2ab3adb150e953ec688d2e1bd48e96fab3f677e0303e6437b3d757ad7e96d",
- "count": 190,
+ "generated": "2026-12-22T12:54:04+09:00",
+ "digest": "5230560950082eb930f6bdd041490e43c8a401be062d42aa17f9f5592bdffedb",
+ "count": 191,
  "items": [
   {
    "title": "ゲーム・おもちゃ12/22(火)締切応募者全員もらえるクリスマスガチャチケット1枚締切12/22(火)まで応募その他条件購入不要主催：Master of Epic @Yamane…",
@@ -1097,6 +1097,23 @@
    "source": "AI調査",
    "link": "https://otaru.gr.jp/project/reader-giveaway",
    "link_kind": "listing"
+  },
+  {
+   "title": "「アントニ・ガウディ. 建築と芸術 : 没後100年特別展」チケット",
+   "prize": "",
+   "closes": "2026-12-31T23:59:00+09:00",
+   "unconfirmed": "",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "懸賞ニュース",
+   "link": "https://www.itscom-ch.jp/program/detail/4/",
+   "link_kind": "official"
   },
   {
    "title": "おいしい山形・庄内浜の干物5品",
