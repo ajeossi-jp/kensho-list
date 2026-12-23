@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "generated": "2026-12-23T12:57:14+09:00",
- "digest": "0032c909880fa317c47e866b9f1c7c1d1073e035ca010909a054ab1c6112e9b8",
- "count": 205,
+ "generated": "2026-12-23T17:03:56+09:00",
+ "digest": "3f2dc57a8d7490593e5942b00d0c55ac1733775e35a88bb881cc1207ff00908b",
+ "count": 203,
  "items": [
   {
    "title": "12/23(水)締切60名抽選で60名様にプレゼント日本発国際線エコノミークラス往復航空券締切12/23(水)まで応募Webフォーム条件購入不要主催：ANAホールディングス株式会社",
@@ -22,23 +22,6 @@
    "link_kind": "listing"
   },
   {
-   "title": "12/23(水)締切75名抽選で75名様にプレゼントルル75周年オリジナルかぜのマストアイテム ほか締切12/23(水)まで応募Webフォーム条件購入不要主催：第一三共ヘルスケア…",
-   "prize": "",
-   "closes": "2026-12-23T17:00:00+09:00",
-   "unconfirmed": "",
-   "winners": null,
-   "purchase": "unknown",
-   "conditions": [
-    "unknown"
-   ],
-   "labels": [
-    "応募条件不明"
-   ],
-   "source": "ジッソク SNS不要・Web応募",
-   "link": "https://www.daiichisankyo-hc.co.jp/site_lulu/lulu-a/75th/",
-   "link_kind": "official"
-  },
-  {
    "title": "その他12/23(水)締切抽選でプレゼント島根県産原木乾椎茸こうこ260g締切12/23(水)まで応募Webフォーム条件購入不要主催：JAしまね",
    "prize": "",
    "closes": "2026-12-23T23:59:59+09:00",
@@ -54,23 +37,6 @@
    "source": "ジッソク SNS不要・Web応募",
    "link": "https://ja-shimane.jp/archives/6924/",
    "link_kind": "official"
-  },
-  {
-   "title": "ルル75周年 かぜのマストアイテム プレゼントキャンペーン",
-   "prize": "",
-   "closes": "2026-12-23T17:00:00+09:00",
-   "unconfirmed": "start",
-   "winners": null,
-   "purchase": "unknown",
-   "conditions": [
-    "unknown"
-   ],
-   "labels": [
-    "応募条件不明"
-   ],
-   "source": "Cowork応募履歴",
-   "link": "https://form.run/@ouboformlulu75thcp",
-   "link_kind": "entry"
   },
   {
    "title": "島根県産原木乾椎茸こうこ260g(5名様)",
