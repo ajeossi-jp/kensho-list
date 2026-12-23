@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "generated": "2026-12-23T12:04:53+09:00",
- "digest": "7ab42f6bc66e8691ff71b56ba90a8a85b1e30eb3634a68f7043f3e6b27b9c533",
- "count": 202,
+ "generated": "2026-12-23T12:52:03+09:00",
+ "digest": "1677706b0fa96d4fef9bca5e11114719d99dca26592db0c989a570ce7d34bdd1",
+ "count": 203,
  "items": [
   {
    "title": "12/23(水)締切60名抽選で60名様にプレゼント日本発国際線エコノミークラス往復航空券締切12/23(水)まで応募Webフォーム条件購入不要主催：ANAホールディングス株式会社",
@@ -462,6 +462,23 @@
    "source": "ジッソク SNS不要・Web応募",
    "link": "https://jissoku.com/kensho/p/d4288dacc25e.html",
    "link_kind": "listing"
+  },
+  {
+   "title": "JAL旅行券50,000円分、最大10,000マイル",
+   "prize": "",
+   "closes": "2026-12-27T23:59:00+09:00",
+   "unconfirmed": "",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "懸賞ニュース",
+   "link": "https://ec.jal.co.jp/shop/e/exmascp/",
+   "link_kind": "official"
   },
   {
    "title": "「リーガグラン京都」ペア宿泊券 3名 2026年12月27日締切",
