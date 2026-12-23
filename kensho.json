@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "generated": "2026-12-23T08:02:22+09:00",
- "digest": "d888735943305c69cc9b27ebd94847f8e7cdb0024c69a08f9a6b82522a202c81",
- "count": 200,
+ "generated": "2026-12-23T11:44:01+09:00",
+ "digest": "68bd1bd734dc6bdd42aa878f0c7cff7e8b72fb99456f5cef71d43227aa8af940",
+ "count": 208,
  "items": [
   {
    "title": "12/23(水)締切60名抽選で60名様にプレゼント日本発国際線エコノミークラス往復航空券締切12/23(水)まで応募Webフォーム条件購入不要主催：ANAホールディングス株式会社",
@@ -362,6 +362,23 @@
    "link_kind": "official"
   },
   {
+   "title": "ノーベル製菓お菓子詰め合わせ 5名 2026年12月25日締切",
+   "prize": "",
+   "closes": "2026-12-25T23:59:59+09:00",
+   "unconfirmed": "estimated",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "懸賞当確 新着プレゼント",
+   "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149915",
+   "link_kind": "listing"
+  },
+  {
    "title": "ファッション20名抽選で20名様にプレゼントBMW COLLECTION. ダッフル・バッグ締切12/25(金)まで応募Webフォーム条件購入不要主催：ビー・エム・ダブリュー株式…",
    "prize": "",
    "closes": "2026-12-25T23:59:59+09:00",
@@ -478,6 +495,23 @@
    ],
    "source": "ジッソク SNS不要・Web応募",
    "link": "https://jissoku.com/kensho/p/d4288dacc25e.html",
+   "link_kind": "listing"
+  },
+  {
+   "title": "QUOカード 100,000円分 1名 2026年12月27日締切",
+   "prize": "",
+   "closes": "2026-12-27T23:59:59+09:00",
+   "unconfirmed": "estimated",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "懸賞当確 新着プレゼント",
+   "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149912",
    "link_kind": "listing"
   },
   {
@@ -702,6 +736,23 @@
    "link_kind": "listing"
   },
   {
+   "title": "カンロ飴セット 100名 2026年12月28日締切",
+   "prize": "",
+   "closes": "2026-12-28T23:59:59+09:00",
+   "unconfirmed": "estimated",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "懸賞当確 新着プレゼント",
+   "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149914",
+   "link_kind": "listing"
+  },
+  {
    "title": "ギフト券・ポイント20名抽選で20名様にプレゼントQUOカード1,000円分締切12/28(月)まで応募Webフォーム・その他条件購入不要主催：VideoProc @shigum…",
    "prize": "",
    "closes": "2026-12-28T23:59:59+09:00",
@@ -787,6 +838,23 @@
    "link_kind": "listing"
   },
   {
+   "title": "映画オリジナルTシャツ、Soundcore Nebula P1 2名 2026年12月28日締切",
+   "prize": "",
+   "closes": "2026-12-28T23:59:59+09:00",
+   "unconfirmed": "estimated",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "懸賞当確 新着プレゼント",
+   "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149913",
+   "link_kind": "listing"
+  },
+  {
    "title": "「HANRO」コットンシームレス キャミソール ホワイトカラー 5名 2026年12月30日締切",
    "prize": "",
    "closes": "2026-12-30T23:00:00+09:00",
@@ -801,6 +869,23 @@
    ],
    "source": "懸賞当確 新着プレゼント",
    "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149879",
+   "link_kind": "listing"
+  },
+  {
+   "title": "くら寿司デジタルお食事券 10,000円分 20名 2026年12月30日締切",
+   "prize": "",
+   "closes": "2026-12-30T23:59:59+09:00",
+   "unconfirmed": "estimated",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "懸賞当確 新着プレゼント",
+   "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149918",
    "link_kind": "listing"
   },
   {
@@ -1694,6 +1779,23 @@
    "source": "懸賞ニュース",
    "link": "https://www.tvguide.or.jp/news/bigp2027/",
    "link_kind": "official"
+  },
+  {
+   "title": "HITOTOKI 文具セット 5名 2027年1月4日締切",
+   "prize": "",
+   "closes": "2027-01-04T23:59:59+09:00",
+   "unconfirmed": "estimated",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "懸賞当確 新着プレゼント",
+   "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149916",
+   "link_kind": "listing"
   },
   {
    "title": "その他抽選でプレゼント五角頭の頭部に｢祈成就」の刻印を入れた「ゆるみ止めねじ」締切1/4(月)まで応募Webフォーム条件購入不要主催：日東精工株式会社",
@@ -3017,6 +3119,23 @@
    "link_kind": "official"
   },
   {
+   "title": "マキシコシ 回転式チャイルドシート、milkmagic 自動ミルクメーカー など 10名 2027年2月26日締切",
+   "prize": "",
+   "closes": "2027-02-26T23:59:59+09:00",
+   "unconfirmed": "estimated",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "懸賞当確 新着プレゼント",
+   "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149911",
+   "link_kind": "listing"
+  },
+  {
    "title": "100名抽選で100名様にプレゼントロカボナッツ10周年限定賞品など締切2/28(日)まで応募Webフォーム条件購入不要主催：株式会社デルタインターナショナル",
    "prize": "",
    "closes": "2027-02-28T23:59:00+09:00",
@@ -3238,6 +3357,23 @@
    "source": "Lucky Dip! オープン懸賞",
    "link": "https://biscuit.or.jp/campaign.html",
    "link_kind": "official"
+  },
+  {
+   "title": "ソーダストリーム CLASSIC スターターキット、すみっコぐらし オリジナルブランケット 1100名 2027年3月23日締切",
+   "prize": "",
+   "closes": "2027-03-23T23:59:59+09:00",
+   "unconfirmed": "estimated",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "懸賞当確 新着プレゼント",
+   "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149917",
+   "link_kind": "listing"
   },
   {
    "title": "1名抽選で1名様にプレゼントヒルトン·オナーズ100万ポイント締切3/31(水)まで応募Webフォーム条件購入不要主催：Hilton Grand Vacations Japan …",
