@@ -1,94 +1,9 @@
 {
  "schema": 1,
- "generated": "2026-12-23T17:03:56+09:00",
- "digest": "3f2dc57a8d7490593e5942b00d0c55ac1733775e35a88bb881cc1207ff00908b",
- "count": 203,
+ "generated": "2026-12-24T00:03:57+09:00",
+ "digest": "8ad6f85a0ef5ae0b3760bb5f10a524b92378f8de51532d7e4682430876be433b",
+ "count": 198,
  "items": [
-  {
-   "title": "12/23(水)締切60名抽選で60名様にプレゼント日本発国際線エコノミークラス往復航空券締切12/23(水)まで応募Webフォーム条件購入不要主催：ANAホールディングス株式会社",
-   "prize": "",
-   "closes": "2026-12-23T23:59:59+09:00",
-   "unconfirmed": "estimated",
-   "winners": null,
-   "purchase": "unknown",
-   "conditions": [
-    "unknown"
-   ],
-   "labels": [
-    "応募条件不明"
-   ],
-   "source": "ジッソク SNS不要・Web応募",
-   "link": "https://jissoku.com/kensho/p/a4302b957bc0.html",
-   "link_kind": "listing"
-  },
-  {
-   "title": "その他12/23(水)締切抽選でプレゼント島根県産原木乾椎茸こうこ260g締切12/23(水)まで応募Webフォーム条件購入不要主催：JAしまね",
-   "prize": "",
-   "closes": "2026-12-23T23:59:59+09:00",
-   "unconfirmed": "",
-   "winners": null,
-   "purchase": "unknown",
-   "conditions": [
-    "simple"
-   ],
-   "labels": [
-    "単純応募"
-   ],
-   "source": "ジッソク SNS不要・Web応募",
-   "link": "https://ja-shimane.jp/archives/6924/",
-   "link_kind": "official"
-  },
-  {
-   "title": "島根県産原木乾椎茸こうこ260g(5名様)",
-   "prize": "",
-   "closes": "2026-12-23T23:59:59+09:00",
-   "unconfirmed": "",
-   "winners": null,
-   "purchase": "unknown",
-   "conditions": [
-    "simple"
-   ],
-   "labels": [
-    "単純応募"
-   ],
-   "source": "Lucky Dip! オープン懸賞",
-   "link": "https://ja-shimane.jp/archives/6924/",
-   "link_kind": "official"
-  },
-  {
-   "title": "抽選でプレゼント2Way抱き枕締切12/23(水)まで応募その他条件購入不要主催：DORIS @doris_interior",
-   "prize": "",
-   "closes": "2026-12-23T23:59:59+09:00",
-   "unconfirmed": "estimated",
-   "winners": null,
-   "purchase": "unknown",
-   "conditions": [
-    "unknown"
-   ],
-   "labels": [
-    "応募条件不明"
-   ],
-   "source": "ジッソク 懸賞一覧・SNS",
-   "link": "https://jissoku.com/kensho/p/cb59a4df979c.html",
-   "link_kind": "listing"
-  },
-  {
-   "title": "日用品・雑貨12/23(水)締切229名抽選で229名様にプレゼントかぜのマストアイテム等締切12/23(水)まで応募Webフォーム条件購入不要主催：ルル @CInVEAblp1…",
-   "prize": "",
-   "closes": "2026-12-23T23:59:59+09:00",
-   "unconfirmed": "estimated",
-   "winners": null,
-   "purchase": "unknown",
-   "conditions": [
-    "unknown"
-   ],
-   "labels": [
-    "応募条件不明"
-   ],
-   "source": "ジッソク SNS不要・Web応募",
-   "link": "https://jissoku.com/kensho/p/80817eb2e8f1.html",
-   "link_kind": "listing"
-  },
   {
    "title": "マリンフード 今月のプレゼント 2026年12月",
    "prize": "北海道 The プレミアムケーキ（フロマージュブリュレ）1箱",
