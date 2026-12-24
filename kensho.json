@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated": "2026-12-25T08:09:16+09:00",
- "digest": "1f7cfaa02c7d682e3b147b2fc4a7c8da383106ddc1500371c9ef332e95fa6970",
+ "generated": "2026-12-25T08:15:17+09:00",
+ "digest": "49215dcfdafaaf86c34d64d51d7745cf897eb14a4eeb1b8a4a53481f016f17ff",
  "count": 211,
  "items": [
   {
@@ -1855,10 +1855,10 @@
   {
    "title": "10名抽選で10名様にプレゼントDVD2枚セット締切1/11(月)まで応募Webフォーム条件購入不要主催：株式会社バップ",
    "prize": "",
-   "closes": "2027-01-11T23:59:59+09:00",
-   "unconfirmed": "estimated",
+   "closes": "2027-01-11T23:59:00+09:00",
+   "unconfirmed": "start",
    "winners": null,
-   "purchase": "unknown",
+   "purchase": "required",
    "conditions": [
     "unknown"
    ],
@@ -1866,8 +1866,8 @@
     "応募条件不明"
    ],
    "source": "ジッソク SNS不要・Web応募",
-   "link": "https://jissoku.com/kensho/p/16cc64c020a9.html",
-   "link_kind": "listing"
+   "link": "https://www.vap.co.jp/anpan/campaign/",
+   "link_kind": "official"
   },
   {
    "title": "カンロ商品詰め合わせセット 10名 2027年1月11日締切",
