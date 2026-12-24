@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated": "2026-12-25T08:15:17+09:00",
- "digest": "49215dcfdafaaf86c34d64d51d7745cf897eb14a4eeb1b8a4a53481f016f17ff",
+ "generated": "2026-12-25T08:19:29+09:00",
+ "digest": "aabef1f55318127e5c83a08d5ded4327f5716310558960a89e1f56e759c448a5",
  "count": 211,
  "items": [
   {
@@ -1860,10 +1860,10 @@
    "winners": null,
    "purchase": "required",
    "conditions": [
-    "unknown"
+    "purchase"
    ],
    "labels": [
-    "応募条件不明"
+    "商品購入必須"
    ],
    "source": "ジッソク SNS不要・Web応募",
    "link": "https://www.vap.co.jp/anpan/campaign/",
