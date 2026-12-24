@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "generated": "2026-12-24T12:09:50+09:00",
- "digest": "35c6aa92cd201802ae76f90706ad21e17a67a7dd5fc34d3f1ce24c82f11dad8b",
- "count": 207,
+ "generated": "2026-12-24T12:56:57+09:00",
+ "digest": "43545aa3375866d659f5a050e75a76a7edb4a12ae39dc8258cbc8616ccb85b4e",
+ "count": 209,
  "items": [
   {
    "title": "マリンフード 今月のプレゼント 2026年12月",
@@ -2554,6 +2554,23 @@
    "link_kind": "listing"
   },
   {
+   "title": "Panasonic ファインバブルシャワーヘッド ファインベール ほか",
+   "prize": "",
+   "closes": "2027-01-20T23:59:59+09:00",
+   "unconfirmed": "",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "app_install"
+   ],
+   "labels": [
+    "アプリのインストール必須"
+   ],
+   "source": "懸賞ニュース",
+   "link": "https://www.majica-net.com/campaign/focus2/",
+   "link_kind": "official"
+  },
+  {
    "title": "応募者全員もらえるドリンクまたはお菓子締切1/20(水)まで応募店頭条件購入不要主催：関西大学生協 書籍店 @ku_seikyou_book",
    "prize": "",
    "closes": "2027-01-20T23:59:59+09:00",
@@ -2977,6 +2994,23 @@
    "source": "ジッソク SNS不要・Web応募",
    "link": "https://jissoku.com/kensho/p/59d2e3398ddf.html",
    "link_kind": "listing"
+  },
+  {
+   "title": "majicaポイント（1,000pt/500pt）",
+   "prize": "",
+   "closes": "2027-02-09T23:59:59+09:00",
+   "unconfirmed": "",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "app_install"
+   ],
+   "labels": [
+    "アプリのインストール必須"
+   ],
+   "source": "懸賞ニュース",
+   "link": "https://www.majica-net.com/campaign/suntory48/",
+   "link_kind": "official"
   },
   {
    "title": "1名抽選で1名様にプレゼントSUBARU「CROSSTREK」締切2/14(日)まで応募Webフォーム条件購入不要主催：FM NACK5 エフエムナックファイブ",
