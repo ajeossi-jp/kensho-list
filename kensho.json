@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "generated": "2026-12-24T12:56:57+09:00",
- "digest": "43545aa3375866d659f5a050e75a76a7edb4a12ae39dc8258cbc8616ccb85b4e",
- "count": 209,
+ "generated": "2026-12-24T13:03:58+09:00",
+ "digest": "a70e730fb7a6054378223f6e9b9af01c3a16d2dd81c6f350200271061f8f0c98",
+ "count": 212,
  "items": [
   {
    "title": "マリンフード 今月のプレゼント 2026年12月",
@@ -2826,6 +2826,23 @@
    "link_kind": "official"
   },
   {
+   "title": "QUOカードPay1000円...",
+   "prize": "",
+   "closes": "2027-01-31T23:59:00+09:00",
+   "unconfirmed": "start",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "survey"
+   ],
+   "labels": [
+    "アンケート必須"
+   ],
+   "source": "懸賞ニュース",
+   "link": "https://yomipo.yomiuri.co.jp/present/detail/11360",
+   "link_kind": "official"
+  },
+  {
    "title": "その他10名抽選で10名様にプレゼント東京産イチゴ締切1/31(日)まで応募Webフォーム条件購入不要主催：JA東京アグリパーク",
    "prize": "",
    "closes": "2027-01-31T23:59:59+09:00",
@@ -2962,6 +2979,23 @@
    "link_kind": "official"
   },
   {
+   "title": "キユーピー エプロン(赤)",
+   "prize": "",
+   "closes": "2027-02-02T15:00:00+09:00",
+   "unconfirmed": "start",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "quiz"
+   ],
+   "labels": [
+    "クイズ（回答確認待ち）"
+   ],
+   "source": "懸賞ニュース",
+   "link": "https://www.kewpie.co.jp/cp/202612-quiz/",
+   "link_kind": "official"
+  },
+  {
    "title": "レッドイーグルス北海道 公式戦ペア観戦チケット",
    "prize": "",
    "closes": "2027-02-05T23:59:59+09:00",
@@ -2994,6 +3028,25 @@
    "source": "ジッソク SNS不要・Web応募",
    "link": "https://jissoku.com/kensho/p/59d2e3398ddf.html",
    "link_kind": "listing"
+  },
+  {
+   "title": "Dyson Airstrait™ストレイトナー、NIPLUX EMS HEAD SPA、1,000majicaポイント",
+   "prize": "",
+   "closes": "2027-02-09T23:59:59+09:00",
+   "unconfirmed": "",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "quiz",
+    "app_install"
+   ],
+   "labels": [
+    "クイズ（回答確認待ち）",
+    "アプリのインストール必須"
+   ],
+   "source": "懸賞ニュース",
+   "link": "https://www.majica-net.com/campaign/stellaseed3/",
+   "link_kind": "official"
   },
   {
    "title": "majicaポイント（1,000pt/500pt）",
