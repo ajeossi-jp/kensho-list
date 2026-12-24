@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "generated": "2026-12-24T08:04:29+09:00",
- "digest": "37ded730c5f25082dddd5ffee5b4891e1a9067a2a45c2187962b4e467d5b1a66",
- "count": 202,
+ "generated": "2026-12-24T09:11:46+09:00",
+ "digest": "7ef07860c670e2ce7a5e75017729c4448b5fb6df6e0a139d387a4c5126ffab7e",
+ "count": 203,
  "items": [
   {
    "title": "マリンフード 今月のプレゼント 2026年12月",
@@ -3116,6 +3116,23 @@
    ],
    "source": "ジッソク SNS不要・Web応募",
    "link": "https://www.jbrc-mob.com/campaign/agreement.php",
+   "link_kind": "official"
+  },
+  {
+   "title": "倉敷の特産品（ぶっかけうどん、ジャムセット、mtセット、ワイン）(合計14名様)",
+   "prize": "",
+   "closes": "2027-02-28T23:59:59+09:00",
+   "unconfirmed": "",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "Lucky Dip! オープン懸賞",
+   "link": "https://citysales.city.kurashiki.okayama.jp/present/",
    "link_kind": "official"
   },
   {
