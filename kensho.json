@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "generated": "2026-12-24T13:03:58+09:00",
- "digest": "a70e730fb7a6054378223f6e9b9af01c3a16d2dd81c6f350200271061f8f0c98",
- "count": 212,
+ "generated": "2026-12-24T13:11:54+09:00",
+ "digest": "fb095d5bfdb906d67b4d6bd5418e11855b91d472b7e4f9c42edeafb972069459",
+ "count": 215,
  "items": [
   {
    "title": "マリンフード 今月のプレゼント 2026年12月",
@@ -2520,6 +2520,23 @@
    "link_kind": "official"
   },
   {
+   "title": "お～いお茶PURE GREEN600ml・お～いお茶緑茶280ml 各1ケース／500majicaポイント",
+   "prize": "",
+   "closes": "2027-01-19T23:59:59+09:00",
+   "unconfirmed": "",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "app_install"
+   ],
+   "labels": [
+    "アプリのインストール必須"
+   ],
+   "source": "懸賞ニュース",
+   "link": "https://www.majica-net.com/campaign/itoen8/",
+   "link_kind": "official"
+  },
+  {
    "title": "その他5名抽選で5名様にプレゼント「鉄貯金サプリOPAL」ほか締切1/19(火)まで応募Webフォーム条件購入不要主催：BabyPedia ベビペディア",
    "prize": "",
    "closes": "2027-01-19T23:59:59+09:00",
@@ -2843,6 +2860,23 @@
    "link_kind": "official"
   },
   {
+   "title": "majicaポイント最大1,000ポイント",
+   "prize": "",
+   "closes": "2027-01-31T23:59:59+09:00",
+   "unconfirmed": "",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "app_install"
+   ],
+   "labels": [
+    "アプリのインストール必須"
+   ],
+   "source": "懸賞ニュース",
+   "link": "https://www.majica-net.com/campaign/asahi40/",
+   "link_kind": "official"
+  },
+  {
    "title": "その他10名抽選で10名様にプレゼント東京産イチゴ締切1/31(日)まで応募Webフォーム条件購入不要主催：JA東京アグリパーク",
    "prize": "",
    "closes": "2027-01-31T23:59:59+09:00",
@@ -2909,6 +2943,23 @@
    "source": "ジッソク SNS不要・Web応募",
    "link": "https://jissoku.com/kensho/p/9a50b243b269.html",
    "link_kind": "listing"
+  },
+  {
+   "title": "京都・ホテルランチコースお食...",
+   "prize": "",
+   "closes": "2027-01-31T23:59:59+09:00",
+   "unconfirmed": "start",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "懸賞ニュース",
+   "link": "https://www.comforts.jp/travel/30244/",
+   "link_kind": "official"
   },
   {
    "title": "東京産イチゴ(10名様)",
