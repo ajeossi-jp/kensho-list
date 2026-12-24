@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "generated": "2026-12-25T00:04:56+09:00",
- "digest": "bb17594ae82a776a795a3d8b5d0eb2ecb97eea32144775f4e0d77efcb9fd5e4f",
- "count": 208,
+ "generated": "2026-12-25T08:09:16+09:00",
+ "digest": "1f7cfaa02c7d682e3b147b2fc4a7c8da383106ddc1500371c9ef332e95fa6970",
+ "count": 211,
  "items": [
   {
    "title": "12/25(金)締切500名抽選で500名様にプレゼントTORQUEオリジナルグッズ・アクセサリ締切12/25(金)まで応募Webフォーム主催：TORQUE STYLE @tor…",
@@ -226,7 +226,7 @@
    "link_kind": "official"
   },
   {
-   "title": "家電・スマホ1名その場で当たりが分かる（1名）Dyson Supersonic Nural Shineなど締切12/26(土)まで応募Webフォーム主催：楽天 @monorins",
+   "title": "家電・スマホ12/26(土)締切1名その場で当たりが分かる（1名）Dyson Supersonic Nural Shineなど締切12/26(土)まで応募Webフォーム主催：楽天…",
    "prize": "",
    "closes": "2026-12-26T23:59:59+09:00",
    "unconfirmed": "estimated",
@@ -461,6 +461,23 @@
    ],
    "source": "ジッソク 懸賞一覧・SNS",
    "link": "https://jissoku.com/kensho/p/dce96661da9a.html",
+   "link_kind": "listing"
+  },
+  {
+   "title": "5名抽選で5名様にプレゼント[令和8年産]栃木県産無洗米 とちぎの星 5kg締切12/28(月)まで応募Webフォーム条件購入不要主催：下野新聞社",
+   "prize": "",
+   "closes": "2026-12-28T23:59:59+09:00",
+   "unconfirmed": "estimated",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "ジッソク SNS不要・Web応募",
+   "link": "https://jissoku.com/kensho/p/41c10fa47062.html",
    "link_kind": "listing"
   },
   {
@@ -1577,6 +1594,23 @@
    "link_kind": "official"
   },
   {
+   "title": "25名抽選で25名様にプレゼント100万ポイント山分け・記念グッズ締切1/5(火)まで応募Webフォーム主催：楽天Edy @Rakuten_Edy",
+   "prize": "",
+   "closes": "2027-01-05T23:59:59+09:00",
+   "unconfirmed": "estimated",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "ジッソク SNS不要・Web応募",
+   "link": "https://jissoku.com/kensho/p/71005a5167bd.html",
+   "link_kind": "listing"
+  },
+  {
    "title": "60名抽選で60名様にプレゼント福島県トップブランド米「福､笑い」締切1/5(火)まで応募Webフォーム条件購入不要主催：福島県",
    "prize": "",
    "closes": "2027-01-05T23:59:59+09:00",
@@ -1816,6 +1850,23 @@
    ],
    "source": "URL登録",
    "link": "https://www.hisamitsu.info/feitas/campaign/",
+   "link_kind": "listing"
+  },
+  {
+   "title": "10名抽選で10名様にプレゼントDVD2枚セット締切1/11(月)まで応募Webフォーム条件購入不要主催：株式会社バップ",
+   "prize": "",
+   "closes": "2027-01-11T23:59:59+09:00",
+   "unconfirmed": "estimated",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "ジッソク SNS不要・Web応募",
+   "link": "https://jissoku.com/kensho/p/16cc64c020a9.html",
    "link_kind": "listing"
   },
   {
