@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "generated": "2026-12-25T12:14:45+09:00",
- "digest": "28ab19c94d3888e5635f528e361ad295ad79fc62eabfd6b84e1478b3fc97e3ce",
- "count": 215,
+ "generated": "2026-12-25T13:01:46+09:00",
+ "digest": "976efca67da0b660686219b31fedb0a277cf3b08f1c6e350ad6f38674816496c",
+ "count": 216,
  "items": [
   {
    "title": "12/25(金)締切500名抽選で500名様にプレゼントTORQUEオリジナルグッズ・アクセサリ締切12/25(金)まで応募Webフォーム主催：TORQUE STYLE @tor…",
@@ -2381,6 +2381,23 @@
    ],
    "source": "懸賞ニュース",
    "link": "https://www.nagano-niigata-kinokorecipe.com/",
+   "link_kind": "official"
+  },
+  {
+   "title": "スノーギア、リフト券など",
+   "prize": "",
+   "closes": "2027-01-17T23:59:59+09:00",
+   "unconfirmed": "",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "懸賞ニュース",
+   "link": "https://surfsnow.jp/topics/snowgear-campaign2627/",
    "link_kind": "official"
   },
   {
