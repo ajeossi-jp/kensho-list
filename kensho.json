@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "generated": "2026-12-25T08:19:29+09:00",
- "digest": "aabef1f55318127e5c83a08d5ded4327f5716310558960a89e1f56e759c448a5",
- "count": 211,
+ "generated": "2026-12-25T09:16:23+09:00",
+ "digest": "66676f696453d678d4cf6d05148a2c42340d9974c1295bbdb4af17250b45b238",
+ "count": 212,
  "items": [
   {
    "title": "12/25(金)締切500名抽選で500名様にプレゼントTORQUEオリジナルグッズ・アクセサリ締切12/25(金)まで応募Webフォーム主催：TORQUE STYLE @tor…",
@@ -2908,6 +2908,23 @@
    ],
    "source": "Lucky Dip! オープン懸賞",
    "link": "https://mailmagazine.agripark.tokyo/present/2026/028/",
+   "link_kind": "official"
+  },
+  {
+   "title": "クラシエ商品詰め合わせ(20名様)クラシエ商品詰め合わせ(3名様)",
+   "prize": "",
+   "closes": "2027-02-01T14:00:00+09:00",
+   "unconfirmed": "",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "Lucky Dip! オープン懸賞",
+   "link": "https://www.kracie.co.jp/cm/special/",
    "link_kind": "official"
   },
   {
