@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated": "2026-12-25T09:16:23+09:00",
- "digest": "66676f696453d678d4cf6d05148a2c42340d9974c1295bbdb4af17250b45b238",
+ "generated": "2026-12-25T09:20:30+09:00",
+ "digest": "3ba303f95ed12e7beb2f56f5d9f346d535bb7be71f8c5e1d074ee4cb0dbeaad4",
  "count": 212,
  "items": [
   {
@@ -2918,10 +2918,10 @@
    "winners": null,
    "purchase": "unknown",
    "conditions": [
-    "unknown"
+    "other"
    ],
    "labels": [
-    "応募条件不明"
+    "その他の応募条件あり"
    ],
    "source": "Lucky Dip! オープン懸賞",
    "link": "https://www.kracie.co.jp/cm/special/",
