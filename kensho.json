@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated": "2026-12-26T09:20:05+09:00",
- "digest": "6558f2a8e850ab912c6f51a9d13c2dabd2970ed41172a4535a8b8b9eabe11e53",
+ "generated": "2026-12-26T12:15:46+09:00",
+ "digest": "501cd9f6dbed51ba5fa5f1c88d30261c7e81f7d46f8ec3258ce3e1695c8d6ff3",
  "count": 205,
  "items": [
   {
@@ -2090,7 +2090,7 @@
    "labels": [
     "応募条件不明"
    ],
-   "source": "懸賞当確 新着プレゼント",
+   "source": "懸賞当確 おすすめ懸賞RSS",
    "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149919",
    "link_kind": "listing"
   },
