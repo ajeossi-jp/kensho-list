@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "generated": "2026-12-26T09:15:23+09:00",
- "digest": "065f34300a3186de89beef59f779b7763b56d9515ac9629eb8bde51fb01f0a05",
- "count": 204,
+ "generated": "2026-12-26T09:20:05+09:00",
+ "digest": "6558f2a8e850ab912c6f51a9d13c2dabd2970ed41172a4535a8b8b9eabe11e53",
+ "count": 205,
  "items": [
   {
    "title": "家電・スマホ12/26(土)締切1名その場で当たりが分かる（1名）Dyson Supersonic Nural Shineなど締切12/26(土)まで応募Webフォーム主催：楽天…",
@@ -1578,6 +1578,23 @@
    ],
    "source": "懸賞当確 おすすめ懸賞RSS",
    "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149831",
+   "link_kind": "listing"
+  },
+  {
+   "title": "【ほっともっと】公式X・Instagramで実施『ほっともっとからのお年玉 プレゼントキャンペーン』1.1(金)～1.9(土)の期間開催",
+   "prize": "",
+   "closes": "2027-01-09T23:59:59+09:00",
+   "unconfirmed": "estimated",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "とれまがニュース プレゼント・キャンペーンRSS",
+   "link": "https://news.toremaga.com/gourmet/restaurant/4430961.html",
    "link_kind": "listing"
   },
   {
