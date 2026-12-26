@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "generated": "2026-12-27T08:00:16+09:00",
- "digest": "ecffc896ca9e320bc13b0a7118f1170dcf4b282b6b46884ef941d78d75db03a9",
- "count": 211,
+ "generated": "2026-12-27T08:00:37+09:00",
+ "digest": "6bf936377be8a7b55be1ede1d092de7162c607f4990656bbebd150786a66cadb",
+ "count": 216,
  "items": [
   {
    "title": "12/27(日)締切抽選でプレゼント加藤ローサさんサイン入りVolkswagen ピクニックバッグ締切12/27(日)まで応募Webフォーム条件購入不要主催：TOKYO FM",
@@ -291,6 +291,23 @@
    ],
    "source": "ジッソク SNS不要・Web応募",
    "link": "https://jissoku.com/kensho/p/6b69f4a6ec43.html",
+   "link_kind": "listing"
+  },
+  {
+   "title": "ギフト券・ポイント12/28(月)締切532名その場で当たりが分かる（532名）最大10,000Pontaポイント締切12/28(月)まで応募Webフォーム主催：Ponta @P…",
+   "prize": "",
+   "closes": "2026-12-28T23:59:59+09:00",
+   "unconfirmed": "estimated",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "ジッソク SNS不要・Web応募",
+   "link": "https://jissoku.com/kensho/p/f46b4cfe3243.html",
    "link_kind": "listing"
   },
   {
@@ -1579,6 +1596,23 @@
    "link_kind": "listing"
   },
   {
+   "title": "その他3名抽選で3名様にプレゼントIN MIST Kids Essential締切1/8(金)まで応募Webフォーム条件購入不要主催：元気ママ応援プロジェクト",
+   "prize": "",
+   "closes": "2027-01-08T23:59:59+09:00",
+   "unconfirmed": "estimated",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "ジッソク SNS不要・Web応募",
+   "link": "https://jissoku.com/kensho/p/fb8462d58df4.html",
+   "link_kind": "listing"
+  },
+  {
    "title": "エバラ食品 プチッと鍋 デカポクッション プレゼント",
    "prize": "",
    "closes": "2027-01-08T23:59:59+09:00",
@@ -2265,6 +2299,23 @@
    "link_kind": "official"
   },
   {
+   "title": "抽選でプレゼントパナソニック ヘアードライヤー ナノケア締切1/17(日)まで応募Webフォーム条件購入不要主催：株式会社フレーベル館",
+   "prize": "",
+   "closes": "2027-01-17T23:59:59+09:00",
+   "unconfirmed": "estimated",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "ジッソク SNS不要・Web応募",
+   "link": "https://jissoku.com/kensho/p/20c0168fe913.html",
+   "link_kind": "listing"
+  },
+  {
    "title": "賞金100万円",
    "prize": "",
    "closes": "2027-01-17T23:59:59+09:00",
@@ -2484,6 +2535,23 @@
    "source": "ジッソク SNS不要・Web応募",
    "link": "https://www.yotsuba.co.jp/campaign/yotsuba-60th/",
    "link_kind": "official"
+  },
+  {
+   "title": "その他1名抽選で1名様にプレゼント冬の味覚の王者「越前がに」締切1/23(土)まで応募Webフォーム条件購入不要主催：中日新聞Web",
+   "prize": "",
+   "closes": "2027-01-23T23:59:59+09:00",
+   "unconfirmed": "estimated",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "ジッソク SNS不要・Web応募",
+   "link": "https://jissoku.com/kensho/p/5235dba36727.html",
+   "link_kind": "listing"
   },
   {
    "title": "抽選でプレゼントAmazonギフトカード（Eメールタイプ）2000円分締切1/24(日)まで応募Webフォーム条件購入不要主催：株式会社想研",
@@ -2824,6 +2892,23 @@
    "source": "懸賞ニュース",
    "link": "https://www.comforts.jp/travel/30244/",
    "link_kind": "official"
+  },
+  {
+   "title": "抽選でプレゼントJTB トラベルギフト3万円分締切1/31(日)まで応募Webフォーム条件購入不要主催：東京新聞",
+   "prize": "",
+   "closes": "2027-01-31T23:59:59+09:00",
+   "unconfirmed": "estimated",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "ジッソク SNS不要・Web応募",
+   "link": "https://jissoku.com/kensho/p/ac6471b07e1d.html",
+   "link_kind": "listing"
   },
   {
    "title": "東京産イチゴ(10名様)",
