@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "generated": "2026-12-27T08:00:37+09:00",
- "digest": "6bf936377be8a7b55be1ede1d092de7162c607f4990656bbebd150786a66cadb",
- "count": 216,
+ "generated": "2026-12-27T08:04:46+09:00",
+ "digest": "826fb0cc4ff84697a943d5b51081d06eae336c0cd1310bf983018742c0a5e70b",
+ "count": 215,
  "items": [
   {
    "title": "12/27(日)締切抽選でプレゼント加藤ローサさんサイン入りVolkswagen ピクニックバッグ締切12/27(日)まで応募Webフォーム条件購入不要主催：TOKYO FM",
@@ -2299,23 +2299,6 @@
    "link_kind": "official"
   },
   {
-   "title": "抽選でプレゼントパナソニック ヘアードライヤー ナノケア締切1/17(日)まで応募Webフォーム条件購入不要主催：株式会社フレーベル館",
-   "prize": "",
-   "closes": "2027-01-17T23:59:59+09:00",
-   "unconfirmed": "estimated",
-   "winners": null,
-   "purchase": "unknown",
-   "conditions": [
-    "unknown"
-   ],
-   "labels": [
-    "応募条件不明"
-   ],
-   "source": "ジッソク SNS不要・Web応募",
-   "link": "https://jissoku.com/kensho/p/20c0168fe913.html",
-   "link_kind": "listing"
-  },
-  {
    "title": "賞金100万円",
    "prize": "",
    "closes": "2027-01-17T23:59:59+09:00",
@@ -2896,19 +2879,19 @@
   {
    "title": "抽選でプレゼントJTB トラベルギフト3万円分締切1/31(日)まで応募Webフォーム条件購入不要主催：東京新聞",
    "prize": "",
-   "closes": "2027-01-31T23:59:59+09:00",
-   "unconfirmed": "estimated",
+   "closes": "2027-01-31T23:59:00+09:00",
+   "unconfirmed": "",
    "winners": null,
    "purchase": "unknown",
    "conditions": [
-    "unknown"
+    "quiz"
    ],
    "labels": [
-    "応募条件不明"
+    "クイズ（回答確認待ち）"
    ],
    "source": "ジッソク SNS不要・Web応募",
-   "link": "https://jissoku.com/kensho/p/ac6471b07e1d.html",
-   "link_kind": "listing"
+   "link": "https://www.tokyo-np.co.jp/koudoku/2026huyu",
+   "link_kind": "official"
   },
   {
    "title": "東京産イチゴ(10名様)",
