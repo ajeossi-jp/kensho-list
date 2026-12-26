@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "generated": "2026-12-26T00:04:16+09:00",
- "digest": "cd041e321973bf95545cabc9a9c1c5b94fb2ff8b4f7cb4b520ce66a713a8995e",
- "count": 203,
+ "generated": "2026-12-26T09:15:23+09:00",
+ "digest": "065f34300a3186de89beef59f779b7763b56d9515ac9629eb8bde51fb01f0a05",
+ "count": 204,
  "items": [
   {
    "title": "家電・スマホ12/26(土)締切1名その場で当たりが分かる（1名）Dyson Supersonic Nural Shineなど締切12/26(土)まで応募Webフォーム主催：楽天…",
@@ -1492,6 +1492,23 @@
    "source": "Cowork応募履歴",
    "link": "https://live.osie.site/column/present/yearend-2026/",
    "link_kind": "listing"
+  },
+  {
+   "title": "【応募受付中】おでんの素レシピコンテスト2026",
+   "prize": "",
+   "closes": "2027-01-06T23:59:00+09:00",
+   "unconfirmed": "",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "survey"
+   ],
+   "labels": [
+    "アンケート必須"
+   ],
+   "source": "懸賞リサーチ",
+   "link": "https://www.community.sbfoods.co.jp/announcements/exqsraohde61xznn",
+   "link_kind": "official"
   },
   {
    "title": "うす焼サラダ 5名 2027年1月6日締切",
