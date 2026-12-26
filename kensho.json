@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "generated": "2026-12-26T13:14:33+09:00",
- "digest": "be646ac274dbd76d1de42c475e390d0225e3a3e06f0b5c6acfcae96168a819df",
- "count": 208,
+ "generated": "2026-12-26T13:42:27+09:00",
+ "digest": "10976739a136f549445f9141969b8960a8118430c8b7b72882a77f7c1b2bc784",
+ "count": 211,
  "items": [
   {
    "title": "家電・スマホ12/26(土)締切1名その場で当たりが分かる（1名）Dyson Supersonic Nural Shineなど締切12/26(土)まで応募Webフォーム主催：楽天…",
@@ -1250,6 +1250,23 @@
    "source": "懸賞当確 新着プレゼント",
    "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149877",
    "link_kind": "listing"
+  },
+  {
+   "title": "RANGEMATE WIDE with STEAMERや、サラダカフェドレッシング 3本セット",
+   "prize": "",
+   "closes": "2027-01-03T23:59:59+09:00",
+   "unconfirmed": "",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "懸賞ニュース",
+   "link": "https://www.salad-cafe.com/info_0380_202612_form/",
+   "link_kind": "official"
   },
   {
    "title": "ちゅ～るクッション+いなばペットフード詰め合わせ、majicaポイント500ポイント等",
@@ -3070,6 +3087,23 @@
    "link_kind": "listing"
   },
   {
+   "title": "カタログギフト 美味百撰 亜麻や、選べる国産和牛カタログギフト 溌剌",
+   "prize": "",
+   "closes": "2027-02-21T23:59:59+09:00",
+   "unconfirmed": "",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "懸賞ニュース",
+   "link": "https://cocoromembers.jp.sharp/sic-front/static/contents/campaign/202612_423/index_39277042.html?TSI=04",
+   "link_kind": "official"
+  },
+  {
    "title": "SAPPORO 乾杯をもっとおいしく",
    "prize": "",
    "closes": "2027-02-26T23:00:00+09:00",
@@ -3528,6 +3562,23 @@
    ],
    "source": "Lucky Dip! オープン懸賞",
    "link": "https://www.takahashishoten.co.jp/techotaisyo/oubo/meigen/",
+   "link_kind": "official"
+  },
+  {
+   "title": "ストレートアイロン",
+   "prize": "",
+   "closes": "2027-04-30T23:59:59+09:00",
+   "unconfirmed": "",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "懸賞ニュース",
+   "link": "https://www.sbisec.co.jp/contents/lp/2027/cp_shufutomo_202701.html",
    "link_kind": "official"
   },
   {
