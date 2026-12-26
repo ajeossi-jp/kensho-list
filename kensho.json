@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "generated": "2026-12-26T12:15:46+09:00",
- "digest": "501cd9f6dbed51ba5fa5f1c88d30261c7e81f7d46f8ec3258ce3e1695c8d6ff3",
- "count": 205,
+ "generated": "2026-12-26T13:04:47+09:00",
+ "digest": "6062f6d573853f43247f5703f9e27806d86b26e4feaa0b92235447f82b362aaf",
+ "count": 206,
  "items": [
   {
    "title": "家電・スマホ12/26(土)締切1名その場で当たりが分かる（1名）Dyson Supersonic Nural Shineなど締切12/26(土)まで応募Webフォーム主催：楽天…",
@@ -2296,6 +2296,23 @@
    ],
    "source": "ジッソク SNS不要・Web応募",
    "link": "https://www.cemedine.co.jp/special/corp/campaign/c88.html",
+   "link_kind": "official"
+  },
+  {
+   "title": "giftee Box 最大1万円分",
+   "prize": "",
+   "closes": "2027-01-19T23:59:00+09:00",
+   "unconfirmed": "",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "懸賞ニュース",
+   "link": "https://www.sony.jp/xperia/campaign/xperialounge-2612otoshidama-cp.html",
    "link_kind": "official"
   },
   {
