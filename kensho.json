@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "generated": "2026-12-27T13:21:24+09:00",
- "digest": "90318badc784c4a0ea999f4ea1b2c905e72cdf59744596c394a92c7869ad0d2d",
- "count": 226,
+ "generated": "2026-12-27T18:39:02+09:00",
+ "digest": "ff7ce772ad70d4474bbd9d3625816248242a557348e6b703e072aba105a4074e",
+ "count": 228,
  "items": [
   {
    "title": "12/27(日)締切抽選でプレゼント加藤ローサさんサイン入りVolkswagen ピクニックバッグ締切12/27(日)まで応募Webフォーム条件購入不要主催：TOKYO FM",
@@ -1354,6 +1354,23 @@
    "link_kind": "listing"
   },
   {
+   "title": "茨城をたべよう 第626回プレゼント企画 茨城県いちご経営研究会【イチゴ】",
+   "prize": "",
+   "closes": "2027-01-03T23:59:59+09:00",
+   "unconfirmed": "start",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "Cowork応募履歴",
+   "link": "https://www.ibaraki-shokusai.net/present",
+   "link_kind": "listing"
+  },
+  {
    "title": "4K Mini LED液晶レグザ、富士フイルム instax mini Evo 2 など 17名 2027年1月4日締切",
    "prize": "",
    "closes": "2027-01-04T23:59:59+09:00",
@@ -2160,6 +2177,23 @@
    ],
    "source": "懸賞当確 おすすめ懸賞RSS",
    "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149860",
+   "link_kind": "listing"
+  },
+  {
+   "title": "キレイナビPRESS オープン記念 読者プレゼント",
+   "prize": "",
+   "closes": "2027-01-15T23:59:59+09:00",
+   "unconfirmed": "start",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "Cowork応募履歴",
+   "link": "https://press.kirei-navi.jp/open-campaign/",
    "link_kind": "listing"
   },
   {
