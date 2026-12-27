@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "generated": "2026-12-27T12:34:49+09:00",
- "digest": "9e93ccfcc15f675447a4ef06ff1e36b48d933b759b47a20518e24888be151c00",
- "count": 223,
+ "generated": "2026-12-27T13:07:58+09:00",
+ "digest": "b90872f43c7484e95097acf1b0b0a6f86c277b2d218c61c4a05d7749532a0f07",
+ "count": 225,
  "items": [
   {
    "title": "12/27(日)締切抽選でプレゼント加藤ローサさんサイン入りVolkswagen ピクニックバッグ締切12/27(日)まで応募Webフォーム条件購入不要主催：TOKYO FM",
@@ -2705,6 +2705,40 @@
    "source": "ジッソク SNS不要・Web応募",
    "link": "https://jissoku.com/kensho/p/8c2b769a9f16.html",
    "link_kind": "listing"
+  },
+  {
+   "title": "出雲神在ねぎ",
+   "prize": "",
+   "closes": "2027-01-27T23:59:59+09:00",
+   "unconfirmed": "",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "懸賞ニュース",
+   "link": "https://ja-shimane.jp/archives/6973/",
+   "link_kind": "official"
+  },
+  {
+   "title": "オムロン血圧計（10名）／減塩宿坊体験（2名）",
+   "prize": "",
+   "closes": "2027-01-29T23:59:59+09:00",
+   "unconfirmed": "",
+   "winners": null,
+   "purchase": "free",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "懸賞ニュース",
+   "link": "https://cureapp.co.jp/productsite/ht/media/genen-omikuji/",
+   "link_kind": "official"
   },
   {
    "title": "1名抽選で1名様にプレゼントザ ロイヤルパークホテル 銀座6丁目 ペア宿泊券締切1/29(金)まで応募Webフォーム条件購入不要主催：公益財団法人東京都道路整備保全公社",
