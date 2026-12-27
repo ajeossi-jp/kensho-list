@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "generated": "2026-12-27T08:09:35+09:00",
- "digest": "8fce717cc1bd59cd2790df26498339bede130e4ffdd17925fe3850cc4a9435b7",
- "count": 215,
+ "generated": "2026-12-27T11:57:59+09:00",
+ "digest": "d02b838d14808ee8e9a9459716c59e810ec71e565d8f5025cf5d282797c2659c",
+ "count": 223,
  "items": [
   {
    "title": "12/27(日)締切抽選でプレゼント加藤ローサさんサイン入りVolkswagen ピクニックバッグ締切12/27(日)まで応募Webフォーム条件購入不要主催：TOKYO FM",
@@ -1337,6 +1337,23 @@
    "link_kind": "listing"
   },
   {
+   "title": "茨城のイチゴ 3名 2027年1月3日締切",
+   "prize": "",
+   "closes": "2027-01-03T23:59:59+09:00",
+   "unconfirmed": "start",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "quiz"
+   ],
+   "labels": [
+    "クイズ（回答確認待ち）"
+   ],
+   "source": "懸賞当確 新着プレゼント",
+   "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149954",
+   "link_kind": "listing"
+  },
+  {
    "title": "4K Mini LED液晶レグザ、富士フイルム instax mini Evo 2 など 17名 2027年1月4日締切",
    "prize": "",
    "closes": "2027-01-04T23:59:59+09:00",
@@ -1472,6 +1489,23 @@
    ],
    "source": "ジッソク SNS不要・Web応募",
    "link": "https://jissoku.com/kensho/p/801512b6a368.html",
+   "link_kind": "listing"
+  },
+  {
+   "title": "JA柳川農産物加工品詰め合わせ 10名 2027年1月5日締切",
+   "prize": "",
+   "closes": "2027-01-05T23:59:59+09:00",
+   "unconfirmed": "start",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "other"
+   ],
+   "labels": [
+    "その他の応募条件あり"
+   ],
+   "source": "懸賞当確 新着プレゼント",
+   "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149944",
    "link_kind": "listing"
   },
   {
@@ -2299,6 +2333,23 @@
    "link_kind": "official"
   },
   {
+   "title": "ルーズリーフミニの豪華カスタマイズセット 20名 2027年1月17日締切",
+   "prize": "",
+   "closes": "2027-01-17T23:59:00+09:00",
+   "unconfirmed": "start",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "懸賞当確 新着プレゼント",
+   "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149945",
+   "link_kind": "listing"
+  },
+  {
    "title": "賞金100万円",
    "prize": "",
    "closes": "2027-01-17T23:59:59+09:00",
@@ -2503,6 +2554,23 @@
    "link_kind": "official"
   },
   {
+   "title": "トリあえず万全キット、おでかけバッグ、レッドの怒りんぼうメガネ、スリンキー 16名 2027年1月21日締切",
+   "prize": "",
+   "closes": "2027-01-21T23:59:59+09:00",
+   "unconfirmed": "start",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "懸賞当確 新着プレゼント",
+   "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149949",
+   "link_kind": "listing"
+  },
+  {
    "title": "60名抽選で60名様にプレゼントよつ葉の贈りもの《よつ葉のこだわりセット》 60名様締切1/23(土)まで応募Webフォーム条件購入不要主催：よつ葉乳業株式会社",
    "prize": "",
    "closes": "2027-01-23T23:59:59+09:00",
@@ -2534,6 +2602,40 @@
    ],
    "source": "ジッソク SNS不要・Web応募",
    "link": "https://jissoku.com/kensho/p/5235dba36727.html",
+   "link_kind": "listing"
+  },
+  {
+   "title": "カタラーナ4個入り 300名 2027年1月24日締切",
+   "prize": "",
+   "closes": "2027-01-24T23:59:59+09:00",
+   "unconfirmed": "start",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "懸賞当確 新着プレゼント",
+   "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149943",
+   "link_kind": "listing"
+  },
+  {
+   "title": "トマトジュース「ニシパの恋人」 15名 2027年1月24日締切",
+   "prize": "",
+   "closes": "2027-01-24T23:59:59+09:00",
+   "unconfirmed": "start",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "懸賞当確 新着プレゼント",
+   "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149942",
    "link_kind": "listing"
   },
   {
@@ -2926,6 +3028,23 @@
    "source": "Lucky Dip! オープン懸賞",
    "link": "https://www.kracie.co.jp/cm/special/",
    "link_kind": "official"
+  },
+  {
+   "title": "クラシエ商品詰め合わせ、Hareca トータルビューティセット 23名 2027年2月1日締切",
+   "prize": "",
+   "closes": "2027-02-01T14:00:00+09:00",
+   "unconfirmed": "start",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "懸賞当確 新着プレゼント",
+   "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149941",
+   "link_kind": "listing"
   },
   {
    "title": "応募者全員もらえる楽天ポイント500ポイント締切2/1(月)まで応募Webフォーム条件購入不要主催：楽天 モフログ @ke_ma_net",
@@ -3545,6 +3664,23 @@
    ],
    "source": "ジッソク 懸賞一覧・SNS",
    "link": "https://jissoku.com/kensho/p/b77197ac7330.html",
+   "link_kind": "listing"
+  },
+  {
+   "title": "VeSync「COSORI ノンフライヤー L501 Combo」、ヤーマン「ニードルヘッドスパリフト MS31N」 2名 2027年3月31日締切",
+   "prize": "",
+   "closes": "2027-03-31T23:59:59+09:00",
+   "unconfirmed": "start",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "survey"
+   ],
+   "labels": [
+    "アンケート必須"
+   ],
+   "source": "懸賞当確 新着プレゼント",
+   "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149946",
    "link_kind": "listing"
   },
   {
