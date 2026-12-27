@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "generated": "2026-12-27T13:07:58+09:00",
- "digest": "b90872f43c7484e95097acf1b0b0a6f86c277b2d218c61c4a05d7749532a0f07",
- "count": 225,
+ "generated": "2026-12-27T13:11:28+09:00",
+ "digest": "7cd823809f7b91761554ef3abf5397c4e2b38c55fbeb9d65ca36dab4a173e0bc",
+ "count": 226,
  "items": [
   {
    "title": "12/27(日)締切抽選でプレゼント加藤ローサさんサイン入りVolkswagen ピクニックバッグ締切12/27(日)まで応募Webフォーム条件購入不要主催：TOKYO FM",
@@ -3254,6 +3254,23 @@
    ],
    "source": "懸賞ニュース",
    "link": "https://nack5.biz/car-present_2027/",
+   "link_kind": "official"
+  },
+  {
+   "title": "カゴメ商品詰め合わせ・野菜生活100・トマト苗当選権利など",
+   "prize": "",
+   "closes": "2027-02-15T23:59:00+09:00",
+   "unconfirmed": "",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "懸賞ニュース",
+   "link": "https://and.kagome.co.jp/article/blog/message/139703/",
    "link_kind": "official"
   },
   {
