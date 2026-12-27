@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated": "2026-12-27T13:11:28+09:00",
- "digest": "7cd823809f7b91761554ef3abf5397c4e2b38c55fbeb9d65ca36dab4a173e0bc",
+ "generated": "2026-12-27T13:21:24+09:00",
+ "digest": "90318badc784c4a0ea999f4ea1b2c905e72cdf59744596c394a92c7869ad0d2d",
  "count": 226,
  "items": [
   {
@@ -2714,10 +2714,10 @@
    "winners": null,
    "purchase": "unknown",
    "conditions": [
-    "unknown"
+    "simple"
    ],
    "labels": [
-    "応募条件不明"
+    "単純応募"
    ],
    "source": "懸賞ニュース",
    "link": "https://ja-shimane.jp/archives/6973/",
