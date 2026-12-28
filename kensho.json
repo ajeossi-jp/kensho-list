@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "generated": "2026-12-28T00:04:07+09:00",
- "digest": "cb8bab3150025e338e5422c0f49c6006a13d035b78c7996943b3696697fc0be8",
- "count": 217,
+ "generated": "2026-12-28T09:19:47+09:00",
+ "digest": "8ab25b688b67e3f7ec54d85a261e15c00d604e9def28d64c2d8d9838d67a29ca",
+ "count": 218,
  "items": [
   {
    "title": "ユンケルオリジナルデザイン QUOカード500円 (3名様)",
@@ -138,6 +138,23 @@
    ],
    "source": "ジッソク 懸賞一覧・SNS",
    "link": "https://jissoku.com/kensho/p/9a10413a3399.html",
+   "link_kind": "listing"
+  },
+  {
+   "title": "ローソンのコーヒー無料券（11月24日〜12月28日連携分）",
+   "prize": "",
+   "closes": "2026-12-28T23:59:59+09:00",
+   "unconfirmed": "estimated",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "懸賞リサーチ",
+   "link": "https://kenshoresearch.com/campaign/109572",
    "link_kind": "listing"
   },
   {
@@ -3701,7 +3718,7 @@
    "link_kind": "official"
   },
   {
-   "title": "ブタメン",
+   "title": "ブタメンのオリジナルタオル3枚セット",
    "prize": "",
    "closes": "2027-10-31T23:59:59+09:00",
    "unconfirmed": "start",
