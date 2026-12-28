@@ -1,26 +1,9 @@
 {
  "schema": 1,
- "generated": "2026-12-28T13:31:30+09:00",
- "digest": "fc5ae324e66d07a9d55668f9463d5bd70e194810d17bb7eed369f64a892a304a",
- "count": 222,
+ "generated": "2026-12-28T17:01:44+09:00",
+ "digest": "20a171542aa61b270cc0cf65b37fa9913a3742b53a4babbe409a6547cc6b24fa",
+ "count": 221,
  "items": [
-  {
-   "title": "ユンケルオリジナルデザイン QUOカード500円 (3名様)",
-   "prize": "",
-   "closes": "2026-12-28T17:00:00+09:00",
-   "unconfirmed": "",
-   "winners": null,
-   "purchase": "free",
-   "conditions": [
-    "quiz"
-   ],
-   "labels": [
-    "クイズ（回答確認待ち）"
-   ],
-   "source": "Lucky Dip! オープン懸賞",
-   "link": "https://www.yunker.jp/quiz_cp/",
-   "link_kind": "official"
-  },
   {
    "title": "12/28(月)締切5名抽選で5名様にプレゼント[令和8年産]栃木県産無洗米 とちぎの星 5kg締切12/28(月)まで応募Webフォーム条件購入不要主催：下野新聞社",
    "prize": "",
