@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "generated": "2026-12-28T13:25:08+09:00",
- "digest": "5a848fbfa07721ba10e5ecba42c8c1eae7957263d3318fd6b058837d0af0c715",
- "count": 220,
+ "generated": "2026-12-28T13:31:30+09:00",
+ "digest": "fc5ae324e66d07a9d55668f9463d5bd70e194810d17bb7eed369f64a892a304a",
+ "count": 222,
  "items": [
   {
    "title": "ユンケルオリジナルデザイン QUOカード500円 (3名様)",
@@ -1683,6 +1683,25 @@
    "link_kind": "listing"
   },
   {
+   "title": "キッザニア入場チケット（東京・甲子園・福岡から選択）",
+   "prize": "",
+   "closes": "2027-01-11T23:59:59+09:00",
+   "unconfirmed": "",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "survey",
+    "other"
+   ],
+   "labels": [
+    "アンケート必須",
+    "その他の応募条件あり"
+   ],
+   "source": "懸賞ニュース",
+   "link": "https://online-college.kidzania.jp/portal/news/detail/59/",
+   "link_kind": "official"
+  },
+  {
    "title": "クラフトビール2本セット、SETOCHOCO 倉敷みかん など 100名 2027年1月11日締切",
    "prize": "",
    "closes": "2027-01-11T23:59:59+09:00",
@@ -2313,6 +2332,23 @@
    ],
    "source": "懸賞ニュース",
    "link": "https://www.morinaga.co.jp/sustainability/senryu-cp26/",
+   "link_kind": "official"
+  },
+  {
+   "title": "クレヨンしんちゃんグッズ、ロート商品詰め合わせ",
+   "prize": "",
+   "closes": "2027-01-18T23:59:59+09:00",
+   "unconfirmed": "",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "app_install"
+   ],
+   "labels": [
+    "アプリのインストール必須"
+   ],
+   "source": "懸賞ニュース",
+   "link": "https://www.majica-net.com/campaign/rohto11/",
    "link_kind": "official"
   },
   {
