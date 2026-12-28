@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "generated": "2026-12-29T00:04:23+09:00",
- "digest": "e93b85f02fc275942fdba5e09b3150adca011429f0f6a067cc813ce7708f4ff6",
- "count": 208,
+ "generated": "2026-12-29T08:09:12+09:00",
+ "digest": "9679deac72f4eb8b9cdc70e64d66c3950071bd76833f921cf9aec959fef61b74",
+ "count": 209,
  "items": [
   {
    "title": "QUOカードPay 1,000円分、番組関連サイン色紙・グッズ等",
@@ -2571,6 +2571,23 @@
    "source": "ジッソク 懸賞一覧・SNS",
    "link": "https://www.atpress.ne.jp/news/2535216",
    "link_kind": "official"
+  },
+  {
+   "title": "6名応募者全員もらえるALGSデザインPCケース(全員)・INZONE(抽選)締切1/31(日)まで応募Webフォーム主催：ソニー銀行 @ALGS_JP",
+   "prize": "",
+   "closes": "2027-01-31T23:59:59+09:00",
+   "unconfirmed": "estimated",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "ジッソク SNS不要・Web応募",
+   "link": "https://jissoku.com/kensho/p/1580e425a963.html",
+   "link_kind": "listing"
   },
   {
    "title": "JTBトラベルギフト3万円分や、北海道 焼鮭・いくらセット",
