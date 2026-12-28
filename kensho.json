@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "generated": "2026-12-28T09:19:47+09:00",
- "digest": "8ab25b688b67e3f7ec54d85a261e15c00d604e9def28d64c2d8d9838d67a29ca",
- "count": 218,
+ "generated": "2026-12-28T13:25:08+09:00",
+ "digest": "5a848fbfa07721ba10e5ecba42c8c1eae7957263d3318fd6b058837d0af0c715",
+ "count": 220,
  "items": [
   {
    "title": "ユンケルオリジナルデザイン QUOカード500円 (3名様)",
@@ -944,6 +944,23 @@
    "source": "ジッソク SNS不要・Web応募",
    "link": "https://jissoku.com/kensho/p/773aadb76144.html",
    "link_kind": "listing"
+  },
+  {
+   "title": "日立 ふとん乾燥機、ReFa ストレートアイロンほか",
+   "prize": "",
+   "closes": "2026-12-31T23:59:59+09:00",
+   "unconfirmed": "",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "懸賞ニュース",
+   "link": "https://www.starcat.co.jp/campaign/present/guide/2026/",
+   "link_kind": "official"
   },
   {
    "title": "雪室熟成和牛サーロイン・雪室熟成和牛・アルトバイエルン・ヨード卵・光ギフト券(全員)",
@@ -2093,6 +2110,23 @@
    "source": "懸賞当確 新着プレゼント",
    "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149921",
    "link_kind": "listing"
+  },
+  {
+   "title": "小江戸川越七福神のオリジナル手ぬぐい",
+   "prize": "",
+   "closes": "2027-01-15T23:59:59+09:00",
+   "unconfirmed": "start",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "懸賞ニュース",
+   "link": "https://kawagoe.com/7fukujin/present.html",
+   "link_kind": "official"
   },
   {
    "title": "小江戸川越七福神オリジナル手ぬぐい",
