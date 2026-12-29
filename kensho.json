@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "generated": "2026-12-29T12:44:51+09:00",
- "digest": "523e3a418248aa7be4d08538c6eaf9fdac299cd17f661270cc6077828af0ed40",
- "count": 209,
+ "generated": "2026-12-29T13:22:10+09:00",
+ "digest": "0982fc35a10b14e4ecc66551307f7358107609d0cc029646f50d198b58f6c99a",
+ "count": 210,
  "items": [
   {
    "title": "QUOカードPay 1,000円分、番組関連サイン色紙・グッズ等",
@@ -944,6 +944,23 @@
    "source": "ジッソク SNS不要・Web応募",
    "link": "https://jissoku.com/kensho/p/b4158c757bcf.html",
    "link_kind": "listing"
+  },
+  {
+   "title": "星野リゾート宿泊ギフト券10万円分ほか",
+   "prize": "",
+   "closes": "2027-01-03T23:59:59+09:00",
+   "unconfirmed": "",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "懸賞ニュース",
+   "link": "https://www.fujitv.co.jp/otoshidama2027/",
+   "link_kind": "official"
   },
   {
    "title": "茨城のイチゴ 3名 2027年1月3日締切",
