@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated": "2026-12-29T12:15:33+09:00",
- "digest": "9679deac72f4eb8b9cdc70e64d66c3950071bd76833f921cf9aec959fef61b74",
+ "generated": "2026-12-29T12:44:51+09:00",
+ "digest": "523e3a418248aa7be4d08538c6eaf9fdac299cd17f661270cc6077828af0ed40",
  "count": 209,
  "items": [
   {
@@ -2313,7 +2313,7 @@
    "labels": [
     "応募条件不明"
    ],
-   "source": "懸賞当確 新着プレゼント",
+   "source": "懸賞当確 おすすめ懸賞RSS",
    "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149943",
    "link_kind": "listing"
   },
@@ -3443,7 +3443,7 @@
    "labels": [
     "アンケート必須"
    ],
-   "source": "懸賞当確 新着プレゼント",
+   "source": "懸賞当確 おすすめ懸賞RSS",
    "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149946",
    "link_kind": "listing"
   },
