@@ -1,43 +1,9 @@
 {
  "schema": 1,
- "generated": "2026-12-30T23:03:51+09:00",
- "digest": "92f44e3de7b8ae475692caedf95f60278c5db0d1c7076ffaa66a9aa4ab24de5d",
- "count": 218,
+ "generated": "2026-12-31T00:04:00+09:00",
+ "digest": "7c708e3bdd0d93fb50cb6fc7ee2f4d6a3704449ca4b0189a54073512b9ba89ec",
+ "count": 217,
  "items": [
-  {
-   "title": "QUOカードPay 1,000円分、番組関連サイン色紙・グッズ等",
-   "prize": "",
-   "closes": "2026-12-30T23:59:00+09:00",
-   "unconfirmed": "",
-   "winners": null,
-   "purchase": "unknown",
-   "conditions": [
-    "unknown"
-   ],
-   "labels": [
-    "応募条件不明"
-   ],
-   "source": "懸賞ニュース",
-   "link": "https://www.bsfuji.tv/2026_2027/",
-   "link_kind": "official"
-  },
-  {
-   "title": "秋田みやび先生・しのとうこ先生 直筆合同サイン色紙 6名 2026年12月30日締切",
-   "prize": "",
-   "closes": "2026-12-30T23:59:00+09:00",
-   "unconfirmed": "start",
-   "winners": null,
-   "purchase": "unknown",
-   "conditions": [
-    "unknown"
-   ],
-   "labels": [
-    "応募条件不明"
-   ],
-   "source": "懸賞当確 新着プレゼント",
-   "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149847",
-   "link_kind": "listing"
-  },
   {
    "title": "JAふじ伊豆 つながるチャイムチャレンジ プレゼント",
    "prize": "イチゴ1ケース",
@@ -3667,6 +3633,23 @@
    "source": "AI調査",
    "link": "https://lifescience.toyobo.co.jp/user_data/pdf/2026WinterCampaign.pdf",
    "link_kind": "listing"
+  },
+  {
+   "title": "5名抽選で5名様にプレゼント腸内環境検査キット「マイキンソー」締切4/30(金)まで応募Webフォーム条件購入不要主催：株式会社メタボリック",
+   "prize": "",
+   "closes": "2027-04-30T23:59:59+09:00",
+   "unconfirmed": "estimated",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "survey"
+   ],
+   "labels": [
+    "アンケート必須"
+   ],
+   "source": "ジッソク SNS不要・Web応募",
+   "link": "https://www.mdc.co.jp/campaign/mykinso_2025/",
+   "link_kind": "official"
   },
   {
    "title": "【名言】名言大賞：賞金100万円(1点)20万円(3点)10万円(数点)",
