@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "generated": "2026-12-30T08:21:00+09:00",
- "digest": "ac61d6ae0c2eb684045a7c763a1c0fa3bd639870516e4accc4a50252f2d3ecc6",
- "count": 215,
+ "generated": "2026-12-30T09:29:26+09:00",
+ "digest": "11807f913eb9cad0a855453afcb4ea2da768be8ec9a4f77c49562ef0f3cc4fec",
+ "count": 216,
  "items": [
   {
    "title": "QUOカードPay 1,000円分、番組関連サイン色紙・グッズ等",
@@ -2216,6 +2216,23 @@
    "link_kind": "official"
   },
   {
+   "title": "ローソンのコーヒー無料券（12月29日〜1月18日連携分）",
+   "prize": "",
+   "closes": "2027-01-18T23:59:59+09:00",
+   "unconfirmed": "estimated",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "懸賞リサーチ",
+   "link": "https://kenshoresearch.com/campaign/109813",
+   "link_kind": "listing"
+  },
+  {
    "title": "食べ物・飲み物500名抽選で500名様にプレゼント純金キャップ付きセメダインＣ締切1/18(月)まで応募Webフォーム条件購入不要主催：セメダイン株式会社",
    "prize": "",
    "closes": "2027-01-18T23:59:59+09:00",
@@ -3157,7 +3174,7 @@
    "link_kind": "official"
   },
   {
-   "title": "SAPPORO 乾杯をもっとおいしく",
+   "title": "Amazon限定 黒ラベル JRA有馬記念缶オリジナルグッズが当たるキャンペーン",
    "prize": "",
    "closes": "2027-02-26T23:00:00+09:00",
    "unconfirmed": "",
@@ -3240,23 +3257,6 @@
    "source": "懸賞当確 おすすめ懸賞RSS",
    "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149794",
    "link_kind": "listing"
-  },
-  {
-   "title": "SAPPORO 乾杯をもっとおいしく",
-   "prize": "",
-   "closes": "2027-02-28T23:59:59+09:00",
-   "unconfirmed": "",
-   "winners": null,
-   "purchase": "unknown",
-   "conditions": [
-    "other"
-   ],
-   "labels": [
-    "その他の応募条件あり"
-   ],
-   "source": "懸賞リサーチ",
-   "link": "https://www.sapporobeer.jp/campaign/beer/20261201/",
-   "link_kind": "official"
   },
   {
    "title": "ギフト券・ポイント30名抽選で30名様にプレゼント電子ギフト500円分締切2/28(日)まで応募Webフォーム条件購入不要主催：TOTO株式会社、DAIKEN株式会社、YKK A…",
@@ -3359,6 +3359,23 @@
    "source": "ジッソク 懸賞一覧・SNS",
    "link": "https://jissoku.com/kensho/p/c2722fab8e57.html",
    "link_kind": "listing"
+  },
+  {
+   "title": "第103回箱根駅伝缶のメモリアルセット",
+   "prize": "",
+   "closes": "2027-02-28T23:59:59+09:00",
+   "unconfirmed": "",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "other"
+   ],
+   "labels": [
+    "その他の応募条件あり"
+   ],
+   "source": "懸賞リサーチ",
+   "link": "https://www.sapporobeer.jp/campaign/beer/20261201/",
+   "link_kind": "official"
   },
   {
    "title": "抽選でプレゼント優勝者に1,000万円締切3/1(月)まで応募Webフォーム条件購入不要主催：ABCテレビ",
