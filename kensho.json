@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "generated": "2026-12-30T09:29:26+09:00",
- "digest": "11807f913eb9cad0a855453afcb4ea2da768be8ec9a4f77c49562ef0f3cc4fec",
- "count": 216,
+ "generated": "2026-12-30T13:59:43+09:00",
+ "digest": "c7d78f654c52c8cc4c4cdd2c45aa97cfce1a408d21f83caf0aee7d11f8842bfb",
+ "count": 219,
  "items": [
   {
    "title": "QUOカードPay 1,000円分、番組関連サイン色紙・グッズ等",
@@ -2369,6 +2369,23 @@
    "link_kind": "official"
   },
   {
+   "title": "DOPE＆DRAKKAR「パイソンシェルウォレット 1名 2027年1月21日締切",
+   "prize": "",
+   "closes": "2027-01-21T23:59:59+09:00",
+   "unconfirmed": "start",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "懸賞当確 新着プレゼント",
+   "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149959",
+   "link_kind": "listing"
+  },
+  {
    "title": "トリあえず万全キット、おでかけバッグ、レッドの怒りんぼうメガネ、スリンキー 16名 2027年1月21日締切",
    "prize": "",
    "closes": "2027-01-21T23:59:59+09:00",
@@ -2434,6 +2451,23 @@
    ],
    "source": "懸賞当確 おすすめ懸賞RSS",
    "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149943",
+   "link_kind": "listing"
+  },
+  {
+   "title": "サッソアッローロ・オーロ 1名 2027年1月24日締切",
+   "prize": "",
+   "closes": "2027-01-24T23:59:00+09:00",
+   "unconfirmed": "start",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "懸賞当確 新着プレゼント",
+   "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149966",
    "link_kind": "listing"
   },
   {
@@ -2825,6 +2859,23 @@
    ],
    "source": "ジッソク SNS不要・Web応募",
    "link": "https://jissoku.com/kensho/p/9a50b243b269.html",
+   "link_kind": "listing"
+  },
+  {
+   "title": "ワイヤレスヘッドホン、5枚乾燥できるコンパクト衣類乾燥機、エバークック フライパン など 130名 2027年1月31日締切",
+   "prize": "",
+   "closes": "2027-01-31T23:59:59+09:00",
+   "unconfirmed": "start",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "懸賞当確 新着プレゼント",
+   "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149963",
    "link_kind": "listing"
   },
   {
