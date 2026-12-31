@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "generated": "2027-01-01T08:09:03+09:00",
- "digest": "a3ce3f5dc55d80f3773131e5aa7355c2ab57f34141b6ad904c13bc09fc9737e2",
+ "generated": "2027-01-01T08:24:12+09:00",
+ "digest": "cf7246a8db6760a87abd1cc1ac2e6b91841c768e331de8ed7cfdabc41b22f92f",
  "count": 179,
  "items": [
   {
-   "title": "その他3名抽選で3名様にプレゼントCha＆の「ダージリン」と「アールグレイ」のセット締切1/1(金)まで応募Webフォーム条件購入不要主催：元気ママ応援プロジェクト",
+   "title": "その他1/1(金)締切3名抽選で3名様にプレゼントCha＆の「ダージリン」と「アールグレイ」のセット締切1/1(金)まで応募Webフォーム条件購入不要主催：元気ママ応援プロジェクト",
    "prize": "",
    "closes": "2027-01-01T23:59:59+09:00",
    "unconfirmed": "estimated",
@@ -51,7 +51,7 @@
    "labels": [
     "応募条件不明"
    ],
-   "source": "ジッソク 懸賞一覧・SNS",
+   "source": "ジッソク SNS不要・Web応募",
    "link": "https://jissoku.com/kensho/p/c51cc5227cbe.html",
    "link_kind": "listing"
   },
@@ -308,7 +308,7 @@
    "labels": [
     "応募条件不明"
    ],
-   "source": "ジッソク 懸賞一覧・SNS",
+   "source": "ジッソク SNS不要・Web応募",
    "link": "https://jissoku.com/kensho/p/69c6ab17d95d.html",
    "link_kind": "listing"
   },
@@ -359,7 +359,7 @@
    "labels": [
     "応募条件不明"
    ],
-   "source": "ジッソク 懸賞一覧・SNS",
+   "source": "ジッソク SNS不要・Web応募",
    "link": "https://jissoku.com/kensho/p/801512b6a368.html",
    "link_kind": "listing"
   },
@@ -635,7 +635,7 @@
    "labels": [
     "応募条件不明"
    ],
-   "source": "ジッソク 懸賞一覧・SNS",
+   "source": "ジッソク SNS不要・Web応募",
    "link": "https://sakata-tsushin.com/present/detail_11/",
    "link_kind": "official"
   },
@@ -686,7 +686,7 @@
    "labels": [
     "商品購入必須"
    ],
-   "source": "ジッソク 懸賞一覧・SNS",
+   "source": "ジッソク SNS不要・Web応募",
    "link": "https://www.vap.co.jp/anpan/campaign/",
    "link_kind": "official"
   },
@@ -1083,7 +1083,7 @@
    "labels": [
     "応募条件不明"
    ],
-   "source": "ジッソク 懸賞一覧・SNS",
+   "source": "ジッソク SNS不要・Web応募",
    "link": "https://www.okashi-navi.com/quiz2026/",
    "link_kind": "official"
   },
