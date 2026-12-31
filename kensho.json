@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "generated": "2026-12-31T09:39:13+09:00",
- "digest": "7ab64b2e5e7a1831498b8aafe40eee59ae6484412e84737269e3177228c2668e",
- "count": 218,
+ "generated": "2026-12-31T14:12:17+09:00",
+ "digest": "5fded79ccd07765dcaa868bc632b97bf71cd7dca47feab65b737a5d253e5e577",
+ "count": 220,
  "items": [
   {
    "title": "JAふじ伊豆 つながるチャイムチャレンジ プレゼント",
@@ -1479,6 +1479,23 @@
    "link_kind": "listing"
   },
   {
+   "title": "アンパンマン DVDセット",
+   "prize": "",
+   "closes": "2027-01-11T23:59:00+09:00",
+   "unconfirmed": "start",
+   "winners": null,
+   "purchase": "required",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "懸賞ニュース",
+   "link": "https://www.vap.co.jp/anpan/campaign/",
+   "link_kind": "official"
+  },
+  {
    "title": "カンロ商品詰め合わせセット 10名 2027年1月11日締切",
    "prize": "",
    "closes": "2027-01-11T23:59:59+09:00",
@@ -1564,6 +1581,23 @@
    "source": "ジッソク 懸賞一覧・SNS",
    "link": "https://jissoku.com/kensho/p/a7fe2f65ae9c.html",
    "link_kind": "listing"
+  },
+  {
+   "title": "現金・4万円相当のカタログギ...",
+   "prize": "",
+   "closes": "2027-01-11T23:59:59+09:00",
+   "unconfirmed": "",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "懸賞ニュース",
+   "link": "https://www.jibunbank.co.jp/campaign/2026/20261215_boatrace/",
+   "link_kind": "official"
   },
   {
    "title": "銀のバナメイ、良品のバナメイ 20名 2027年1月11日締切",
