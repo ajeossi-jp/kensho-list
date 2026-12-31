@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "generated": "2026-12-31T14:17:23+09:00",
- "digest": "ac186093b59588edaae190aeb4e2c8276a0804e5db90140bb5092dadb849abaa",
- "count": 222,
+ "generated": "2026-12-31T17:05:01+09:00",
+ "digest": "6a6a04ee42ac09ea63c5ff373259c367d393ec73da7a0d7157a04b591e7e2a8e",
+ "count": 220,
  "items": [
   {
    "title": "JAふじ伊豆 つながるチャイムチャレンジ プレゼント",
@@ -298,23 +298,6 @@
    "link_kind": "listing"
   },
   {
-   "title": "12/31(木)締切抽選でプレゼント静岡県産マスクメロン「クラウンメロン」 2玉化粧箱入 ほか締切12/31(木)まで応募Webフォーム条件購入不要主催：JA共済",
-   "prize": "",
-   "closes": "2026-12-31T17:00:00+09:00",
-   "unconfirmed": "",
-   "winners": null,
-   "purchase": "unknown",
-   "conditions": [
-    "unknown"
-   ],
-   "labels": [
-    "応募条件不明"
-   ],
-   "source": "ジッソク SNS不要・Web応募",
-   "link": "https://social.ja-kyosai.or.jp/qa-cp/",
-   "link_kind": "official"
-  },
-  {
    "title": "8x4デオドラントパテ 2026年12月31日締切",
    "prize": "",
    "closes": "2026-12-31T23:59:59+09:00",
@@ -329,23 +312,6 @@
    ],
    "source": "懸賞当確 おすすめ懸賞RSS",
    "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149780",
-   "link_kind": "listing"
-  },
-  {
-   "title": "JA共済 おいしく食べて、農業応援！食の実りプレゼントキャンペーン",
-   "prize": "",
-   "closes": "2026-12-31T17:00:00+09:00",
-   "unconfirmed": "",
-   "winners": null,
-   "purchase": "unknown",
-   "conditions": [
-    "unknown"
-   ],
-   "labels": [
-    "応募条件不明"
-   ],
-   "source": "AI調査",
-   "link": "https://social.ja-kyosai.or.jp/qa-cp/",
    "link_kind": "listing"
   },
   {
