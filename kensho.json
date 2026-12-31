@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "generated": "2026-12-31T08:19:00+09:00",
- "digest": "7c708e3bdd0d93fb50cb6fc7ee2f4d6a3704449ca4b0189a54073512b9ba89ec",
- "count": 217,
+ "generated": "2026-12-31T09:39:13+09:00",
+ "digest": "7ab64b2e5e7a1831498b8aafe40eee59ae6484412e84737269e3177228c2668e",
+ "count": 218,
  "items": [
   {
    "title": "JAふじ伊豆 つながるチャイムチャレンジ プレゼント",
@@ -1236,6 +1236,23 @@
    ],
    "source": "Cowork応募履歴",
    "link": "https://live.osie.site/column/present/yearend-2026/",
+   "link_kind": "listing"
+  },
+  {
+   "title": "Pimax × Paper_Tracker 公式コラボ！高性能フェイストラッカーが抽選で1名様に当たるXプレゼントキャンペーンを開催（12/29～1/6）",
+   "prize": "",
+   "closes": "2027-01-06T23:59:59+09:00",
+   "unconfirmed": "estimated",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "とれまがニュース プレゼント・キャンペーンRSS",
+   "link": "https://news.toremaga.com/computer/ai/4435300.html",
    "link_kind": "listing"
   },
   {
