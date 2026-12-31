@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "generated": "2026-12-31T14:12:17+09:00",
- "digest": "5fded79ccd07765dcaa868bc632b97bf71cd7dca47feab65b737a5d253e5e577",
- "count": 220,
+ "generated": "2026-12-31T14:17:23+09:00",
+ "digest": "ac186093b59588edaae190aeb4e2c8276a0804e5db90140bb5092dadb849abaa",
+ "count": 222,
  "items": [
   {
    "title": "JAふじ伊豆 つながるチャイムチャレンジ プレゼント",
@@ -3310,6 +3310,23 @@
    "link_kind": "listing"
   },
   {
+   "title": "SUBARU新車購入クーポン50万円分",
+   "prize": "",
+   "closes": "2027-02-28T23:59:00+09:00",
+   "unconfirmed": "",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "懸賞ニュース",
+   "link": "https://www.subaru.jp/campaign/kounyushikin/",
+   "link_kind": "official"
+  },
+  {
    "title": "ギフト券・ポイント30名抽選で30名様にプレゼント電子ギフト500円分締切2/28(日)まで応募Webフォーム条件購入不要主催：TOTO株式会社、DAIKEN株式会社、YKK A…",
    "prize": "",
    "closes": "2027-02-28T23:59:59+09:00",
@@ -3531,6 +3548,23 @@
    "source": "懸賞当確 おすすめ懸賞RSS",
    "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149917",
    "link_kind": "listing"
+  },
+  {
+   "title": "DHC ディープクレンジングオイルブーストケア",
+   "prize": "",
+   "closes": "2027-03-24T23:59:59+09:00",
+   "unconfirmed": "",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "懸賞ニュース",
+   "link": "https://cosmerepo.jp/brand/campaign-detail/20/517",
+   "link_kind": "official"
   },
   {
    "title": "1名抽選で1名様にプレゼントヒルトン·オナーズ100万ポイント締切3/31(水)まで応募Webフォーム条件購入不要主催：Hilton Grand Vacations Japan …",
