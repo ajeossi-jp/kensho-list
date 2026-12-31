@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "generated": "2027-01-01T00:03:57+09:00",
- "digest": "8cfab12b3b91cae02352fb16c7a448d779d19926521f1215a0f36326cbe6bdf1",
- "count": 178,
+ "generated": "2027-01-01T08:09:03+09:00",
+ "digest": "a3ce3f5dc55d80f3773131e5aa7355c2ab57f34141b6ad904c13bc09fc9737e2",
+ "count": 179,
  "items": [
   {
    "title": "その他3名抽選で3名様にプレゼントCha＆の「ダージリン」と「アールグレイ」のセット締切1/1(金)まで応募Webフォーム条件購入不要主催：元気ママ応援プロジェクト",
@@ -51,7 +51,7 @@
    "labels": [
     "応募条件不明"
    ],
-   "source": "ジッソク SNS不要・Web応募",
+   "source": "ジッソク 懸賞一覧・SNS",
    "link": "https://jissoku.com/kensho/p/c51cc5227cbe.html",
    "link_kind": "listing"
   },
@@ -296,6 +296,23 @@
    "link_kind": "listing"
   },
   {
+   "title": "食べ物・飲み物30名抽選で30名様にプレゼント冷凍食品3種 各1袋締切1/4(月)まで応募Webフォーム・アンケート主催：ニチレイフーズ @4vmvd",
+   "prize": "",
+   "closes": "2027-01-04T23:59:59+09:00",
+   "unconfirmed": "estimated",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "ジッソク 懸賞一覧・SNS",
+   "link": "https://jissoku.com/kensho/p/69c6ab17d95d.html",
+   "link_kind": "listing"
+  },
+  {
    "title": "モランボンのすき焼のたれ、スープでしゃぶしゃぶとつけだれのセット（計4商品）(100名様)",
    "prize": "すき焼のたれ・スープでしゃぶしゃぶ・しゃぶしゃぶのつけだれ2種",
    "closes": "2027-01-05T23:59:59+09:00",
@@ -342,7 +359,7 @@
    "labels": [
     "応募条件不明"
    ],
-   "source": "ジッソク SNS不要・Web応募",
+   "source": "ジッソク 懸賞一覧・SNS",
    "link": "https://jissoku.com/kensho/p/801512b6a368.html",
    "link_kind": "listing"
   },
@@ -618,7 +635,7 @@
    "labels": [
     "応募条件不明"
    ],
-   "source": "ジッソク SNS不要・Web応募",
+   "source": "ジッソク 懸賞一覧・SNS",
    "link": "https://sakata-tsushin.com/present/detail_11/",
    "link_kind": "official"
   },
@@ -669,7 +686,7 @@
    "labels": [
     "商品購入必須"
    ],
-   "source": "ジッソク SNS不要・Web応募",
+   "source": "ジッソク 懸賞一覧・SNS",
    "link": "https://www.vap.co.jp/anpan/campaign/",
    "link_kind": "official"
   },
@@ -1066,7 +1083,7 @@
    "labels": [
     "応募条件不明"
    ],
-   "source": "ジッソク SNS不要・Web応募",
+   "source": "ジッソク 懸賞一覧・SNS",
    "link": "https://www.okashi-navi.com/quiz2026/",
    "link_kind": "official"
   },
