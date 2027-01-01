@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "generated": "2027-01-01T08:24:12+09:00",
- "digest": "cf7246a8db6760a87abd1cc1ac2e6b91841c768e331de8ed7cfdabc41b22f92f",
- "count": 179,
+ "generated": "2027-01-01T14:23:24+09:00",
+ "digest": "89d0f96ab1d4099e66edd72564c2d5da63ec61e5a00a3565bbb807ac131214c4",
+ "count": 180,
  "items": [
   {
    "title": "その他1/1(金)締切3名抽選で3名様にプレゼントCha＆の「ダージリン」と「アールグレイ」のセット締切1/1(金)まで応募Webフォーム条件購入不要主催：元気ママ応援プロジェクト",
@@ -242,6 +242,23 @@
    ],
    "source": "懸賞ニュース",
    "link": "https://www.tvguide.or.jp/news/bigp2027/",
+   "link_kind": "official"
+  },
+  {
+   "title": "giftee Box 500円相当",
+   "prize": "",
+   "closes": "2027-01-04T23:59:00+09:00",
+   "unconfirmed": "",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "懸賞ニュース",
+   "link": "https://www.moratame.net/present/detail_dh.php?rand=96b338",
    "link_kind": "official"
   },
   {
