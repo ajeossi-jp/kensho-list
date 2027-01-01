@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "generated": "2027-01-02T08:14:48+09:00",
- "digest": "2df9ab1d94c1020feec168a608d2e68279944367466ab9aaa952b49e34ee32d4",
- "count": 185,
+ "generated": "2027-01-02T08:29:29+09:00",
+ "digest": "0d51993ba04215c58d91889d1e928fbc37b3ef25ef004cb4268a01225c9157c0",
+ "count": 190,
  "items": [
   {
    "title": "1/2(土)締切1名抽選で1名様にプレゼントFrancfrancタオルギフト4個セット締切1/2(土)まで応募アプリ条件購入不要主催：あたルマ @ataruma_app",
@@ -51,7 +51,7 @@
    "labels": [
     "応募条件不明"
    ],
-   "source": "ジッソク 懸賞一覧・SNS",
+   "source": "ジッソク SNS不要・Web応募",
    "link": "https://jissoku.com/kensho/p/b22062348a6f.html",
    "link_kind": "listing"
   },
@@ -68,7 +68,7 @@
    "labels": [
     "応募条件不明"
    ],
-   "source": "ジッソク 懸賞一覧・SNS",
+   "source": "ジッソク SNS不要・Web応募",
    "link": "https://jissoku.com/kensho/p/c51cc5227cbe.html",
    "link_kind": "listing"
   },
@@ -204,7 +204,7 @@
    "labels": [
     "その他の応募条件あり"
    ],
-   "source": "ジッソク 懸賞一覧・SNS",
+   "source": "ジッソク SNS不要・Web応募",
    "link": "https://jissoku.com/kensho/p/b4158c757bcf.html",
    "link_kind": "listing"
   },
@@ -410,7 +410,7 @@
    "labels": [
     "応募条件不明"
    ],
-   "source": "ジッソク 懸賞一覧・SNS",
+   "source": "ジッソク SNS不要・Web応募",
    "link": "https://jissoku.com/kensho/p/69c6ab17d95d.html",
    "link_kind": "listing"
   },
@@ -461,7 +461,7 @@
    "labels": [
     "応募条件不明"
    ],
-   "source": "ジッソク 懸賞一覧・SNS",
+   "source": "ジッソク SNS不要・Web応募",
    "link": "https://jissoku.com/kensho/p/801512b6a368.html",
    "link_kind": "listing"
   },
@@ -551,6 +551,23 @@
    "source": "ジッソク SNS不要・Web応募",
    "link": "https://www.jalbrand.co.jp/skyward202612/",
    "link_kind": "official"
+  },
+  {
+   "title": "日用品・雑貨抽選でプレゼント非売品パーカー等締切1/5(火)まで応募Webフォーム条件購入不要主催：フロム・ソフトウェア @4vmvd",
+   "prize": "",
+   "closes": "2027-01-05T23:59:59+09:00",
+   "unconfirmed": "estimated",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "ジッソク SNS不要・Web応募",
+   "link": "https://jissoku.com/kensho/p/4f483830fe0c.html",
+   "link_kind": "listing"
   },
   {
    "title": "LIVE GUIDE 年末年始プレゼントキャンペーン",
@@ -737,7 +754,7 @@
    "labels": [
     "応募条件不明"
    ],
-   "source": "ジッソク 懸賞一覧・SNS",
+   "source": "ジッソク SNS不要・Web応募",
    "link": "https://sakata-tsushin.com/present/detail_11/",
    "link_kind": "official"
   },
@@ -788,7 +805,7 @@
    "labels": [
     "商品購入必須"
    ],
-   "source": "ジッソク 懸賞一覧・SNS",
+   "source": "ジッソク SNS不要・Web応募",
    "link": "https://www.vap.co.jp/anpan/campaign/",
    "link_kind": "official"
   },
@@ -807,6 +824,23 @@
    ],
    "source": "ジッソク 懸賞一覧・SNS",
    "link": "https://jissoku.com/kensho/p/76338b86315f.html",
+   "link_kind": "listing"
+  },
+  {
+   "title": "その他抽選でプレゼント正夢袋(全14コースの体験・賞品)締切1/11(月)まで応募Webフォーム条件購入不要主催：イオンモール @CInVEAblp138723",
+   "prize": "",
+   "closes": "2027-01-11T23:59:59+09:00",
+   "unconfirmed": "estimated",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "ジッソク SNS不要・Web応募",
+   "link": "https://jissoku.com/kensho/p/b984ae7c7c14.html",
    "link_kind": "listing"
   },
   {
@@ -1185,7 +1219,7 @@
    "labels": [
     "応募条件不明"
    ],
-   "source": "ジッソク 懸賞一覧・SNS",
+   "source": "ジッソク SNS不要・Web応募",
    "link": "https://www.okashi-navi.com/quiz2026/",
    "link_kind": "official"
   },
@@ -1389,7 +1423,7 @@
    "labels": [
     "応募条件不明"
    ],
-   "source": "ジッソク 懸賞一覧・SNS",
+   "source": "ジッソク SNS不要・Web応募",
    "link": "https://www.nagano-niigata-kinokorecipe.com/",
    "link_kind": "official"
   },
@@ -1576,7 +1610,7 @@
    "labels": [
     "応募条件不明"
    ],
-   "source": "ジッソク 懸賞一覧・SNS",
+   "source": "ジッソク SNS不要・Web応募",
    "link": "https://www.cemedine.co.jp/special/corp/campaign/c88.html",
    "link_kind": "official"
   },
@@ -1870,6 +1904,40 @@
    "link_kind": "official"
   },
   {
+   "title": "ギフト券・ポイント20名抽選で20名様にプレゼントQUOカード1,000円分締切1/25(月)まで応募Webフォーム条件購入不要主催：ですのべっち @sora_toki_towa",
+   "prize": "",
+   "closes": "2027-01-25T23:59:59+09:00",
+   "unconfirmed": "estimated",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "ジッソク SNS不要・Web応募",
+   "link": "https://jissoku.com/kensho/p/9052b4873d58.html",
+   "link_kind": "listing"
+  },
+  {
+   "title": "ギフト券・ポイント20名抽選で20名様にプレゼントQUOカード1,000円分締切1/25(月)まで応募Webフォーム条件購入不要主催：よしもと @yoshimotoHaruto",
+   "prize": "",
+   "closes": "2027-01-25T23:59:59+09:00",
+   "unconfirmed": "estimated",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "ジッソク SNS不要・Web応募",
+   "link": "https://jissoku.com/kensho/p/fc9fa9bf7a47.html",
+   "link_kind": "listing"
+  },
+  {
    "title": "抽選でプレゼント賞金10万円＋ 佐久間氏と行く 推し街ロケ 動画制作・出演締切1/25(月)まで応募Webフォーム条件購入不要主催：株式会社いえらぶGROUP",
    "prize": "",
    "closes": "2027-01-25T23:59:59+09:00",
@@ -2069,7 +2137,7 @@
    "labels": [
     "応募条件不明"
    ],
-   "source": "ジッソク 懸賞一覧・SNS",
+   "source": "ジッソク SNS不要・Web応募",
    "link": "https://jissoku.com/kensho/p/1580e425a963.html",
    "link_kind": "listing"
   },
@@ -2157,6 +2225,23 @@
    "source": "ジッソク SNS不要・Web応募",
    "link": "https://www.pref.nagasaki.jp/doc/56264.html",
    "link_kind": "official"
+  },
+  {
+   "title": "ギフト券・ポイント115名抽選で115名様にプレゼントAmazonギフトカード1,000円分・CG専門書籍締切1/31(日)まで応募Webフォーム・アンケート条件購入不要主催：C…",
+   "prize": "",
+   "closes": "2027-01-31T23:59:59+09:00",
+   "unconfirmed": "estimated",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "ジッソク SNS不要・Web応募",
+   "link": "https://jissoku.com/kensho/p/9d0c350be06a.html",
+   "link_kind": "listing"
   },
   {
    "title": "ノートパソコン・電動アシスト自転車・液晶テレビ・JCBギフトカード・松阪牛など",
