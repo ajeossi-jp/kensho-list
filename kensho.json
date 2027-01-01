@@ -1,11 +1,45 @@
 {
  "schema": 1,
- "generated": "2027-01-02T00:03:59+09:00",
- "digest": "4671f518cfeab240cc268d238ab395063d79533694dc02999cc1b2f67bda206f",
- "count": 179,
+ "generated": "2027-01-02T08:14:48+09:00",
+ "digest": "2df9ab1d94c1020feec168a608d2e68279944367466ab9aaa952b49e34ee32d4",
+ "count": 185,
  "items": [
   {
-   "title": "2名抽選で2名様にプレゼントホテルエピナール那須1泊2食付ペア平日宿泊券締切1/3(日)まで応募Webフォーム条件購入不要主催：ホテルエピナール那須",
+   "title": "1/2(土)締切1名抽選で1名様にプレゼントFrancfrancタオルギフト4個セット締切1/2(土)まで応募アプリ条件購入不要主催：あたルマ @ataruma_app",
+   "prize": "",
+   "closes": "2027-01-02T23:59:59+09:00",
+   "unconfirmed": "estimated",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "ジッソク 懸賞一覧・SNS",
+   "link": "https://jissoku.com/kensho/p/e4531b7fc4a1.html",
+   "link_kind": "listing"
+  },
+  {
+   "title": "ギフト券・ポイント1/2(土)締切抽選でプレゼント総額100万円相当のコイン山分け締切1/2(土)まで応募その他条件購入不要主催：ミラポイ @mirapoiofficial",
+   "prize": "",
+   "closes": "2027-01-02T23:59:59+09:00",
+   "unconfirmed": "estimated",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "ジッソク 懸賞一覧・SNS",
+   "link": "https://jissoku.com/kensho/p/6d1e62f5ee72.html",
+   "link_kind": "listing"
+  },
+  {
+   "title": "1/3(日)締切2名抽選で2名様にプレゼントホテルエピナール那須1泊2食付ペア平日宿泊券締切1/3(日)まで応募Webフォーム条件購入不要主催：ホテルエピナール那須",
    "prize": "",
    "closes": "2027-01-03T23:59:59+09:00",
    "unconfirmed": "estimated",
@@ -17,12 +51,12 @@
    "labels": [
     "応募条件不明"
    ],
-   "source": "ジッソク SNS不要・Web応募",
+   "source": "ジッソク 懸賞一覧・SNS",
    "link": "https://jissoku.com/kensho/p/b22062348a6f.html",
    "link_kind": "listing"
   },
   {
-   "title": "5名抽選で5名様にプレゼントNEKO LAB「猫クッキー缶 大缶 ホワイト」クッキー9種＋金平糖締切1/3(日)まで応募Webフォーム条件購入不要主催：株式会社JAFメディアワー…",
+   "title": "1/3(日)締切5名抽選で5名様にプレゼントNEKO LAB「猫クッキー缶 大缶 ホワイト」クッキー9種＋金平糖締切1/3(日)まで応募Webフォーム条件購入不要主催：株式会社J…",
    "prize": "",
    "closes": "2027-01-03T23:59:59+09:00",
    "unconfirmed": "estimated",
@@ -34,8 +68,59 @@
    "labels": [
     "応募条件不明"
    ],
-   "source": "ジッソク SNS不要・Web応募",
+   "source": "ジッソク 懸賞一覧・SNS",
    "link": "https://jissoku.com/kensho/p/c51cc5227cbe.html",
+   "link_kind": "listing"
+  },
+  {
+   "title": "1/3(日)締切610名その場で当たりが分かる（610名）最大50,000ポイント(旅行代金用)締切1/3(日)まで応募店頭主催：JTB @AtaglaTravel",
+   "prize": "",
+   "closes": "2027-01-03T23:59:59+09:00",
+   "unconfirmed": "estimated",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "other"
+   ],
+   "labels": [
+    "その他の応募条件あり"
+   ],
+   "source": "ジッソク 懸賞一覧・SNS",
+   "link": "https://jissoku.com/kensho/p/5c1bae2f0777.html",
+   "link_kind": "listing"
+  },
+  {
+   "title": "1/3(日)締切610名その場で当たりが分かる（610名）最大50,000ポイント締切1/3(日)まで応募店頭主催：JTB @AtaglaTravel",
+   "prize": "",
+   "closes": "2027-01-03T23:59:59+09:00",
+   "unconfirmed": "estimated",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "other"
+   ],
+   "labels": [
+    "その他の応募条件あり"
+   ],
+   "source": "ジッソク 懸賞一覧・SNS",
+   "link": "https://jissoku.com/kensho/p/d9631723e8f8.html",
+   "link_kind": "listing"
+  },
+  {
+   "title": "1/3(日)締切その場で当たりが分かる現金15,000円・値引き締切1/3(日)まで応募アプリ条件購入不要主催：セブン-イレブン @akipon229",
+   "prize": "",
+   "closes": "2027-01-03T23:59:59+09:00",
+   "unconfirmed": "estimated",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "ジッソク 懸賞一覧・SNS",
+   "link": "https://jissoku.com/kensho/p/6fd66593b28a.html",
    "link_kind": "listing"
   },
   {
@@ -107,7 +192,7 @@
    "link_kind": "official"
   },
   {
-   "title": "旅行・レジャー抽選でプレゼントセブパシフィック航空 セントレアーセブ ペア往復航空券ペア ほか締切1/3(日)まで応募Webフォーム条件購入不要主催：中部国際空港 セントレア",
+   "title": "旅行・レジャー1/3(日)締切抽選でプレゼントセブパシフィック航空 セントレアーセブ ペア往復航空券ペア ほか締切1/3(日)まで応募Webフォーム条件購入不要主催：中部国際空港…",
    "prize": "",
    "closes": "2027-01-03T23:59:59+09:00",
    "unconfirmed": "estimated",
@@ -119,8 +204,25 @@
    "labels": [
     "その他の応募条件あり"
    ],
-   "source": "ジッソク SNS不要・Web応募",
+   "source": "ジッソク 懸賞一覧・SNS",
    "link": "https://jissoku.com/kensho/p/b4158c757bcf.html",
+   "link_kind": "listing"
+  },
+  {
+   "title": "日用品・雑貨1/3(日)締切その場で当たりが分かるカーケア用品3点セット締切1/3(日)まで主催：プロスタッフ @car_present",
+   "prize": "",
+   "closes": "2027-01-03T23:59:59+09:00",
+   "unconfirmed": "estimated",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "ジッソク 懸賞一覧・SNS",
+   "link": "https://jissoku.com/kensho/p/ed2522ce5e26.html",
    "link_kind": "listing"
   },
   {
@@ -308,7 +410,7 @@
    "labels": [
     "応募条件不明"
    ],
-   "source": "ジッソク SNS不要・Web応募",
+   "source": "ジッソク 懸賞一覧・SNS",
    "link": "https://jissoku.com/kensho/p/69c6ab17d95d.html",
    "link_kind": "listing"
   },
@@ -359,7 +461,7 @@
    "labels": [
     "応募条件不明"
    ],
-   "source": "ジッソク SNS不要・Web応募",
+   "source": "ジッソク 懸賞一覧・SNS",
    "link": "https://jissoku.com/kensho/p/801512b6a368.html",
    "link_kind": "listing"
   },
@@ -635,7 +737,7 @@
    "labels": [
     "応募条件不明"
    ],
-   "source": "ジッソク SNS不要・Web応募",
+   "source": "ジッソク 懸賞一覧・SNS",
    "link": "https://sakata-tsushin.com/present/detail_11/",
    "link_kind": "official"
   },
@@ -686,7 +788,7 @@
    "labels": [
     "商品購入必須"
    ],
-   "source": "ジッソク SNS不要・Web応募",
+   "source": "ジッソク 懸賞一覧・SNS",
    "link": "https://www.vap.co.jp/anpan/campaign/",
    "link_kind": "official"
   },
@@ -1083,7 +1185,7 @@
    "labels": [
     "応募条件不明"
    ],
-   "source": "ジッソク SNS不要・Web応募",
+   "source": "ジッソク 懸賞一覧・SNS",
    "link": "https://www.okashi-navi.com/quiz2026/",
    "link_kind": "official"
   },
