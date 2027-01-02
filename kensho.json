@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "generated": "2027-01-02T14:32:24+09:00",
- "digest": "44c635eed95278113d34f83399f3ea99dc996363f66936fb822a5f7e42fef4b4",
- "count": 219,
+ "generated": "2027-01-02T14:36:57+09:00",
+ "digest": "84127f7476b70dd26ae8e2f23299318470c952c84255b3e6e39e12fc6df0e838",
+ "count": 218,
  "items": [
   {
    "title": "1/2(土)締切1名抽選で1名様にプレゼントFrancfrancタオルギフト4個セット締切1/2(土)まで応募アプリ条件購入不要主催：あたルマ @ataruma_app",
@@ -364,23 +364,6 @@
    "link_kind": "listing"
   },
   {
-   "title": "デスクトップゲーミングPC G TUNE FG-A7G7T 1名 2027年1月4日締切",
-   "prize": "",
-   "closes": "2027-01-04T23:59:59+09:00",
-   "unconfirmed": "estimated",
-   "winners": null,
-   "purchase": "unknown",
-   "conditions": [
-    "unknown"
-   ],
-   "labels": [
-    "応募条件不明"
-   ],
-   "source": "懸賞当確 おすすめ懸賞RSS",
-   "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149969",
-   "link_kind": "listing"
-  },
-  {
    "title": "中野市産「きのこ詰め合わせ」",
    "prize": "",
    "closes": "2027-01-04T23:59:59+09:00",
@@ -674,8 +657,8 @@
   {
    "title": "Airstep(エアステップ) 3名 2027年1月8日締切",
    "prize": "",
-   "closes": "2027-01-08T23:59:59+09:00",
-   "unconfirmed": "estimated",
+   "closes": "2027-01-08T23:59:00+09:00",
+   "unconfirmed": "start",
    "winners": null,
    "purchase": "unknown",
    "conditions": [
