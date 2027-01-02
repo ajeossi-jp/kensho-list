@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "generated": "2027-01-02T09:49:22+09:00",
- "digest": "e17b0a74ee109143c0462c45b3d658a5a97404e27bb914784a2b7224143f0661",
- "count": 191,
+ "generated": "2027-01-02T12:53:58+09:00",
+ "digest": "f8624ace2e7faabf034d87de0ebd8c0c8230ea1ba21636889b294a18078eceb8",
+ "count": 225,
  "items": [
   {
    "title": "1/2(土)締切1名抽選で1名様にプレゼントFrancfrancタオルギフト4個セット締切1/2(土)まで応募アプリ条件購入不要主催：あたルマ @ataruma_app",
@@ -500,6 +500,23 @@
    "link_kind": "listing"
   },
   {
+   "title": "サーティワンeGift(500円分) 3100名 2027年1月5日締切",
+   "prize": "",
+   "closes": "2027-01-05T23:59:59+09:00",
+   "unconfirmed": "estimated",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "懸賞当確 新着プレゼント",
+   "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149992",
+   "link_kind": "listing"
+  },
+  {
    "title": "今月のプレゼント｜キャンペーン情報｜アサヒグループ食品",
    "prize": "",
    "closes": "2027-01-05T10:00:00+09:00",
@@ -638,6 +655,23 @@
    "link_kind": "listing"
   },
   {
+   "title": "Amazonギフトカード 10,000円分、Anker Japan Soundcore Nebula P1i など 322名 2027年1月7日締切",
+   "prize": "",
+   "closes": "2027-01-07T23:59:59+09:00",
+   "unconfirmed": "estimated",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "懸賞当確 新着プレゼント",
+   "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12150005",
+   "link_kind": "listing"
+  },
+  {
    "title": "その他3名抽選で3名様にプレゼントIN MIST Kids Essential締切1/8(金)まで応募Webフォーム条件購入不要主催：元気ママ応援プロジェクト",
    "prize": "",
    "closes": "2027-01-08T23:59:59+09:00",
@@ -722,6 +756,23 @@
    ],
    "source": "とれまがニュース プレゼント・キャンペーンRSS",
    "link": "https://news.toremaga.com/gourmet/restaurant/4430961.html",
+   "link_kind": "listing"
+  },
+  {
+   "title": "ほっともっと電子マネー10,000円、BRUNO コンパクトプレート 6名 2027年1月9日締切",
+   "prize": "",
+   "closes": "2027-01-09T23:59:59+09:00",
+   "unconfirmed": "estimated",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "懸賞当確 新着プレゼント",
+   "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12150003",
    "link_kind": "listing"
   },
   {
@@ -1224,6 +1275,23 @@
    "link_kind": "official"
   },
   {
+   "title": "ELITE5 Tシャツ／ネックストラップ付きズームライト 3名 2027年1月15日締切",
+   "prize": "",
+   "closes": "2027-01-15T23:59:59+09:00",
+   "unconfirmed": "estimated",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "懸賞当確 新着プレゼント",
+   "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149979",
+   "link_kind": "listing"
+  },
+  {
    "title": "お菓子クイズキャンペーン",
    "prize": "",
    "closes": "2027-01-15T23:59:59+09:00",
@@ -1343,6 +1411,23 @@
    "link_kind": "listing"
   },
   {
+   "title": "京都肉 和牛モモ肉・肩肉 すき焼き用 15名 2027年1月15日締切",
+   "prize": "",
+   "closes": "2027-01-15T23:59:59+09:00",
+   "unconfirmed": "estimated",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "懸賞当確 新着プレゼント",
+   "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149981",
+   "link_kind": "listing"
+  },
+  {
    "title": "大館工芸社 曲げわっぱ丸盆トレイ、tak(タック) NEST bowlセット など 6名 2027年1月15日締切",
    "prize": "",
    "closes": "2027-01-15T23:59:59+09:00",
@@ -1409,6 +1494,23 @@
    "source": "Lucky Dip! オープン懸賞",
    "link": "https://www.kawagoe.com/7fukujin/present.html",
    "link_kind": "official"
+  },
+  {
+   "title": "木下製餡「一口羊羹 8本セット」、図書カード、クオカード など 37名 2027年1月15日締切",
+   "prize": "",
+   "closes": "2027-01-15T23:59:59+09:00",
+   "unconfirmed": "estimated",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "懸賞当確 新着プレゼント",
+   "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149980",
+   "link_kind": "listing"
   },
   {
    "title": "20名抽選で20名様にプレゼント信州和牛バラ 焼肉用 400gほか締切1/17(日)まで応募Webフォーム条件購入不要主催：全農長野県本部きのこ専門委員会 / 新潟県JAきのこ協…",
@@ -1493,6 +1595,23 @@
    ],
    "source": "懸賞当確 新着プレゼント",
    "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149945",
+   "link_kind": "listing"
+  },
+  {
+   "title": "新年特選福袋 10名 2027年1月17日締切",
+   "prize": "",
+   "closes": "2027-01-17T23:59:59+09:00",
+   "unconfirmed": "estimated",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "懸賞当確 新着プレゼント",
+   "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149998",
    "link_kind": "listing"
   },
   {
@@ -1698,6 +1817,23 @@
    "source": "懸賞ニュース",
    "link": "https://www.majica-net.com/campaign/focus2/",
    "link_kind": "official"
+  },
+  {
+   "title": "ケーキハウス リバージュ 堺ふるさとお菓子詰め合わせセット 3名 2027年1月20日締切",
+   "prize": "",
+   "closes": "2027-01-20T23:59:59+09:00",
+   "unconfirmed": "estimated",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "懸賞当確 新着プレゼント",
+   "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12150000",
+   "link_kind": "listing"
   },
   {
    "title": "応募者全員もらえるドリンクまたはお菓子締切1/20(水)まで応募店頭条件購入不要主催：関西大学生協 書籍店 @ku_seikyou_book",
@@ -1972,6 +2108,23 @@
    "link_kind": "official"
   },
   {
+   "title": "ねどっこ ドッグステップ ワイドタイプ、クオリ 成犬用まぐろ 5名 2027年1月28日締切",
+   "prize": "",
+   "closes": "2027-01-28T23:59:59+09:00",
+   "unconfirmed": "estimated",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "懸賞当確 新着プレゼント",
+   "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12150001",
+   "link_kind": "listing"
+  },
+  {
    "title": "オムロン血圧計（10名）／減塩宿坊体験（2名）",
    "prize": "",
    "closes": "2027-01-29T23:59:59+09:00",
@@ -2142,6 +2295,23 @@
    "link_kind": "listing"
   },
   {
+   "title": "AGF商品 15名 2027年1月31日締切",
+   "prize": "",
+   "closes": "2027-01-31T23:59:59+09:00",
+   "unconfirmed": "estimated",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "懸賞当確 新着プレゼント",
+   "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149991",
+   "link_kind": "listing"
+  },
+  {
    "title": "JTBトラベルギフト3万円分や、北海道 焼鮭・いくらセット",
    "prize": "",
    "closes": "2027-01-31T23:59:00+09:00",
@@ -2157,6 +2327,23 @@
    "source": "懸賞ニュース",
    "link": "https://www.tokyo-np.co.jp/koudoku/2026huyu",
    "link_kind": "official"
+  },
+  {
+   "title": "QUOカード(5,000円分) 5名 2027年1月31日締切",
+   "prize": "",
+   "closes": "2027-01-31T23:59:59+09:00",
+   "unconfirmed": "estimated",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "懸賞当確 新着プレゼント",
+   "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149995",
+   "link_kind": "listing"
   },
   {
    "title": "QUOカードPay1000円...",
@@ -2176,6 +2363,23 @@
    "link_kind": "official"
   },
   {
+   "title": "SHARP 加湿空気清浄機、スシローお食事券 5,000円分、ムーニー低刺激であんしんおむつセット など 100名 2027年1月31日締切",
+   "prize": "",
+   "closes": "2027-01-31T23:59:59+09:00",
+   "unconfirmed": "estimated",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "懸賞当確 新着プレゼント",
+   "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149997",
+   "link_kind": "listing"
+  },
+  {
    "title": "majicaポイント最大1,000ポイント",
    "prize": "",
    "closes": "2027-01-31T23:59:59+09:00",
@@ -2191,6 +2395,40 @@
    "source": "懸賞ニュース",
    "link": "https://www.majica-net.com/campaign/asahi40/",
    "link_kind": "official"
+  },
+  {
+   "title": "あおもり米「青天の霹靂」 3名 2027年1月31日締切",
+   "prize": "",
+   "closes": "2027-01-31T23:59:59+09:00",
+   "unconfirmed": "estimated",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "懸賞当確 新着プレゼント",
+   "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149973",
+   "link_kind": "listing"
+  },
+  {
+   "title": "あじわうカフェオレ 10名 2027年1月31日締切",
+   "prize": "",
+   "closes": "2027-01-31T23:59:59+09:00",
+   "unconfirmed": "estimated",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "懸賞当確 新着プレゼント",
+   "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149985",
+   "link_kind": "listing"
   },
   {
    "title": "その他10名抽選で10名様にプレゼント東京産イチゴ締切1/31(日)まで応募Webフォーム条件購入不要主催：JA東京アグリパーク",
@@ -2227,6 +2465,40 @@
    "link_kind": "official"
   },
   {
+   "title": "エリス コンパクトガード 23cm 羽つき 50名 2027年1月31日締切",
+   "prize": "",
+   "closes": "2027-01-31T23:59:59+09:00",
+   "unconfirmed": "estimated",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "懸賞当確 新着プレゼント",
+   "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149987",
+   "link_kind": "listing"
+  },
+  {
+   "title": "キングジム「ツイップ」 3名 2027年1月31日締切",
+   "prize": "",
+   "closes": "2027-01-31T23:59:59+09:00",
+   "unconfirmed": "estimated",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "懸賞当確 新着プレゼント",
+   "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149978",
+   "link_kind": "listing"
+  },
+  {
    "title": "ギフト券・ポイント115名抽選で115名様にプレゼントAmazonギフトカード1,000円分・CG専門書籍締切1/31(日)まで応募Webフォーム・アンケート条件購入不要主催：C…",
    "prize": "",
    "closes": "2027-01-31T23:59:59+09:00",
@@ -2241,6 +2513,74 @@
    ],
    "source": "ジッソク SNS不要・Web応募",
    "link": "https://jissoku.com/kensho/p/9d0c350be06a.html",
+   "link_kind": "listing"
+  },
+  {
+   "title": "コルゲンコーワ滋養チャージ 50名 2027年1月31日締切",
+   "prize": "",
+   "closes": "2027-01-31T23:59:59+09:00",
+   "unconfirmed": "estimated",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "懸賞当確 新着プレゼント",
+   "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149982",
+   "link_kind": "listing"
+  },
+  {
+   "title": "ジュピエル アイブロウマスカラ 3名 2027年1月31日締切",
+   "prize": "",
+   "closes": "2027-01-31T23:59:59+09:00",
+   "unconfirmed": "estimated",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "懸賞当確 新着プレゼント",
+   "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149974",
+   "link_kind": "listing"
+  },
+  {
+   "title": "ダリヤ製品の詰め合わせ 5名 2027年1月31日締切",
+   "prize": "",
+   "closes": "2027-01-31T23:59:59+09:00",
+   "unconfirmed": "estimated",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "懸賞当確 新着プレゼント",
+   "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149972",
+   "link_kind": "listing"
+  },
+  {
+   "title": "ニックン＆セイチャン ジャガードタオル、ランチョンマット 30名 2027年1月31日締切",
+   "prize": "",
+   "closes": "2027-01-31T23:59:59+09:00",
+   "unconfirmed": "estimated",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "懸賞当確 新着プレゼント",
+   "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149986",
    "link_kind": "listing"
   },
   {
@@ -2261,6 +2601,40 @@
    "link_kind": "official"
   },
   {
+   "title": "ハーゲンダッツ ギフト券 総額8万円相当分 100名 2027年1月31日締切",
+   "prize": "",
+   "closes": "2027-01-31T23:59:59+09:00",
+   "unconfirmed": "estimated",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "懸賞当確 新着プレゼント",
+   "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149983",
+   "link_kind": "listing"
+  },
+  {
+   "title": "バスケア メディキュア クイック 4錠入 20名 2027年1月31日締切",
+   "prize": "",
+   "closes": "2027-01-31T23:59:59+09:00",
+   "unconfirmed": "estimated",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "懸賞当確 新着プレゼント",
+   "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149993",
+   "link_kind": "listing"
+  },
+  {
    "title": "ベビー・キッズ5名抽選で5名様にプレゼント花巻温泉郷 新鉛温泉 結びの宿 愛隣館「花かんむり/ 温泉露天風呂付客室」 1泊2日ご宿泊券（夕・朝食付）ほか締切1/31(日)まで応募…",
    "prize": "",
    "closes": "2027-01-31T23:59:59+09:00",
@@ -2275,6 +2649,57 @@
    ],
    "source": "ジッソク SNS不要・Web応募",
    "link": "https://jissoku.com/kensho/p/9a50b243b269.html",
+   "link_kind": "listing"
+  },
+  {
+   "title": "ミニパンツ型ポーチ カンタム・ロボ、オリジナルQUOカード 5名 2027年1月31日締切",
+   "prize": "",
+   "closes": "2027-01-31T23:59:59+09:00",
+   "unconfirmed": "estimated",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "懸賞当確 新着プレゼント",
+   "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149989",
+   "link_kind": "listing"
+  },
+  {
+   "title": "メイクアイテムが詰まった スペシャルセット 10名 2027年1月31日締切",
+   "prize": "",
+   "closes": "2027-01-31T23:59:59+09:00",
+   "unconfirmed": "estimated",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "懸賞当確 新着プレゼント",
+   "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12150004",
+   "link_kind": "listing"
+  },
+  {
+   "title": "リンベル カタログギフト、全国百貨店共通商品券 など 12名 2027年1月31日締切",
+   "prize": "",
+   "closes": "2027-01-31T23:59:59+09:00",
+   "unconfirmed": "estimated",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "懸賞当確 新着プレゼント",
+   "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149990",
    "link_kind": "listing"
   },
   {
@@ -2312,6 +2737,40 @@
    "link_kind": "official"
   },
   {
+   "title": "啓翁桜＆山形県産米つや姫 5名 2027年1月31日締切",
+   "prize": "",
+   "closes": "2027-01-31T23:59:59+09:00",
+   "unconfirmed": "estimated",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "懸賞当確 新着プレゼント",
+   "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149988",
+   "link_kind": "listing"
+  },
+  {
+   "title": "図書カードNEXT3,000円分 10名 2027年1月31日締切",
+   "prize": "",
+   "closes": "2027-01-31T23:59:59+09:00",
+   "unconfirmed": "estimated",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "懸賞当確 新着プレゼント",
+   "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149996",
+   "link_kind": "listing"
+  },
+  {
    "title": "家具も、照明も、カーテンも付いた平屋住宅が888万円！ 住宅価格が上昇する今、マイホームの夢をもっと身近に クレバリーホームのセカンドブランド「VARY’S」が新春お年玉企画「バ…",
    "prize": "",
    "closes": "2027-01-31T23:59:59+09:00",
@@ -2326,6 +2785,23 @@
    ],
    "source": "とれまがニュース プレゼント・キャンペーンRSS",
    "link": "https://news.toremaga.com/life/home/4435861.html",
+   "link_kind": "listing"
+  },
+  {
+   "title": "家庭学習教材のポピー 無料おためし見本 2027年1月31日締切",
+   "prize": "",
+   "closes": "2027-01-31T23:59:59+09:00",
+   "unconfirmed": "estimated",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "懸賞当確 新着プレゼント",
+   "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12142627",
    "link_kind": "listing"
   },
   {
@@ -2363,6 +2839,40 @@
    "link_kind": "official"
   },
   {
+   "title": "森永製菓詰合せ(2,500円相当) 5名 2027年1月31日締切",
+   "prize": "",
+   "closes": "2027-01-31T23:59:59+09:00",
+   "unconfirmed": "estimated",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "懸賞当確 新着プレゼント",
+   "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149994",
+   "link_kind": "listing"
+  },
+  {
+   "title": "絵本「グランマのふわふわバレリーナ」 3名 2027年1月31日締切",
+   "prize": "",
+   "closes": "2027-01-31T23:59:59+09:00",
+   "unconfirmed": "estimated",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "懸賞当確 新着プレゼント",
+   "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149977",
+   "link_kind": "listing"
+  },
+  {
    "title": "クラシエ商品詰め合わせ(20名様)クラシエ商品詰め合わせ(3名様)",
    "prize": "",
    "closes": "2027-02-01T14:00:00+09:00",
@@ -2394,6 +2904,40 @@
    ],
    "source": "懸賞当確 新着プレゼント",
    "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149941",
+   "link_kind": "listing"
+  },
+  {
+   "title": "ソニーストアお買い物券 30万円分、PlayStation5 など 109名 2027年2月1日締切",
+   "prize": "",
+   "closes": "2027-02-01T23:59:59+09:00",
+   "unconfirmed": "estimated",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "懸賞当確 新着プレゼント",
+   "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12150002",
+   "link_kind": "listing"
+  },
+  {
+   "title": "ワコール「ハグするブラ 3／4カップブラ」、ワコールメン「ボクサーパンツ」 など 15名 2027年2月1日締切",
+   "prize": "",
+   "closes": "2027-02-01T23:59:59+09:00",
+   "unconfirmed": "estimated",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "懸賞当確 新着プレゼント",
+   "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149984",
    "link_kind": "listing"
   },
   {
@@ -2573,6 +3117,23 @@
    "link_kind": "official"
   },
   {
+   "title": "お年玉 現金100万円、特別限定吟撰ふりかけ 105名 2027年2月15日締切",
+   "prize": "",
+   "closes": "2027-02-15T23:59:59+09:00",
+   "unconfirmed": "estimated",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "懸賞当確 新着プレゼント",
+   "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149975",
+   "link_kind": "listing"
+  },
+  {
    "title": "カゴメ商品詰め合わせ・野菜生活100・トマト苗当選権利など",
    "prize": "",
    "closes": "2027-02-15T23:59:00+09:00",
@@ -2588,6 +3149,23 @@
    "source": "懸賞ニュース",
    "link": "https://and.kagome.co.jp/article/blog/message/139703/",
    "link_kind": "official"
+  },
+  {
+   "title": "ダンロップ スリクソン Z-STAR ボール、ダンロップ スリクソン Z-STAR ダイヤモンド ボール など 27名 2027年2月15日締切",
+   "prize": "",
+   "closes": "2027-02-15T23:59:59+09:00",
+   "unconfirmed": "estimated",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "懸賞当確 新着プレゼント",
+   "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149999",
+   "link_kind": "listing"
   },
   {
    "title": "JTBトラベルギフト60万円相当分、カタログギフト「北海道七つ星ギフト」、みるるグラス 600名 2027年2月20日締切",
