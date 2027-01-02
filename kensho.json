@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "generated": "2027-01-02T08:29:29+09:00",
- "digest": "0d51993ba04215c58d91889d1e928fbc37b3ef25ef004cb4268a01225c9157c0",
- "count": 190,
+ "generated": "2027-01-02T09:49:22+09:00",
+ "digest": "e17b0a74ee109143c0462c45b3d658a5a97404e27bb914784a2b7224143f0661",
+ "count": 191,
  "items": [
   {
    "title": "1/2(土)締切1名抽選で1名様にプレゼントFrancfrancタオルギフト4個セット締切1/2(土)まで応募アプリ条件購入不要主催：あたルマ @ataruma_app",
@@ -2310,6 +2310,23 @@
    "source": "懸賞ニュース",
    "link": "https://www.comforts.jp/travel/30244/",
    "link_kind": "official"
+  },
+  {
+   "title": "家具も、照明も、カーテンも付いた平屋住宅が888万円！ 住宅価格が上昇する今、マイホームの夢をもっと身近に クレバリーホームのセカンドブランド「VARY’S」が新春お年玉企画「バ…",
+   "prize": "",
+   "closes": "2027-01-31T23:59:59+09:00",
+   "unconfirmed": "estimated",
+   "winners": null,
+   "purchase": "unknown",
+   "conditions": [
+    "unknown"
+   ],
+   "labels": [
+    "応募条件不明"
+   ],
+   "source": "とれまがニュース プレゼント・キャンペーンRSS",
+   "link": "https://news.toremaga.com/life/home/4435861.html",
+   "link_kind": "listing"
   },
   {
    "title": "抽選でプレゼントJTB トラベルギフト3万円分締切1/31(日)まで応募Webフォーム条件購入不要主催：東京新聞",
