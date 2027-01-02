@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated": "2027-01-02T13:04:54+09:00",
- "digest": "447ecd9545d9fa52d6ba5ca25dd87ae1b2aa11dbcb1be5735a667b4a4edc232d",
+ "generated": "2027-01-02T13:08:58+09:00",
+ "digest": "96ca3b1fdff7ca3ec4fd31a884406887a4f49b22b2ae99e5007786584a4c70a4",
  "count": 215,
  "items": [
   {
@@ -2400,7 +2400,7 @@
    "title": "エリス コンパクトガード 23cm 羽つき 50名 2027年1月31日締切",
    "prize": "",
    "closes": "2027-01-31T23:59:59+09:00",
-   "unconfirmed": "estimated",
+   "unconfirmed": "start",
    "winners": null,
    "purchase": "unknown",
    "conditions": [
@@ -2451,7 +2451,7 @@
    "title": "ニックン＆セイチャン ジャガードタオル、ランチョンマット 30名 2027年1月31日締切",
    "prize": "",
    "closes": "2027-01-31T23:59:59+09:00",
-   "unconfirmed": "estimated",
+   "unconfirmed": "start",
    "winners": null,
    "purchase": "unknown",
    "conditions": [
