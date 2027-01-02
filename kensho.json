@@ -1,43 +1,9 @@
 {
  "schema": 1,
- "generated": "2027-01-02T14:36:57+09:00",
- "digest": "84127f7476b70dd26ae8e2f23299318470c952c84255b3e6e39e12fc6df0e838",
- "count": 218,
+ "generated": "2027-01-03T00:04:09+09:00",
+ "digest": "d8b58d59cc2179aeae741c727ce0bdab8fbfd573825aceeaeb4aab0c78c41c5b",
+ "count": 216,
  "items": [
-  {
-   "title": "1/2(土)締切1名抽選で1名様にプレゼントFrancfrancタオルギフト4個セット締切1/2(土)まで応募アプリ条件購入不要主催：あたルマ @ataruma_app",
-   "prize": "",
-   "closes": "2027-01-02T23:59:59+09:00",
-   "unconfirmed": "estimated",
-   "winners": null,
-   "purchase": "unknown",
-   "conditions": [
-    "unknown"
-   ],
-   "labels": [
-    "応募条件不明"
-   ],
-   "source": "ジッソク 懸賞一覧・SNS",
-   "link": "https://jissoku.com/kensho/p/e4531b7fc4a1.html",
-   "link_kind": "listing"
-  },
-  {
-   "title": "ギフト券・ポイント1/2(土)締切抽選でプレゼント総額100万円相当のコイン山分け締切1/2(土)まで応募その他条件購入不要主催：ミラポイ @mirapoiofficial",
-   "prize": "",
-   "closes": "2027-01-02T23:59:59+09:00",
-   "unconfirmed": "estimated",
-   "winners": null,
-   "purchase": "unknown",
-   "conditions": [
-    "unknown"
-   ],
-   "labels": [
-    "応募条件不明"
-   ],
-   "source": "ジッソク 懸賞一覧・SNS",
-   "link": "https://jissoku.com/kensho/p/6d1e62f5ee72.html",
-   "link_kind": "listing"
-  },
   {
    "title": "1/3(日)締切2名抽選で2名様にプレゼントホテルエピナール那須1泊2食付ペア平日宿泊券締切1/3(日)まで応募Webフォーム条件購入不要主催：ホテルエピナール那須",
    "prize": "",
