@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "generated": "2027-01-02T12:53:58+09:00",
- "digest": "f8624ace2e7faabf034d87de0ebd8c0c8230ea1ba21636889b294a18078eceb8",
- "count": 225,
+ "generated": "2027-01-02T12:59:43+09:00",
+ "digest": "2174fdc3a72a2568f9202e9ffd56cee1ce96b6055549fd49ff30a22891460d3d",
+ "count": 221,
  "items": [
   {
    "title": "1/2(土)締切1名抽選で1名様にプレゼントFrancfrancタオルギフト4個セット締切1/2(土)まで応募アプリ条件購入不要主催：あたルマ @ataruma_app",
@@ -500,23 +500,6 @@
    "link_kind": "listing"
   },
   {
-   "title": "サーティワンeGift(500円分) 3100名 2027年1月5日締切",
-   "prize": "",
-   "closes": "2027-01-05T23:59:59+09:00",
-   "unconfirmed": "estimated",
-   "winners": null,
-   "purchase": "unknown",
-   "conditions": [
-    "unknown"
-   ],
-   "labels": [
-    "応募条件不明"
-   ],
-   "source": "懸賞当確 新着プレゼント",
-   "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149992",
-   "link_kind": "listing"
-  },
-  {
    "title": "今月のプレゼント｜キャンペーン情報｜アサヒグループ食品",
    "prize": "",
    "closes": "2027-01-05T10:00:00+09:00",
@@ -756,23 +739,6 @@
    ],
    "source": "とれまがニュース プレゼント・キャンペーンRSS",
    "link": "https://news.toremaga.com/gourmet/restaurant/4430961.html",
-   "link_kind": "listing"
-  },
-  {
-   "title": "ほっともっと電子マネー10,000円、BRUNO コンパクトプレート 6名 2027年1月9日締切",
-   "prize": "",
-   "closes": "2027-01-09T23:59:59+09:00",
-   "unconfirmed": "estimated",
-   "winners": null,
-   "purchase": "unknown",
-   "conditions": [
-    "unknown"
-   ],
-   "labels": [
-    "応募条件不明"
-   ],
-   "source": "懸賞当確 新着プレゼント",
-   "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12150003",
    "link_kind": "listing"
   },
   {
@@ -1598,23 +1564,6 @@
    "link_kind": "listing"
   },
   {
-   "title": "新年特選福袋 10名 2027年1月17日締切",
-   "prize": "",
-   "closes": "2027-01-17T23:59:59+09:00",
-   "unconfirmed": "estimated",
-   "winners": null,
-   "purchase": "unknown",
-   "conditions": [
-    "unknown"
-   ],
-   "labels": [
-    "応募条件不明"
-   ],
-   "source": "懸賞当確 新着プレゼント",
-   "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149998",
-   "link_kind": "listing"
-  },
-  {
    "title": "賞金100万円",
    "prize": "",
    "closes": "2027-01-17T23:59:59+09:00",
@@ -1822,14 +1771,14 @@
    "title": "ケーキハウス リバージュ 堺ふるさとお菓子詰め合わせセット 3名 2027年1月20日締切",
    "prize": "",
    "closes": "2027-01-20T23:59:59+09:00",
-   "unconfirmed": "estimated",
+   "unconfirmed": "start",
    "winners": null,
    "purchase": "unknown",
    "conditions": [
-    "unknown"
+    "quiz"
    ],
    "labels": [
-    "応募条件不明"
+    "クイズ（回答確認待ち）"
    ],
    "source": "懸賞当確 新着プレゼント",
    "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12150000",
@@ -2111,7 +2060,7 @@
    "title": "ねどっこ ドッグステップ ワイドタイプ、クオリ 成犬用まぐろ 5名 2027年1月28日締切",
    "prize": "",
    "closes": "2027-01-28T23:59:59+09:00",
-   "unconfirmed": "estimated",
+   "unconfirmed": "start",
    "winners": null,
    "purchase": "unknown",
    "conditions": [
@@ -2298,7 +2247,7 @@
    "title": "AGF商品 15名 2027年1月31日締切",
    "prize": "",
    "closes": "2027-01-31T23:59:59+09:00",
-   "unconfirmed": "estimated",
+   "unconfirmed": "start",
    "winners": null,
    "purchase": "unknown",
    "conditions": [
@@ -2332,7 +2281,7 @@
    "title": "QUOカード(5,000円分) 5名 2027年1月31日締切",
    "prize": "",
    "closes": "2027-01-31T23:59:59+09:00",
-   "unconfirmed": "estimated",
+   "unconfirmed": "start",
    "winners": null,
    "purchase": "unknown",
    "conditions": [
@@ -2366,7 +2315,7 @@
    "title": "SHARP 加湿空気清浄機、スシローお食事券 5,000円分、ムーニー低刺激であんしんおむつセット など 100名 2027年1月31日締切",
    "prize": "",
    "closes": "2027-01-31T23:59:59+09:00",
-   "unconfirmed": "estimated",
+   "unconfirmed": "start",
    "winners": null,
    "purchase": "unknown",
    "conditions": [
@@ -2621,7 +2570,7 @@
    "title": "バスケア メディキュア クイック 4錠入 20名 2027年1月31日締切",
    "prize": "",
    "closes": "2027-01-31T23:59:59+09:00",
-   "unconfirmed": "estimated",
+   "unconfirmed": "start",
    "winners": null,
    "purchase": "unknown",
    "conditions": [
@@ -2654,8 +2603,8 @@
   {
    "title": "ミニパンツ型ポーチ カンタム・ロボ、オリジナルQUOカード 5名 2027年1月31日締切",
    "prize": "",
-   "closes": "2027-01-31T23:59:59+09:00",
-   "unconfirmed": "estimated",
+   "closes": "2027-01-31T23:59:00+09:00",
+   "unconfirmed": "start",
    "winners": null,
    "purchase": "unknown",
    "conditions": [
@@ -2683,23 +2632,6 @@
    ],
    "source": "懸賞当確 新着プレゼント",
    "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12150004",
-   "link_kind": "listing"
-  },
-  {
-   "title": "リンベル カタログギフト、全国百貨店共通商品券 など 12名 2027年1月31日締切",
-   "prize": "",
-   "closes": "2027-01-31T23:59:59+09:00",
-   "unconfirmed": "estimated",
-   "winners": null,
-   "purchase": "unknown",
-   "conditions": [
-    "unknown"
-   ],
-   "labels": [
-    "応募条件不明"
-   ],
-   "source": "懸賞当確 新着プレゼント",
-   "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149990",
    "link_kind": "listing"
   },
   {
@@ -2740,14 +2672,14 @@
    "title": "啓翁桜＆山形県産米つや姫 5名 2027年1月31日締切",
    "prize": "",
    "closes": "2027-01-31T23:59:59+09:00",
-   "unconfirmed": "estimated",
+   "unconfirmed": "start",
    "winners": null,
    "purchase": "unknown",
    "conditions": [
-    "unknown"
+    "survey"
    ],
    "labels": [
-    "応募条件不明"
+    "アンケート必須"
    ],
    "source": "懸賞当確 新着プレゼント",
    "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149988",
@@ -2755,10 +2687,10 @@
   },
   {
    "title": "図書カードNEXT3,000円分 10名 2027年1月31日締切",
-   "prize": "",
+   "prize": "図書カードNEXT3,000円分（10名）",
    "closes": "2027-01-31T23:59:59+09:00",
-   "unconfirmed": "estimated",
-   "winners": null,
+   "unconfirmed": "start",
+   "winners": 10,
    "purchase": "unknown",
    "conditions": [
     "unknown"
@@ -2842,7 +2774,7 @@
    "title": "森永製菓詰合せ(2,500円相当) 5名 2027年1月31日締切",
    "prize": "",
    "closes": "2027-01-31T23:59:59+09:00",
-   "unconfirmed": "estimated",
+   "unconfirmed": "start",
    "winners": null,
    "purchase": "unknown",
    "conditions": [
@@ -2909,8 +2841,8 @@
   {
    "title": "ソニーストアお買い物券 30万円分、PlayStation5 など 109名 2027年2月1日締切",
    "prize": "",
-   "closes": "2027-02-01T23:59:59+09:00",
-   "unconfirmed": "estimated",
+   "closes": "2027-02-01T13:00:00+09:00",
+   "unconfirmed": "start",
    "winners": null,
    "purchase": "unknown",
    "conditions": [
@@ -3154,7 +3086,7 @@
    "title": "ダンロップ スリクソン Z-STAR ボール、ダンロップ スリクソン Z-STAR ダイヤモンド ボール など 27名 2027年2月15日締切",
    "prize": "",
    "closes": "2027-02-15T23:59:59+09:00",
-   "unconfirmed": "estimated",
+   "unconfirmed": "start",
    "winners": null,
    "purchase": "unknown",
    "conditions": [
