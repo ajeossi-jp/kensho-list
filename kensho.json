@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "generated": "2027-01-02T12:59:43+09:00",
- "digest": "2174fdc3a72a2568f9202e9ffd56cee1ce96b6055549fd49ff30a22891460d3d",
- "count": 221,
+ "generated": "2027-01-02T13:04:54+09:00",
+ "digest": "447ecd9545d9fa52d6ba5ca25dd87ae1b2aa11dbcb1be5735a667b4a4edc232d",
+ "count": 215,
  "items": [
   {
    "title": "1/2(土)締切1名抽選で1名様にプレゼントFrancfrancタオルギフト4個セット締切1/2(土)まで応募アプリ条件購入不要主催：あたルマ @ataruma_app",
@@ -640,8 +640,8 @@
   {
    "title": "Amazonギフトカード 10,000円分、Anker Japan Soundcore Nebula P1i など 322名 2027年1月7日締切",
    "prize": "",
-   "closes": "2027-01-07T23:59:59+09:00",
-   "unconfirmed": "estimated",
+   "closes": "2027-01-07T18:00:00+09:00",
+   "unconfirmed": "start",
    "winners": null,
    "purchase": "unknown",
    "conditions": [
@@ -1244,14 +1244,14 @@
    "title": "ELITE5 Tシャツ／ネックストラップ付きズームライト 3名 2027年1月15日締切",
    "prize": "",
    "closes": "2027-01-15T23:59:59+09:00",
-   "unconfirmed": "estimated",
+   "unconfirmed": "start",
    "winners": null,
    "purchase": "unknown",
    "conditions": [
-    "unknown"
+    "quiz"
    ],
    "labels": [
-    "応募条件不明"
+    "クイズ（回答確認待ち）"
    ],
    "source": "懸賞当確 新着プレゼント",
    "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149979",
@@ -1377,23 +1377,6 @@
    "link_kind": "listing"
   },
   {
-   "title": "京都肉 和牛モモ肉・肩肉 すき焼き用 15名 2027年1月15日締切",
-   "prize": "",
-   "closes": "2027-01-15T23:59:59+09:00",
-   "unconfirmed": "estimated",
-   "winners": null,
-   "purchase": "unknown",
-   "conditions": [
-    "unknown"
-   ],
-   "labels": [
-    "応募条件不明"
-   ],
-   "source": "懸賞当確 新着プレゼント",
-   "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149981",
-   "link_kind": "listing"
-  },
-  {
    "title": "大館工芸社 曲げわっぱ丸盆トレイ、tak(タック) NEST bowlセット など 6名 2027年1月15日締切",
    "prize": "",
    "closes": "2027-01-15T23:59:59+09:00",
@@ -1465,14 +1448,14 @@
    "title": "木下製餡「一口羊羹 8本セット」、図書カード、クオカード など 37名 2027年1月15日締切",
    "prize": "",
    "closes": "2027-01-15T23:59:59+09:00",
-   "unconfirmed": "estimated",
+   "unconfirmed": "start",
    "winners": null,
    "purchase": "unknown",
    "conditions": [
-    "unknown"
+    "quiz"
    ],
    "labels": [
-    "応募条件不明"
+    "クイズ（回答確認待ち）"
    ],
    "source": "懸賞当確 新着プレゼント",
    "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149980",
@@ -2349,14 +2332,14 @@
    "title": "あおもり米「青天の霹靂」 3名 2027年1月31日締切",
    "prize": "",
    "closes": "2027-01-31T23:59:59+09:00",
-   "unconfirmed": "estimated",
+   "unconfirmed": "start",
    "winners": null,
    "purchase": "unknown",
    "conditions": [
-    "unknown"
+    "survey"
    ],
    "labels": [
-    "応募条件不明"
+    "アンケート必須"
    ],
    "source": "懸賞当確 新着プレゼント",
    "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149973",
@@ -2366,7 +2349,7 @@
    "title": "あじわうカフェオレ 10名 2027年1月31日締切",
    "prize": "",
    "closes": "2027-01-31T23:59:59+09:00",
-   "unconfirmed": "estimated",
+   "unconfirmed": "start",
    "winners": null,
    "purchase": "unknown",
    "conditions": [
@@ -2434,7 +2417,7 @@
    "title": "キングジム「ツイップ」 3名 2027年1月31日締切",
    "prize": "",
    "closes": "2027-01-31T23:59:59+09:00",
-   "unconfirmed": "estimated",
+   "unconfirmed": "start",
    "winners": null,
    "purchase": "unknown",
    "conditions": [
@@ -2462,57 +2445,6 @@
    ],
    "source": "ジッソク SNS不要・Web応募",
    "link": "https://jissoku.com/kensho/p/9d0c350be06a.html",
-   "link_kind": "listing"
-  },
-  {
-   "title": "コルゲンコーワ滋養チャージ 50名 2027年1月31日締切",
-   "prize": "",
-   "closes": "2027-01-31T23:59:59+09:00",
-   "unconfirmed": "estimated",
-   "winners": null,
-   "purchase": "unknown",
-   "conditions": [
-    "unknown"
-   ],
-   "labels": [
-    "応募条件不明"
-   ],
-   "source": "懸賞当確 新着プレゼント",
-   "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149982",
-   "link_kind": "listing"
-  },
-  {
-   "title": "ジュピエル アイブロウマスカラ 3名 2027年1月31日締切",
-   "prize": "",
-   "closes": "2027-01-31T23:59:59+09:00",
-   "unconfirmed": "estimated",
-   "winners": null,
-   "purchase": "unknown",
-   "conditions": [
-    "unknown"
-   ],
-   "labels": [
-    "応募条件不明"
-   ],
-   "source": "懸賞当確 新着プレゼント",
-   "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149974",
-   "link_kind": "listing"
-  },
-  {
-   "title": "ダリヤ製品の詰め合わせ 5名 2027年1月31日締切",
-   "prize": "",
-   "closes": "2027-01-31T23:59:59+09:00",
-   "unconfirmed": "estimated",
-   "winners": null,
-   "purchase": "unknown",
-   "conditions": [
-    "unknown"
-   ],
-   "labels": [
-    "応募条件不明"
-   ],
-   "source": "懸賞当確 新着プレゼント",
-   "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149972",
    "link_kind": "listing"
   },
   {
@@ -2552,8 +2484,8 @@
   {
    "title": "ハーゲンダッツ ギフト券 総額8万円相当分 100名 2027年1月31日締切",
    "prize": "",
-   "closes": "2027-01-31T23:59:59+09:00",
-   "unconfirmed": "estimated",
+   "closes": "2027-01-31T23:59:00+09:00",
+   "unconfirmed": "start",
    "winners": null,
    "purchase": "unknown",
    "conditions": [
@@ -2615,23 +2547,6 @@
    ],
    "source": "懸賞当確 新着プレゼント",
    "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149989",
-   "link_kind": "listing"
-  },
-  {
-   "title": "メイクアイテムが詰まった スペシャルセット 10名 2027年1月31日締切",
-   "prize": "",
-   "closes": "2027-01-31T23:59:59+09:00",
-   "unconfirmed": "estimated",
-   "winners": null,
-   "purchase": "unknown",
-   "conditions": [
-    "unknown"
-   ],
-   "labels": [
-    "応募条件不明"
-   ],
-   "source": "懸賞当確 新着プレゼント",
-   "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12150004",
    "link_kind": "listing"
   },
   {
@@ -2723,7 +2638,7 @@
    "title": "家庭学習教材のポピー 無料おためし見本 2027年1月31日締切",
    "prize": "",
    "closes": "2027-01-31T23:59:59+09:00",
-   "unconfirmed": "estimated",
+   "unconfirmed": "start",
    "winners": null,
    "purchase": "unknown",
    "conditions": [
@@ -2790,8 +2705,8 @@
   {
    "title": "絵本「グランマのふわふわバレリーナ」 3名 2027年1月31日締切",
    "prize": "",
-   "closes": "2027-01-31T23:59:59+09:00",
-   "unconfirmed": "estimated",
+   "closes": "2027-01-31T23:59:00+09:00",
+   "unconfirmed": "start",
    "winners": null,
    "purchase": "unknown",
    "conditions": [
@@ -2853,23 +2768,6 @@
    ],
    "source": "懸賞当確 新着プレゼント",
    "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12150002",
-   "link_kind": "listing"
-  },
-  {
-   "title": "ワコール「ハグするブラ 3／4カップブラ」、ワコールメン「ボクサーパンツ」 など 15名 2027年2月1日締切",
-   "prize": "",
-   "closes": "2027-02-01T23:59:59+09:00",
-   "unconfirmed": "estimated",
-   "winners": null,
-   "purchase": "unknown",
-   "conditions": [
-    "unknown"
-   ],
-   "labels": [
-    "応募条件不明"
-   ],
-   "source": "懸賞当確 新着プレゼント",
-   "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149984",
    "link_kind": "listing"
   },
   {
@@ -3052,14 +2950,16 @@
    "title": "お年玉 現金100万円、特別限定吟撰ふりかけ 105名 2027年2月15日締切",
    "prize": "",
    "closes": "2027-02-15T23:59:59+09:00",
-   "unconfirmed": "estimated",
+   "unconfirmed": "start",
    "winners": null,
    "purchase": "unknown",
    "conditions": [
-    "unknown"
+    "quiz",
+    "other"
    ],
    "labels": [
-    "応募条件不明"
+    "クイズ（回答確認待ち）",
+    "その他の応募条件あり"
    ],
    "source": "懸賞当確 新着プレゼント",
    "link": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149975",
